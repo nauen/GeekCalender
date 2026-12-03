@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '15 3 1 * *'
 permissions:
   contents: read
 concurrency:
@@ -19,7 +21,7 @@ jobs:
       - run: python3 scripts/generate_calendar.py
       - name: Save generated calendar to main
         run: |
-          git add public/calendar.ics
+          git add public/calendar.ics public/calendar-google.ics
           if git diff --cached --quiet; then
             echo "Calendar already current"
           else

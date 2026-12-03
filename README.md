@@ -4,7 +4,11 @@ Ein fortlaufend erweiterbarer Wissenskalender für Science-Fiction, Fantasy, Tec
 
 ## Kalender abonnieren
 
-Primärer Dateifeed direkt aus dem Repository: https://raw.githubusercontent.com/nauen/GeekCalender/main/public/calendar.ics
+Empfohlener Google-Feed mit konkreten Terminen (keine Wiederholungsregeln): https://raw.githubusercontent.com/nauen/GeekCalender/main/public/calendar-google.ics
+
+Dieser Feed enthält das aktuelle Kalenderjahr, die folgenden zwei Jahre und ab 2027 auch das vorherige Jahr. Bei monatlicher Generierung wird der Zeitraum automatisch fortgeschrieben. Jährliche Termine erhalten eine pro Jahr stabile UID.
+
+Kompakter Feed mit jährlichen Wiederholungsregeln: https://raw.githubusercontent.com/nauen/GeekCalender/main/public/calendar.ics
 
 Alternativ GitHub Pages: https://nauen.github.io/GeekCalender/calendar.ics
 

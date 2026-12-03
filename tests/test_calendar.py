@@ -35,6 +35,17 @@ class CalendarTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Duplicate"):
                 load_events(Path(folder))
 
+    def test_google_concrete_years(self):
+        data = generate(self.events, years=range(2026, 2029))
+        self.assertNotIn(b"RRULE:", data)
+        self.assertIn(b"DTSTART;VALUE=DATE:20261204", data)
+        self.assertIn(b"DTSTART;VALUE=DATE:20270101", data)
+        self.assertIn(b"DTSTART;VALUE=DATE:20280229", data)
+        self.assertNotIn(b"DTSTART;VALUE=DATE:20270229", data)
+        uids = [line for line in data.splitlines() if line.startswith(b"UID:")]
+        self.assertEqual(len(uids), len(set(uids)))
+        self.assertTrue(all(len(line) <= 75 for line in data.split(b"\r\n")))
+
     def test_once_and_leap(self):
         event = dict(self.events[0], recurring=False, date="2027-01-01")
         self.assertNotIn(b"RRULE:", generate([event]))

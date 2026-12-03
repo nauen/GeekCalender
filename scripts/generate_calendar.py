@@ -102,12 +102,28 @@ def load_events(folder):
         raise ValueError("No events")
     return sorted(events, key=lambda e: (event_date(e).month, event_date(e).day, e["id"]))
 
-def generate(events):
-    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//GeekCalender//DE",
-             "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:GeekCalender"]
+def occurrences(events, years=None):
     for event in events:
         validate(event)
-        start = start_date(event)
+        if years is None or not event["recurring"]:
+            yield event, start_date(event), event["id"], event["recurring"]
+        else:
+            original = event_date(event)
+            for year in years:
+                try:
+                    start = original.replace(year=year)
+                except ValueError:
+                    continue
+                if event["type"] != "fiktiv" and len(event["date"]) == 10 and year < original.year:
+                    continue
+                yield event, start, event["id"] + "-" + str(year), False
+
+def generate(events, years=None):
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//GeekCalender//DE",
+             "CALSCALE:GREGORIAN", "X-WR-CALNAME:GeekCalender"]
+    if years is None:
+        lines.insert(4, "METHOD:PUBLISH")
+    for event, start, uid, repeat in occurrences(events, years):
         stamp = datetime.strptime(event["updated"], "%Y-%m-%dT%H:%M:%SZ").strftime("%Y%m%dT%H%M%SZ")
         original = event["date"]
         title = CATEGORIES[event["category"]] + " " + event["title"]
@@ -119,12 +135,12 @@ def generate(events):
         if event["type"] == "fiktiv":
             description += "\nFiktives Ereignis."
         description += "\n\nQuellen:\n" + "\n".join(event["sources"])
-        lines += ["BEGIN:VEVENT", "UID:" + event["id"] + "@nauen.github.io",
+        lines += ["BEGIN:VEVENT", "UID:" + uid + "@nauen.github.io",
                   "DTSTAMP:" + stamp, "LAST-MODIFIED:" + stamp,
                   "SEQUENCE:" + str(event["sequence"]),
                   "DTSTART;VALUE=DATE:" + start.strftime("%Y%m%d"),
                   "DTEND;VALUE=DATE:" + (start + timedelta(days=1)).strftime("%Y%m%d")]
-        if event["recurring"]:
+        if repeat:
             lines.append("RRULE:FREQ=YEARLY")
         lines += ["SUMMARY:" + escape(title), "DESCRIPTION:" + escape(description),
                   "CATEGORIES:" + escape(event["category"]) + "," + escape(event["type"]),
@@ -136,12 +152,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=ROOT / "data")
     parser.add_argument("--output", type=Path, default=ROOT / "public" / "calendar.ics")
+    parser.add_argument("--google-output", type=Path, default=ROOT / "public" / "calendar-google.ics")
     args = parser.parse_args()
     events = load_events(args.data)
     content = generate(events)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_bytes(content)
     print(f"{len(events)} events -> {args.output}")
+    year = date.today().year
+    years = range(max(2026, year - 1), year + 3)
+    google = generate(events, years=years)
+    args.google_output.parent.mkdir(parents=True, exist_ok=True)
+    args.google_output.write_bytes(google)
+    print(f"{google.count(b'BEGIN:VEVENT')} concrete events -> {args.google_output}")
 
 if __name__ == "__main__":
     main()
