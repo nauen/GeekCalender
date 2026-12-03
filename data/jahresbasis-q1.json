@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "jahresbasis-1818-01-01",
+    "date": "1818-01-01",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Mary Shelleys Frankenstein erscheint",
+    "description": "Der zunächst anonym veröffentlichte Roman verbindet Schauerliteratur mit der Frage nach künstlich erschaffenem Leben.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1921-01-02",
+    "date": "1921-01-02",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Uraufführung von R.U.R.",
+    "description": "Karel Čapeks Theaterstück prägt den Begriff Roboter.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2019-01-03",
+    "date": "2019-01-03",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Chang’e 4 landet auf der Mondrückseite",
+    "description": "Zum ersten Mal gelingt dort eine weiche Landung; der Rover Yutu-2 erkundet die Oberfläche.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_3"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1959-01-04",
+    "date": "1959-01-04",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Luna 1 passiert den Mond",
+    "description": "Die sowjetische Sonde erreicht als erste die Umgebung des Mondes und gelangt in eine Sonnenumlaufbahn.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_4"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2014-01-05",
+    "date": "2014-01-05",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Indiens kryogener Raketenantrieb bewährt sich",
+    "description": "Die GSLV-D5 bringt den Kommunikationssatelliten GSAT-14 ins All.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_5"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1838-01-06",
+    "date": "1838-01-06",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Telegrafie mit Punkten und Strichen",
+    "description": "Alfred Vail und seine Kollegen demonstrieren ein System zur Übertragung codierter Zeichen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_6"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1954-01-07",
+    "date": "1954-01-07",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Georgetown-IBM-Experiment",
+    "description": "Eine öffentliche Vorführung zeigt die maschinelle Übersetzung russischer Sätze ins Englische.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_7"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1973-01-08",
+    "date": "1973-01-08",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Luna 21",
+    "description": "Die Mission transportiert das Mondfahrzeug Lunochod 2 zur Oberfläche.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_8"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1992-01-09",
+    "date": "1992-01-09",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Erste bestätigte Exoplaneten",
+    "description": "Planeten um den Pulsar PSR B1257+12 werden bekanntgegeben.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_9"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1863-01-10",
+    "date": "1863-01-10",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Erste Londoner U-Bahn",
+    "description": "Die Metropolitan Railway eröffnet den öffentlichen Betrieb der ersten unterirdischen Eisenbahn.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_10"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1927-01-11",
+    "date": "1927-01-11",
+    "category": "fantasy",
+    "type": "meilenstein",
+    "title": "Gründungsidee der Filmakademie",
+    "description": "Louis B. Mayer kündigt die Organisation an, die später die Oscars vergibt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_11"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2005-01-12",
+    "date": "2005-01-12",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start der Kometensonde Deep Impact",
+    "description": "Die Mission untersucht den Aufbau des Kometen Tempel 1.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1993-01-13",
+    "date": "1993-01-13",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Endeavour startet zu STS-54",
+    "description": "Die Mission bringt einen Datenrelaissatelliten in die Erdumlaufbahn.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_13"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1973-01-14",
+    "date": "1973-01-14",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Elvis-Konzert per Satellit",
+    "description": "Aloha from Hawaii demonstriert die internationale Reichweite von Live-Satellitenfernsehen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_14"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2005-01-15",
+    "date": "2005-01-15",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "SMART-1 untersucht die Mondchemie",
+    "description": "Die ESA-Mission liefert Messungen zu Elementen an der Mondoberfläche.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_15"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1969-01-16",
+    "date": "1969-01-16",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Sojus 4 und 5 koppeln",
+    "description": "Erstmals verbinden sich zwei bemannte Raumschiffe im Orbit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_16"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1706-01-17",
+    "date": "1706-01-17",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von Benjamin Franklin",
+    "description": "Der Naturforscher und Erfinder untersucht Elektrizität und entwickelt den Blitzableiter.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benjamin_Franklin"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1977-01-18",
+    "date": "1977-01-18",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Erreger der Legionärskrankheit identifiziert",
+    "description": "Forschende der CDC geben die Identifikation eines bis dahin unbekannten Bakteriums bekannt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2024-01-19",
+    "date": "2024-01-19",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Japan erreicht den Mond",
+    "description": "Die Landung von SLIM erfolgt am 19. Januar nach UTC, am 20. Januar nach japanischer Ortszeit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_19"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1920-01-20",
+    "date": "1920-01-20",
+    "category": "scifi",
+    "type": "geburtstag",
+    "title": "Geburtstag von DeForest Kelley",
+    "description": "Der Schauspieler verkörpert Dr. Leonard McCoy in Star Trek.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DeForest_Kelley"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2004-01-21",
+    "date": "2004-01-21",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Softwareproblem auf dem Marsrover Spirit",
+    "description": "Ein Problem mit der Flash-Speicherverwaltung unterbricht die Kommunikation; Ingenieure beheben es aus der Ferne.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_21"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1992-01-22",
+    "date": "1992-01-22",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Roberta Bondar fliegt ins All",
+    "description": "Die Neurologin wird die erste Kanadierin im Weltraum.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_22"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1907-01-23",
+    "date": "1907-01-23",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von Hideki Yukawa",
+    "description": "Der Physiker sagt Mesonen theoretisch voraus und erhält später den Nobelpreis.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hideki_Yukawa"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1947-01-25",
+    "date": "1947-01-25",
+    "category": "gaming",
+    "type": "meilenstein",
+    "title": "Patent für ein frühes elektronisches Spiel",
+    "description": "Thomas T. Goldsmith Jr. und Estle Ray Mann melden ein Spielgerät mit Kathodenstrahlröhre zum Patent an.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_25"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1962-01-26",
+    "date": "1962-01-26",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Ranger 3",
+    "description": "Die unbemannte NASA-Mission soll den Mond erkunden, verfehlt ihn aber.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_26"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1820-01-27",
+    "date": "1820-01-27",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Sichtung der Antarktis",
+    "description": "Die russische Expedition um Bellingshausen und Lasarew gehört zu den ersten dokumentierten Sichtungen des Kontinents.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_27"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1956-01-28",
+    "date": "1956-01-28",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Elvis erstmals im US-weiten Fernsehen",
+    "description": "Der Auftritt in Stage Show zeigt die wachsende Bedeutung des jungen Mediums.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_28"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1926-01-29",
+    "date": "1926-01-29",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von Abdus Salam",
+    "description": "Der Physiker trägt zur Vereinheitlichung der elektromagnetischen und schwachen Wechselwirkung bei.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abdus_Salam"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2013-01-30",
+    "date": "2013-01-30",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Südkoreas Naro-1 erreicht den Orbit",
+    "description": "Mit dem dritten Start gelingt der Trägerrakete die Satellitenmission.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_30"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1966-01-31",
+    "date": "1966-01-31",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Luna 9",
+    "description": "Wenige Tage später gelingt der Sonde die erste weiche Landung auf dem Mond.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/January_31"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1942-02-01",
+    "date": "1942-02-01",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Voice of America beginnt zu senden",
+    "description": "Der Auslandsrundfunk nutzt Kurzwelle, um ein internationales Publikum zu erreichen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1882-02-02",
+    "date": "1882-02-02",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von James Joyce",
+    "description": "Der irische Schriftsteller experimentiert mit Sprache, Mythos und Erzählperspektiven in der modernen Literatur.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Joyce"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1995-02-03",
+    "date": "1995-02-03",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Eileen Collins steuert das Space Shuttle",
+    "description": "Mit STS-63 wird sie die erste Pilotin eines Space Shuttles.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_3"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1967-02-04",
+    "date": "1967-02-04",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Lunar Orbiter 3",
+    "description": "Die Sonde fotografiert mögliche Mondlandeplätze.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_4"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1971-02-05",
+    "date": "1971-02-05",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Apollo 14 landet auf dem Mond",
+    "description": "Alan Shepard und Edgar Mitchell erkunden die Fra-Mauro-Region.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_5"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1959-02-06",
+    "date": "1959-02-06",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Jack Kilby meldet den integrierten Schaltkreis zum Patent an",
+    "description": "Die Integration elektronischer Bauelemente auf einem Chip ermöglicht die spätere Mikroelektronik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_6"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-02-07",
+    "date": "2001-02-07",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Das ISS-Labor Destiny startet",
+    "description": "Atlantis transportiert das US-amerikanische Forschungsmodul zur Raumstation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_7"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1974-02-08",
+    "date": "1974-02-08",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Skylab 4 kehrt zur Erde zurück",
+    "description": "Die letzte Skylab-Besatzung beendet ihren rund 84 Tage dauernden Aufenthalt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_8"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1913-02-09",
+    "date": "1913-02-09",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Große Meteorprozession von 1913",
+    "description": "Eine ungewöhnliche Folge langsam wandernder Meteore wird in Nordamerika beobachtet.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_9"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1996-02-10",
+    "date": "1996-02-10",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Deep Blue gewinnt gegen Kasparow",
+    "description": "IBMs Schachcomputer gewinnt erstmals eine Partie gegen den amtierenden Weltmeister unter regulären Turnierbedingungen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_10"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1938-02-11",
+    "date": "1938-02-11",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Science-Fiction im frühen Fernsehen",
+    "description": "Die BBC sendet eine Bearbeitung von Čapeks Roboterdrama R.U.R.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_11"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-02-12",
+    "date": "2001-02-12",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "NEAR Shoemaker landet auf Eros",
+    "description": "Erstmals erreicht eine Raumsonde die Oberfläche eines Asteroiden.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2012-02-13",
+    "date": "2012-02-13",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erster Flug der Vega-Trägerrakete",
+    "description": "Die ESA erweitert Europas Möglichkeiten zum Transport kleinerer Satelliten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_13"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1876-02-14",
+    "date": "1876-02-14",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Patentanmeldungen zum Telefon",
+    "description": "Alexander Graham Bell und Elisha Gray reichen am selben Tag Unterlagen zu telefonischen Erfindungen ein.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_14"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2003-02-15",
+    "date": "2003-02-15",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Letzter Start der Ariane 4",
+    "description": "Nach vielen erfolgreichen Missionen endet die Einsatzzeit der europäischen Trägerrakete.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_15"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1978-02-16",
+    "date": "1978-02-16",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Erstes Computer Bulletin Board System",
+    "description": "Das Chicagoer CBBS ermöglicht den Austausch von Nachrichten über Modemverbindungen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_16"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1996-02-17",
+    "date": "1996-02-17",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von NEAR Shoemaker",
+    "description": "Die NASA-Mission wird später den Asteroiden Eros umkreisen und auf ihm landen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_17"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2021-02-18",
+    "date": "2021-02-18",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Perseverance landet auf dem Mars",
+    "description": "Im Jezero-Krater beginnt die Suche nach Spuren früherer Lebensbedingungen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1960-02-19",
+    "date": "1960-02-19",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Chinas Forschungsrakete T-7",
+    "description": "Der Flug einer T-7-Vorläuferversion ist ein früher Meilenstein des chinesischen Raumfahrtprogramms.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_19"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1968-02-20",
+    "date": "1968-02-20",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Gründung der China Academy of Space Technology",
+    "description": "Die Einrichtung entwickelt chinesische Satelliten und Raumfahrzeuge.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_20"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1878-02-21",
+    "date": "1878-02-21",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Erstes Telefonverzeichnis",
+    "description": "In New Haven erscheint eine Liste der dort angeschlossenen Telefonteilnehmer.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_21"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1997-02-22",
+    "date": "1997-02-22",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Dolly wird der Öffentlichkeit vorgestellt",
+    "description": "Das aus einer adulten Körperzelle geklonte Schaf löst eine Debatte über Klontechnik aus.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dolly_(sheep)"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2008-02-23",
+    "date": "2008-02-23",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Japan startet WINDS",
+    "description": "Der experimentelle Satellit dient der Erforschung schneller Internetverbindungen aus dem Orbit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_23"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2011-02-24",
+    "date": "2011-02-24",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Discovery startet zum letzten Mal",
+    "description": "STS-133 ist der letzte Flug des vielfach eingesetzten Space Shuttles.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_24"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1901-02-25",
+    "date": "1901-02-25",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von Zeppo Marx",
+    "description": "Der Schauspieler und Erfinder arbeitet später auch an technischen Patenten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeppo_Marx"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1966-02-26",
+    "date": "1966-02-26",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erster Flug der Saturn IB",
+    "description": "Die AS-201-Mission testet Technik für das Apollo-Programm.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/February_26"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1996-02-27",
+    "date": "1996-02-27",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Pokémon Rot und Grün erscheinen",
+    "description": "Die ersten Pokémon-Spiele kommen in Japan für den Game Boy heraus.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pokémon_Red_and_Blue"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1953-02-28",
+    "date": "1953-02-28",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Watson und Crick finden das DNA-Strukturmodell",
+    "description": "Die Doppelhelix erklärt, wie genetische Information gespeichert und kopiert werden kann.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DNA"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1860-02-29",
+    "date": "1860-02-29",
+    "category": "informatik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Herman Hollerith",
+    "description": "Seine Lochkartentechnik beschleunigt die maschinelle Verarbeitung großer Datenmengen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herman_Hollerith"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2002-03-01",
+    "date": "2002-03-01",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start des Umweltsatelliten Envisat",
+    "description": "Der ESA-Satellit beobachtet Atmosphäre, Ozeane und Landflächen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1995-03-02",
+    "date": "1995-03-02",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "ASTRO-2 startet ins All",
+    "description": "Endeavour transportiert astronomische Instrumente zur Beobachtung im Ultraviolettbereich.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1969-03-03",
+    "date": "1969-03-03",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Apollo 9",
+    "description": "Die Mission erprobt die Mondlandefähre in der Erdumlaufbahn.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_3"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1852-03-04",
+    "date": "1852-03-04",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von Lady Gregory",
+    "description": "Die irische Autorin und Dramatikerin sammelt und bearbeitet keltische Mythen und Sagen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lady_Gregory"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1981-03-05",
+    "date": "1981-03-05",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Sinclair ZX81 erscheint",
+    "description": "Der preiswerte britische Heimcomputer macht Programmieren für viele Haushalte zugänglich.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_5"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1904-03-06",
+    "date": "1904-03-06",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Entdeckung von Coatsland",
+    "description": "Die schottische Antarktisexpedition kartiert einen bis dahin unbekannten Küstenabschnitt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_6"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1876-03-07",
+    "date": "1876-03-07",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Bell erhält das Telefonpatent",
+    "description": "Das Patent wird zu einem entscheidenden Schritt in der Geschichte der Sprachkommunikation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_7"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-03-08",
+    "date": "2001-03-08",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "ISS-Expedition 2 startet",
+    "description": "Discovery bringt die nächste Langzeitbesatzung zur Internationalen Raumstation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_8"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2011-03-09",
+    "date": "2011-03-09",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Discovery beendet ihre Raumfahrtkarriere",
+    "description": "Nach 39 Missionen landet das Space Shuttle zum letzten Mal.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_9"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1876-03-10",
+    "date": "1876-03-10",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Erster erfolgreicher Telefonversuch von Bell",
+    "description": "Eine verständliche Sprachbotschaft erreicht seinen Assistenten über die Leitung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_10"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2008-03-11",
+    "date": "2008-03-11",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Japanisches ISS-Modul Kibō unterwegs",
+    "description": "Endeavour bringt das erste Bauteil des japanischen Forschungslabors ins All.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_11"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1989-03-12",
+    "date": "1989-03-12",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Tim Berners-Lee schlägt das WWW vor",
+    "description": "Ein Konzept zur Vernetzung von Informationen am CERN wird zur Grundlage des World Wide Web.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1781-03-13",
+    "date": "1781-03-13",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Wilhelm Herschel entdeckt Uranus",
+    "description": "Die Beobachtung erweitert die bekannte Zahl der Planeten des Sonnensystems.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uranus"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1879-03-14",
+    "date": "1879-03-14",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von Albert Einstein",
+    "description": "Relativitätstheorie und Arbeiten zum photoelektrischen Effekt prägen die moderne Physik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Einstein"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1930-03-15",
+    "date": "1930-03-15",
+    "category": "elektronik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Schores Alfjorow",
+    "description": "Seine Arbeiten an Halbleiter-Heterostrukturen ermöglichen wichtige optoelektronische Bauelemente.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zhores_Alferov"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1966-03-16",
+    "date": "1966-03-16",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Gemini 8 koppelt im Orbit",
+    "description": "Neil Armstrong und David Scott führen die erste Kopplung zweier Raumfahrzeuge aus.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_16"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1958-03-17",
+    "date": "1958-03-17",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Vanguard 1",
+    "description": "Der kleine Satellit nutzt Solarzellen und verbleibt sehr lange in der Erdumlaufbahn.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_17"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1899-03-18",
+    "date": "1899-03-18",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Saturnmond Phoebe entdeckt",
+    "description": "William Henry Pickering identifiziert den Mond auf fotografischen Aufnahmen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1979-03-19",
+    "date": "1979-03-19",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "C-SPAN beginnt Fernsehübertragungen",
+    "description": "Die Technik macht Sitzungen des US-Repräsentantenhauses für das Fernsehpublikum zugänglich.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_19"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2015-03-20",
+    "date": "2015-03-20",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Totale Sonnenfinsternis zur Tagundnachtgleiche",
+    "description": "Die Finsternis ist unter anderem über dem Nordatlantik und in Teilen Europas zu beobachten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_20"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1965-03-21",
+    "date": "1965-03-21",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Ranger 9",
+    "description": "Die Sonde überträgt Nahaufnahmen des Mondes vor ihrem geplanten Aufprall.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_21"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1960-03-22",
+    "date": "1960-03-22",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Laserpatent für Schawlow und Townes",
+    "description": "Das Patent beschreibt Grundlagen der Erzeugung kohärenten Lichts.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_22"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-03-23",
+    "date": "2001-03-23",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Raumstation Mir beendet ihre Mission",
+    "description": "Nach 15 Jahren im Orbit wird die Station kontrolliert zum Wiedereintritt gebracht.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_23"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1998-03-24",
+    "date": "1998-03-24",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Computergestützte Navigation bei einer Knochenoperation",
+    "description": "In Regensburg demonstriert Rüdiger Marmulla die Anwendung digitaler Navigation in der Chirurgie.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_24"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1979-03-25",
+    "date": "1979-03-25",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Columbia erreicht das Kennedy Space Center",
+    "description": "Der erste für den Raumflug bestimmte Shuttle-Orbiter wird für seinen Jungfernflug vorbereitet.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_25"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1953-03-26",
+    "date": "1953-03-26",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Jonas Salk berichtet über seinen Polio-Impfstoff",
+    "description": "Die Entwicklung ermöglicht später großangelegte Impfprogramme gegen Kinderlähmung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonas_Salk"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1968-03-27",
+    "date": "1968-03-27",
+    "category": "raumfahrt",
+    "type": "todestag",
+    "title": "Todestag von Juri Gagarin",
+    "description": "Der erste Mensch im Weltraum stirbt bei einem Trainingsflug.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1802-03-28",
+    "date": "1802-03-28",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Asteroid Pallas entdeckt",
+    "description": "Heinrich Wilhelm Olbers identifiziert den zweiten damals bekannten Asteroiden.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_28"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1974-03-29",
+    "date": "1974-03-29",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Mariner 10 passiert Merkur",
+    "description": "Die Sonde übermittelt erstmals Nahaufnahmen des innersten Planeten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_29"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2017-03-30",
+    "date": "2017-03-30",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erster Wiederflug einer Falcon-9-Erststufe",
+    "description": "SpaceX setzt eine bereits geflogene Stufe erneut für einen Satellitenstart ein.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_30"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1966-03-31",
+    "date": "1966-03-31",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Luna 10",
+    "description": "Die sowjetische Sonde wird zum ersten künstlichen Satelliten des Mondes.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/March_31"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  }
+]
