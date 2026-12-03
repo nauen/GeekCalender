@@ -1,0 +1,5897 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GeekCalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GeekCalender
+BEGIN:VEVENT
+UID:jahresbasis-1818-01-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000101
+DTEND;VALUE=DATE:20000102
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Mary Shelleys Frankenstein erscheint (1818)
+DESCRIPTION:Der zunächst anonym veröffentlichte Roman verbindet Schauerli
+ teratur mit der Frage nach künstlich erschaffenem Leben.\n\nOriginaldatum
+ : 1818-01-01\n\nQuellen:\nhttps://en.wikipedia.org/wiki/January_1
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1921-01-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000102
+DTEND;VALUE=DATE:20000103
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Uraufführung von R.U.R. (1921)
+DESCRIPTION:Karel Čapeks Theaterstück prägt den Begriff Roboter.\n\nOrig
+ inaldatum: 1921-01-02\n\nQuellen:\nhttps://en.wikipedia.org/wiki/January_2
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2019-01-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20190103
+DTEND;VALUE=DATE:20190104
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Chang’e 4 landet auf der Mondrückseite (2019)
+DESCRIPTION:Zum ersten Mal gelingt dort eine weiche Landung\; der Rover Yut
+ u-2 erkundet die Oberfläche.\n\nOriginaldatum: 2019-01-03\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/January_3
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1959-01-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000104
+DTEND;VALUE=DATE:20000105
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Luna 1 passiert den Mond (1959)
+DESCRIPTION:Die sowjetische Sonde erreicht als erste die Umgebung des Monde
+ s und gelangt in eine Sonnenumlaufbahn.\n\nOriginaldatum: 1959-01-04\n\nQu
+ ellen:\nhttps://en.wikipedia.org/wiki/January_4
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2014-01-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20140105
+DTEND;VALUE=DATE:20140106
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Indiens kryogener Raketenantrieb bewährt sich (2014)
+DESCRIPTION:Die GSLV-D5 bringt den Kommunikationssatelliten GSAT-14 ins All
+ .\n\nOriginaldatum: 2014-01-05\n\nQuellen:\nhttps://en.wikipedia.org/wiki/
+ January_5
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1838-01-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000106
+DTEND;VALUE=DATE:20000107
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Telegrafie mit Punkten und Strichen (1838)
+DESCRIPTION:Alfred Vail und seine Kollegen demonstrieren ein System zur Üb
+ ertragung codierter Zeichen.\n\nOriginaldatum: 1838-01-06\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/January_6
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1954-01-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000107
+DTEND;VALUE=DATE:20000108
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Georgetown-IBM-Experiment (1954)
+DESCRIPTION:Eine öffentliche Vorführung zeigt die maschinelle Übersetzun
+ g russischer Sätze ins Englische.\n\nOriginaldatum: 1954-01-07\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/January_7
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1973-01-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000108
+DTEND;VALUE=DATE:20000109
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Luna 21 (1973)
+DESCRIPTION:Die Mission transportiert das Mondfahrzeug Lunochod 2 zur Oberf
+ läche.\n\nOriginaldatum: 1973-01-08\n\nQuellen:\nhttps://en.wikipedia.org
+ /wiki/January_8
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1992-01-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000109
+DTEND;VALUE=DATE:20000110
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erste bestätigte Exoplaneten (1992)
+DESCRIPTION:Planeten um den Pulsar PSR B1257+12 werden bekanntgegeben.\n\nO
+ riginaldatum: 1992-01-09\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Januar
+ y_9
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1863-01-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000110
+DTEND;VALUE=DATE:20000111
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Erste Londoner U-Bahn (1863)
+DESCRIPTION:Die Metropolitan Railway eröffnet den öffentlichen Betrieb de
+ r ersten unterirdischen Eisenbahn.\n\nOriginaldatum: 1863-01-10\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/January_10
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1927-01-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000111
+DTEND;VALUE=DATE:20000112
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Gründungsidee der Filmakademie (1927)
+DESCRIPTION:Louis B. Mayer kündigt die Organisation an\, die später die O
+ scars vergibt.\n\nOriginaldatum: 1927-01-11\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/January_11
+CATEGORIES:fantasy,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2005-01-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20050112
+DTEND;VALUE=DATE:20050113
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start der Kometensonde Deep Impact (2005)
+DESCRIPTION:Die Mission untersucht den Aufbau des Kometen Tempel 1.\n\nOrig
+ inaldatum: 2005-01-12\n\nQuellen:\nhttps://en.wikipedia.org/wiki/January_1
+ 2
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1993-01-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000113
+DTEND;VALUE=DATE:20000114
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Endeavour startet zu STS-54 (1993)
+DESCRIPTION:Die Mission bringt einen Datenrelaissatelliten in die Erdumlauf
+ bahn.\n\nOriginaldatum: 1993-01-13\n\nQuellen:\nhttps://en.wikipedia.org/w
+ iki/January_13
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1973-01-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000114
+DTEND;VALUE=DATE:20000115
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Elvis-Konzert per Satellit (1973)
+DESCRIPTION:Aloha from Hawaii demonstriert die internationale Reichweite vo
+ n Live-Satellitenfernsehen.\n\nOriginaldatum: 1973-01-14\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/January_14
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2005-01-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20050115
+DTEND;VALUE=DATE:20050116
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 SMART-1 untersucht die Mondchemie (2005)
+DESCRIPTION:Die ESA-Mission liefert Messungen zu Elementen an der Mondoberf
+ läche.\n\nOriginaldatum: 2005-01-15\n\nQuellen:\nhttps://en.wikipedia.org
+ /wiki/January_15
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-01-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000116
+DTEND;VALUE=DATE:20000117
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Sojus 4 und 5 koppeln (1969)
+DESCRIPTION:Erstmals verbinden sich zwei bemannte Raumschiffe im Orbit.\n\n
+ Originaldatum: 1969-01-16\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Janua
+ ry_16
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1706-01-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000117
+DTEND;VALUE=DATE:20000118
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Benjamin Franklin (1706)
+DESCRIPTION:Der Naturforscher und Erfinder untersucht Elektrizität und ent
+ wickelt den Blitzableiter.\n\nOriginaldatum: 1706-01-17\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/Benjamin_Franklin
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1977-01-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000118
+DTEND;VALUE=DATE:20000119
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erreger der Legionärskrankheit identifiziert (1977)
+DESCRIPTION:Forschende der CDC geben die Identifikation eines bis dahin unb
+ ekannten Bakteriums bekannt.\n\nOriginaldatum: 1977-01-18\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/January_18
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2024-01-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240119
+DTEND;VALUE=DATE:20240120
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Japan erreicht den Mond (2024)
+DESCRIPTION:Die Landung von SLIM erfolgt am 19. Januar nach UTC\, am 20. Ja
+ nuar nach japanischer Ortszeit.\n\nOriginaldatum: 2024-01-19\n\nQuellen:\n
+ https://en.wikipedia.org/wiki/January_19
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1920-01-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000120
+DTEND;VALUE=DATE:20000121
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Geburtstag von DeForest Kelley (1920)
+DESCRIPTION:Der Schauspieler verkörpert Dr. Leonard McCoy in Star Trek.\n\
+ nOriginaldatum: 1920-01-20\n\nQuellen:\nhttps://en.wikipedia.org/wiki/DeFo
+ rest_Kelley
+CATEGORIES:scifi,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2004-01-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20040121
+DTEND;VALUE=DATE:20040122
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Softwareproblem auf dem Marsrover Spirit (2004)
+DESCRIPTION:Ein Problem mit der Flash-Speicherverwaltung unterbricht die Ko
+ mmunikation\; Ingenieure beheben es aus der Ferne.\n\nOriginaldatum: 2004-
+ 01-21\n\nQuellen:\nhttps://en.wikipedia.org/wiki/January_21
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1992-01-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000122
+DTEND;VALUE=DATE:20000123
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Roberta Bondar fliegt ins All (1992)
+DESCRIPTION:Die Neurologin wird die erste Kanadierin im Weltraum.\n\nOrigin
+ aldatum: 1992-01-22\n\nQuellen:\nhttps://en.wikipedia.org/wiki/January_22
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1907-01-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000123
+DTEND;VALUE=DATE:20000124
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Hideki Yukawa (1907)
+DESCRIPTION:Der Physiker sagt Mesonen theoretisch voraus und erhält späte
+ r den Nobelpreis.\n\nOriginaldatum: 1907-01-23\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/Hideki_Yukawa
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:macintosh-debut@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000124
+DTEND;VALUE=DATE:20000125
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Apple Macintosh vorgestellt (1984)
+DESCRIPTION:Apple präsentiert den Macintosh mit grafischer Benutzeroberfl
+ äche und Maus.\n\nOriginaldatum: 1984-01-24\n\nQuellen:\nhttps://computer
+ history.org/apple-timeline/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1947-01-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000125
+DTEND;VALUE=DATE:20000126
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Patent für ein frühes elektronisches Spiel (1947)
+DESCRIPTION:Thomas T. Goldsmith Jr. und Estle Ray Mann melden ein Spielger
+ ät mit Kathodenstrahlröhre zum Patent an.\n\nOriginaldatum: 1947-01-25\n
+ \nQuellen:\nhttps://en.wikipedia.org/wiki/January_25
+CATEGORIES:gaming,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1962-01-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000126
+DTEND;VALUE=DATE:20000127
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Ranger 3 (1962)
+DESCRIPTION:Die unbemannte NASA-Mission soll den Mond erkunden\, verfehlt i
+ hn aber.\n\nOriginaldatum: 1962-01-26\n\nQuellen:\nhttps://en.wikipedia.or
+ g/wiki/January_26
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1820-01-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000127
+DTEND;VALUE=DATE:20000128
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Sichtung der Antarktis (1820)
+DESCRIPTION:Die russische Expedition um Bellingshausen und Lasarew gehört 
+ zu den ersten dokumentierten Sichtungen des Kontinents.\n\nOriginaldatum: 
+ 1820-01-27\n\nQuellen:\nhttps://en.wikipedia.org/wiki/January_27
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1956-01-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000128
+DTEND;VALUE=DATE:20000129
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Elvis erstmals im US-weiten Fernsehen (1956)
+DESCRIPTION:Der Auftritt in Stage Show zeigt die wachsende Bedeutung des ju
+ ngen Mediums.\n\nOriginaldatum: 1956-01-28\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/January_28
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1926-01-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000129
+DTEND;VALUE=DATE:20000130
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Abdus Salam (1926)
+DESCRIPTION:Der Physiker trägt zur Vereinheitlichung der elektromagnetisch
+ en und schwachen Wechselwirkung bei.\n\nOriginaldatum: 1926-01-29\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/Abdus_Salam
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2013-01-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20130130
+DTEND;VALUE=DATE:20130131
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Südkoreas Naro-1 erreicht den Orbit (2013)
+DESCRIPTION:Mit dem dritten Start gelingt der Trägerrakete die Satellitenm
+ ission.\n\nOriginaldatum: 2013-01-30\n\nQuellen:\nhttps://en.wikipedia.org
+ /wiki/January_30
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1966-01-31@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000131
+DTEND;VALUE=DATE:20000201
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Luna 9 (1966)
+DESCRIPTION:Wenige Tage später gelingt der Sonde die erste weiche Landung 
+ auf dem Mond.\n\nOriginaldatum: 1966-01-31\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/January_31
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1942-02-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000201
+DTEND;VALUE=DATE:20000202
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Voice of America beginnt zu senden (1942)
+DESCRIPTION:Der Auslandsrundfunk nutzt Kurzwelle\, um ein internationales P
+ ublikum zu erreichen.\n\nOriginaldatum: 1942-02-01\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/February_1
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1949-02-02@nauen.github.io
+DTSTAMP:20261203T110000Z
+LAST-MODIFIED:20261203T110000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20000202
+DTEND;VALUE=DATE:20000203
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Geburtstag von Brent Spiner (1949)
+DESCRIPTION:Der Schauspieler verkörpert den Androiden Data in Star Trek: T
+ he Next Generation und weiteren Star-Trek-Produktionen.\n\nOriginaldatum: 
+ 1949-02-02\n\nQuellen:\nhttps://www.dailystartreknews.com/read/today-in-st
+ ar-trek-history-brent-spiner-is-born\nhttps://www.tvinsider.com/people/bre
+ nt-spiner/
+CATEGORIES:scifi,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1995-02-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000203
+DTEND;VALUE=DATE:20000204
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Eileen Collins steuert das Space Shuttle (1995)
+DESCRIPTION:Mit STS-63 wird sie die erste Pilotin eines Space Shuttles.\n\n
+ Originaldatum: 1995-02-03\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Febru
+ ary_3
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1967-02-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000204
+DTEND;VALUE=DATE:20000205
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Lunar Orbiter 3 (1967)
+DESCRIPTION:Die Sonde fotografiert mögliche Mondlandeplätze.\n\nOriginald
+ atum: 1967-02-04\n\nQuellen:\nhttps://en.wikipedia.org/wiki/February_4
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1971-02-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000205
+DTEND;VALUE=DATE:20000206
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Apollo 14 landet auf dem Mond (1971)
+DESCRIPTION:Alan Shepard und Edgar Mitchell erkunden die Fra-Mauro-Region.\
+ n\nOriginaldatum: 1971-02-05\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Fe
+ bruary_5
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1959-02-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000206
+DTEND;VALUE=DATE:20000207
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Jack Kilby meldet den integrierten Schaltkreis zum Patent an (
+ 1959)
+DESCRIPTION:Die Integration elektronischer Bauelemente auf einem Chip ermö
+ glicht die spätere Mikroelektronik.\n\nOriginaldatum: 1959-02-06\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/February_6
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-02-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20010207
+DTEND;VALUE=DATE:20010208
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Das ISS-Labor Destiny startet (2001)
+DESCRIPTION:Atlantis transportiert das US-amerikanische Forschungsmodul zur
+  Raumstation.\n\nOriginaldatum: 2001-02-07\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/February_7
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1974-02-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000208
+DTEND;VALUE=DATE:20000209
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Skylab 4 kehrt zur Erde zurück (1974)
+DESCRIPTION:Die letzte Skylab-Besatzung beendet ihren rund 84 Tage dauernde
+ n Aufenthalt.\n\nOriginaldatum: 1974-02-08\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/February_8
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1913-02-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000209
+DTEND;VALUE=DATE:20000210
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Große Meteorprozession von 1913 (1913)
+DESCRIPTION:Eine ungewöhnliche Folge langsam wandernder Meteore wird in No
+ rdamerika beobachtet.\n\nOriginaldatum: 1913-02-09\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/February_9
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1996-02-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000210
+DTEND;VALUE=DATE:20000211
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Deep Blue gewinnt gegen Kasparow (1996)
+DESCRIPTION:IBMs Schachcomputer gewinnt erstmals eine Partie gegen den amti
+ erenden Weltmeister unter regulären Turnierbedingungen.\n\nOriginaldatum:
+  1996-02-10\n\nQuellen:\nhttps://en.wikipedia.org/wiki/February_10
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1938-02-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000211
+DTEND;VALUE=DATE:20000212
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Science-Fiction im frühen Fernsehen (1938)
+DESCRIPTION:Die BBC sendet eine Bearbeitung von Čapeks Roboterdrama R.U.R.
+ \n\nOriginaldatum: 1938-02-11\n\nQuellen:\nhttps://en.wikipedia.org/wiki/F
+ ebruary_11
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-02-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20010212
+DTEND;VALUE=DATE:20010213
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 NEAR Shoemaker landet auf Eros (2001)
+DESCRIPTION:Erstmals erreicht eine Raumsonde die Oberfläche eines Asteroid
+ en.\n\nOriginaldatum: 2001-02-12\n\nQuellen:\nhttps://en.wikipedia.org/wik
+ i/February_12
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2012-02-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20120213
+DTEND;VALUE=DATE:20120214
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Flug der Vega-Trägerrakete (2012)
+DESCRIPTION:Die ESA erweitert Europas Möglichkeiten zum Transport kleinere
+ r Satelliten.\n\nOriginaldatum: 2012-02-13\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/February_13
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1876-02-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000214
+DTEND;VALUE=DATE:20000215
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Patentanmeldungen zum Telefon (1876)
+DESCRIPTION:Alexander Graham Bell und Elisha Gray reichen am selben Tag Unt
+ erlagen zu telefonischen Erfindungen ein.\n\nOriginaldatum: 1876-02-14\n\n
+ Quellen:\nhttps://en.wikipedia.org/wiki/February_14
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2003-02-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20030215
+DTEND;VALUE=DATE:20030216
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Letzter Start der Ariane 4 (2003)
+DESCRIPTION:Nach vielen erfolgreichen Missionen endet die Einsatzzeit der e
+ uropäischen Trägerrakete.\n\nOriginaldatum: 2003-02-15\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/February_15
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1978-02-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000216
+DTEND;VALUE=DATE:20000217
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Erstes Computer Bulletin Board System (1978)
+DESCRIPTION:Das Chicagoer CBBS ermöglicht den Austausch von Nachrichten ü
+ ber Modemverbindungen.\n\nOriginaldatum: 1978-02-16\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/February_16
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1996-02-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000217
+DTEND;VALUE=DATE:20000218
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von NEAR Shoemaker (1996)
+DESCRIPTION:Die NASA-Mission wird später den Asteroiden Eros umkreisen und
+  auf ihm landen.\n\nOriginaldatum: 1996-02-17\n\nQuellen:\nhttps://en.wiki
+ pedia.org/wiki/February_17
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2021-02-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210218
+DTEND;VALUE=DATE:20210219
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Perseverance landet auf dem Mars (2021)
+DESCRIPTION:Im Jezero-Krater beginnt die Suche nach Spuren früherer Lebens
+ bedingungen.\n\nOriginaldatum: 2021-02-18\n\nQuellen:\nhttps://en.wikipedi
+ a.org/wiki/February_18
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1960-02-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000219
+DTEND;VALUE=DATE:20000220
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Chinas Forschungsrakete T-7 (1960)
+DESCRIPTION:Der Flug einer T-7-Vorläuferversion ist ein früher Meilenstei
+ n des chinesischen Raumfahrtprogramms.\n\nOriginaldatum: 1960-02-19\n\nQue
+ llen:\nhttps://en.wikipedia.org/wiki/February_19
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1968-02-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000220
+DTEND;VALUE=DATE:20000221
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Gründung der China Academy of Space Technology (1968)
+DESCRIPTION:Die Einrichtung entwickelt chinesische Satelliten und Raumfahrz
+ euge.\n\nOriginaldatum: 1968-02-20\n\nQuellen:\nhttps://en.wikipedia.org/w
+ iki/February_20
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1878-02-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000221
+DTEND;VALUE=DATE:20000222
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Erstes Telefonverzeichnis (1878)
+DESCRIPTION:In New Haven erscheint eine Liste der dort angeschlossenen Tele
+ fonteilnehmer.\n\nOriginaldatum: 1878-02-21\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/February_21
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1997-02-22@nauen.github.io
+DTSTAMP:20261203T110000Z
+LAST-MODIFIED:20261203T110000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20000222
+DTEND;VALUE=DATE:20000223
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Dolly wird der Öffentlichkeit vorgestellt (1997)
+DESCRIPTION:Das aus einer adulten Körperzelle geklonte Schaf löst eine De
+ batte über Klontechnik aus.\n\nOriginaldatum: 1997-02-22\n\nQuellen:\nhtt
+ ps://www.nms.ac.uk/discover-catalogue/the-story-of-dolly-the-sheep
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2008-02-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20080223
+DTEND;VALUE=DATE:20080224
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Japan startet WINDS (2008)
+DESCRIPTION:Der experimentelle Satellit dient der Erforschung schneller Int
+ ernetverbindungen aus dem Orbit.\n\nOriginaldatum: 2008-02-23\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/February_23
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2011-02-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20110224
+DTEND;VALUE=DATE:20110225
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Discovery startet zum letzten Mal (2011)
+DESCRIPTION:STS-133 ist der letzte Flug des vielfach eingesetzten Space Shu
+ ttles.\n\nOriginaldatum: 2011-02-24\n\nQuellen:\nhttps://en.wikipedia.org/
+ wiki/February_24
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1917-02-25@nauen.github.io
+DTSTAMP:20261203T110000Z
+LAST-MODIFIED:20261203T110000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20000225
+DTEND;VALUE=DATE:20000226
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Geburtstag von Anthony Burgess (1917)
+DESCRIPTION:Sein dystopischer Roman Uhrwerk Orange behandelt Gewalt\, Manip
+ ulation und die Frage nach dem freien Willen.\n\nOriginaldatum: 1917-02-25
+ \n\nQuellen:\nhttps://www.anthonyburgess.org/about-anthony-burgess/\nhttps
+ ://sf-encyclopedia.com/entry/burgess_anthony
+CATEGORIES:scifi,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1966-02-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000226
+DTEND;VALUE=DATE:20000227
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Flug der Saturn IB (1966)
+DESCRIPTION:Die AS-201-Mission testet Technik für das Apollo-Programm.\n\n
+ Originaldatum: 1966-02-26\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Febru
+ ary_26
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1996-02-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000227
+DTEND;VALUE=DATE:20000228
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Pokémon Rot und Grün erscheinen (1996)
+DESCRIPTION:Die ersten Pokémon-Spiele kommen in Japan für den Game Boy he
+ raus.\n\nOriginaldatum: 1996-02-27\n\nQuellen:\nhttps://en.wikipedia.org/w
+ iki/Pokémon_Red_and_Blue
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1953-02-28@nauen.github.io
+DTSTAMP:20261203T110000Z
+LAST-MODIFIED:20261203T110000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20000228
+DTEND;VALUE=DATE:20000229
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Watson und Crick finden das DNA-Strukturmodell (1953)
+DESCRIPTION:Auf Grundlage der Forschung von Rosalind Franklin\, Maurice Wil
+ kins und anderen entwickeln Watson und Crick das Doppelhelixmodell der DNA
+ .\n\nOriginaldatum: 1953-02-28\n\nQuellen:\nhttps://circulatingnow.nlm.nih
+ .gov/2026/04/23/national-dna-day-reflecting-on-crick-and-watson/\nhttps://
+ www.deutsches-patent-und-markenamt.de/english/our_office/publications/inge
+ niouswomen/rosalindfranklin/index.html
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1860-02-29@nauen.github.io
+DTSTAMP:20261203T110000Z
+LAST-MODIFIED:20261203T110000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20000229
+DTEND;VALUE=DATE:20000301
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Geburtstag von Herman Hollerith (1860)
+DESCRIPTION:Seine Lochkartentechnik beschleunigt die maschinelle Verarbeitu
+ ng großer Datenmengen.\n\nOriginaldatum: 1860-02-29\n\nQuellen:\nhttps://
+ findingaids.loc.gov/repositories/19/resources/2225\nhttps://mathshistory.s
+ t-andrews.ac.uk/Biographies/Hollerith/
+CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2002-03-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20020301
+DTEND;VALUE=DATE:20020302
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start des Umweltsatelliten Envisat (2002)
+DESCRIPTION:Der ESA-Satellit beobachtet Atmosphäre\, Ozeane und Landfläch
+ en.\n\nOriginaldatum: 2002-03-01\n\nQuellen:\nhttps://en.wikipedia.org/wik
+ i/March_1
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1995-03-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000302
+DTEND;VALUE=DATE:20000303
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 ASTRO-2 startet ins All (1995)
+DESCRIPTION:Endeavour transportiert astronomische Instrumente zur Beobachtu
+ ng im Ultraviolettbereich.\n\nOriginaldatum: 1995-03-02\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/March_2
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-03-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000303
+DTEND;VALUE=DATE:20000304
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Apollo 9 (1969)
+DESCRIPTION:Die Mission erprobt die Mondlandefähre in der Erdumlaufbahn.\n
+ \nOriginaldatum: 1969-03-03\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Mar
+ ch_3
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1852-03-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000304
+DTEND;VALUE=DATE:20000305
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von Lady Gregory (1852)
+DESCRIPTION:Die irische Autorin und Dramatikerin sammelt und bearbeitet kel
+ tische Mythen und Sagen.\n\nOriginaldatum: 1852-03-04\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/Lady_Gregory
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1981-03-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000305
+DTEND;VALUE=DATE:20000306
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Sinclair ZX81 erscheint (1981)
+DESCRIPTION:Der preiswerte britische Heimcomputer macht Programmieren für 
+ viele Haushalte zugänglich.\n\nOriginaldatum: 1981-03-05\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/March_5
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1904-03-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000306
+DTEND;VALUE=DATE:20000307
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Entdeckung von Coatsland (1904)
+DESCRIPTION:Die schottische Antarktisexpedition kartiert einen bis dahin un
+ bekannten Küstenabschnitt.\n\nOriginaldatum: 1904-03-06\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/March_6
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1876-03-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000307
+DTEND;VALUE=DATE:20000308
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Bell erhält das Telefonpatent (1876)
+DESCRIPTION:Das Patent wird zu einem entscheidenden Schritt in der Geschich
+ te der Sprachkommunikation.\n\nOriginaldatum: 1876-03-07\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/March_7
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-03-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20010308
+DTEND;VALUE=DATE:20010309
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 ISS-Expedition 2 startet (2001)
+DESCRIPTION:Discovery bringt die nächste Langzeitbesatzung zur Internation
+ alen Raumstation.\n\nOriginaldatum: 2001-03-08\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/March_8
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2011-03-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20110309
+DTEND;VALUE=DATE:20110310
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Discovery beendet ihre Raumfahrtkarriere (2011)
+DESCRIPTION:Nach 39 Missionen landet das Space Shuttle zum letzten Mal.\n\n
+ Originaldatum: 2011-03-09\n\nQuellen:\nhttps://en.wikipedia.org/wiki/March
+ _9
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1876-03-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000310
+DTEND;VALUE=DATE:20000311
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Erster erfolgreicher Telefonversuch von Bell (1876)
+DESCRIPTION:Eine verständliche Sprachbotschaft erreicht seinen Assistenten
+  über die Leitung.\n\nOriginaldatum: 1876-03-10\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/March_10
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2008-03-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20080311
+DTEND;VALUE=DATE:20080312
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Japanisches ISS-Modul Kibō unterwegs (2008)
+DESCRIPTION:Endeavour bringt das erste Bauteil des japanischen Forschungsla
+ bors ins All.\n\nOriginaldatum: 2008-03-11\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/March_11
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1989-03-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000312
+DTEND;VALUE=DATE:20000313
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Tim Berners-Lee schlägt das WWW vor (1989)
+DESCRIPTION:Ein Konzept zur Vernetzung von Informationen am CERN wird zur G
+ rundlage des World Wide Web.\n\nOriginaldatum: 1989-03-12\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/March_12
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1781-03-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000313
+DTEND;VALUE=DATE:20000314
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Wilhelm Herschel entdeckt Uranus (1781)
+DESCRIPTION:Die Beobachtung erweitert die bekannte Zahl der Planeten des So
+ nnensystems.\n\nOriginaldatum: 1781-03-13\n\nQuellen:\nhttps://en.wikipedi
+ a.org/wiki/Uranus
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1879-03-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000314
+DTEND;VALUE=DATE:20000315
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Albert Einstein (1879)
+DESCRIPTION:Relativitätstheorie und Arbeiten zum photoelektrischen Effekt 
+ prägen die moderne Physik.\n\nOriginaldatum: 1879-03-14\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/Albert_Einstein
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1930-03-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000315
+DTEND;VALUE=DATE:20000316
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Geburtstag von Schores Alfjorow (1930)
+DESCRIPTION:Seine Arbeiten an Halbleiter-Heterostrukturen ermöglichen wich
+ tige optoelektronische Bauelemente.\n\nOriginaldatum: 1930-03-15\n\nQuelle
+ n:\nhttps://en.wikipedia.org/wiki/Zhores_Alferov
+CATEGORIES:elektronik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1966-03-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000316
+DTEND;VALUE=DATE:20000317
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Gemini 8 koppelt im Orbit (1966)
+DESCRIPTION:Neil Armstrong und David Scott führen die erste Kopplung zweie
+ r Raumfahrzeuge aus.\n\nOriginaldatum: 1966-03-16\n\nQuellen:\nhttps://en.
+ wikipedia.org/wiki/March_16
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1958-03-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000317
+DTEND;VALUE=DATE:20000318
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Vanguard 1 (1958)
+DESCRIPTION:Der kleine Satellit nutzt Solarzellen und verbleibt sehr lange 
+ in der Erdumlaufbahn.\n\nOriginaldatum: 1958-03-17\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/March_17
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1899-03-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000318
+DTEND;VALUE=DATE:20000319
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Saturnmond Phoebe entdeckt (1899)
+DESCRIPTION:William Henry Pickering identifiziert den Mond auf fotografisch
+ en Aufnahmen.\n\nOriginaldatum: 1899-03-18\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/March_18
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1979-03-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000319
+DTEND;VALUE=DATE:20000320
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ C-SPAN beginnt Fernsehübertragungen (1979)
+DESCRIPTION:Die Technik macht Sitzungen des US-Repräsentantenhauses für d
+ as Fernsehpublikum zugänglich.\n\nOriginaldatum: 1979-03-19\n\nQuellen:\n
+ https://en.wikipedia.org/wiki/March_19
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2015-03-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150320
+DTEND;VALUE=DATE:20150321
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Totale Sonnenfinsternis zur Tagundnachtgleiche (2015)
+DESCRIPTION:Die Finsternis ist unter anderem über dem Nordatlantik und in 
+ Teilen Europas zu beobachten.\n\nOriginaldatum: 2015-03-20\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/March_20
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1965-03-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000321
+DTEND;VALUE=DATE:20000322
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Ranger 9 (1965)
+DESCRIPTION:Die Sonde überträgt Nahaufnahmen des Mondes vor ihrem geplant
+ en Aufprall.\n\nOriginaldatum: 1965-03-21\n\nQuellen:\nhttps://en.wikipedi
+ a.org/wiki/March_21
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1960-03-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000322
+DTEND;VALUE=DATE:20000323
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Laserpatent für Schawlow und Townes (1960)
+DESCRIPTION:Das Patent beschreibt Grundlagen der Erzeugung kohärenten Lich
+ ts.\n\nOriginaldatum: 1960-03-22\n\nQuellen:\nhttps://en.wikipedia.org/wik
+ i/March_22
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-03-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20010323
+DTEND;VALUE=DATE:20010324
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Raumstation Mir beendet ihre Mission (2001)
+DESCRIPTION:Nach 15 Jahren im Orbit wird die Station kontrolliert zum Wiede
+ reintritt gebracht.\n\nOriginaldatum: 2001-03-23\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/March_23
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1998-03-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000324
+DTEND;VALUE=DATE:20000325
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Computergestützte Navigation bei einer Knochenoperation (1998
+ )
+DESCRIPTION:In Regensburg demonstriert Rüdiger Marmulla die Anwendung digi
+ taler Navigation in der Chirurgie.\n\nOriginaldatum: 1998-03-24\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/March_24
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1979-03-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000325
+DTEND;VALUE=DATE:20000326
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Columbia erreicht das Kennedy Space Center (1979)
+DESCRIPTION:Der erste für den Raumflug bestimmte Shuttle-Orbiter wird für
+  seinen Jungfernflug vorbereitet.\n\nOriginaldatum: 1979-03-25\n\nQuellen:
+ \nhttps://en.wikipedia.org/wiki/March_25
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1953-03-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000326
+DTEND;VALUE=DATE:20000327
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Jonas Salk berichtet über seinen Polio-Impfstoff (1953)
+DESCRIPTION:Die Entwicklung ermöglicht später großangelegte Impfprogramm
+ e gegen Kinderlähmung.\n\nOriginaldatum: 1953-03-26\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/Jonas_Salk
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1968-03-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000327
+DTEND;VALUE=DATE:20000328
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Todestag von Juri Gagarin (1968)
+DESCRIPTION:Der erste Mensch im Weltraum stirbt bei einem Trainingsflug.\n\
+ nOriginaldatum: 1968-03-27\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Yuri
+ _Gagarin
+CATEGORIES:raumfahrt,todestag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1802-03-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000328
+DTEND;VALUE=DATE:20000329
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Asteroid Pallas entdeckt (1802)
+DESCRIPTION:Heinrich Wilhelm Olbers identifiziert den zweiten damals bekann
+ ten Asteroiden.\n\nOriginaldatum: 1802-03-28\n\nQuellen:\nhttps://en.wikip
+ edia.org/wiki/March_28
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1974-03-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000329
+DTEND;VALUE=DATE:20000330
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Mariner 10 passiert Merkur (1974)
+DESCRIPTION:Die Sonde übermittelt erstmals Nahaufnahmen des innersten Plan
+ eten.\n\nOriginaldatum: 1974-03-29\n\nQuellen:\nhttps://en.wikipedia.org/w
+ iki/March_29
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2017-03-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170330
+DTEND;VALUE=DATE:20170331
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Wiederflug einer Falcon-9-Erststufe (2017)
+DESCRIPTION:SpaceX setzt eine bereits geflogene Stufe erneut für einen Sat
+ ellitenstart ein.\n\nOriginaldatum: 2017-03-30\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/March_30
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1966-03-31@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000331
+DTEND;VALUE=DATE:20000401
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Luna 10 (1966)
+DESCRIPTION:Die sowjetische Sonde wird zum ersten künstlichen Satelliten d
+ es Mondes.\n\nOriginaldatum: 1966-03-31\n\nQuellen:\nhttps://en.wikipedia.
+ org/wiki/March_31
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1960-04-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000401
+DTEND;VALUE=DATE:20000402
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 TIROS-1 liefert Wetterbilder aus dem All (1960)
+DESCRIPTION:Der erste erfolgreiche Wettersatellit ermöglicht die Beobachtu
+ ng großräumiger Wolkensysteme.\n\nOriginaldatum: 1960-04-01\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/April_1
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1805-04-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000402
+DTEND;VALUE=DATE:20000403
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von Hans Christian Andersen (1805)
+DESCRIPTION:Seine Kunstmärchen prägen die fantastische Literatur.\n\nOrig
+ inaldatum: 1805-04-02\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Hans_Chri
+ stian_Andersen
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1981-04-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000403
+DTEND;VALUE=DATE:20000404
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Osborne 1 vorgestellt (1981)
+DESCRIPTION:Der tragbare Computer verbindet Bildschirm\, Tastatur und Diske
+ ttenlaufwerke in einem Gehäuse.\n\nOriginaldatum: 1981-04-03\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/April_3
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1968-04-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000404
+DTEND;VALUE=DATE:20000405
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Apollo 6 (1968)
+DESCRIPTION:Der unbemannte Flug testet die Saturn V vor den bemannten Mondm
+ issionen.\n\nOriginaldatum: 1968-04-04\n\nQuellen:\nhttps://en.wikipedia.o
+ rg/wiki/April_4
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:star-trek-first-contact@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000405
+DTEND;VALUE=DATE:20000406
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Trek – First Contact Day [Fiktion] (2063)
+DESCRIPTION:Im Star-Trek-Universum gelingt Zefram Cochrane der erste Warpfl
+ ug\; Menschen begegnen Vulkaniern.\n\nOriginaldatum: 2063-04-05\nFiktives 
+ Ereignis.\n\nQuellen:\nhttps://www.startrek.com/news/origin-of-first-conta
+ ct-day-explained
+CATEGORIES:scifi,fiktiv
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1928-04-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000406
+DTEND;VALUE=DATE:20000407
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von James Watson (1928)
+DESCRIPTION:Der Biologe arbeitet später am Modell der DNA-Doppelhelix.\n\n
+ Originaldatum: 1928-04-06\n\nQuellen:\nhttps://en.wikipedia.org/wiki/James
+ _Watson
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-04-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000407
+DTEND;VALUE=DATE:20000408
+RRULE:FREQ=YEARLY
+SUMMARY:💻 RFC 1 wird veröffentlicht (1969)
+DESCRIPTION:Das erste Request for Comments dokumentiert Überlegungen zur S
+ oftware des ARPANET.\n\nOriginaldatum: 1969-04-07\n\nQuellen:\nhttps://en.
+ wikipedia.org/wiki/April_7
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1993-04-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000408
+DTEND;VALUE=DATE:20000409
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start der ATLAS-2-Mission (1993)
+DESCRIPTION:Discovery transportiert Instrumente zur Erforschung der Erdatmo
+ sphäre und Sonnenstrahlung.\n\nOriginaldatum: 1993-04-08\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/April_8
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1806-04-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000409
+DTEND;VALUE=DATE:20000410
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Geburtstag von Isambard Kingdom Brunel (1806)
+DESCRIPTION:Der Ingenieur entwirft Eisenbahnen\, Brücken und innovative Da
+ mpfschiffe.\n\nOriginaldatum: 1806-04-09\n\nQuellen:\nhttps://en.wikipedia
+ .org/wiki/Isambard_Kingdom_Brunel
+CATEGORIES:technik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2019-04-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erstes Bild eines Schwarzen Lochs (2019)
+DESCRIPTION:Das Event Horizon Telescope veröffentlicht die Aufnahme der Um
+ gebung des Schwarzen Lochs in M87.\n\nOriginaldatum: 2019-04-10\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/Event_Horizon_Telescope
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1970-04-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000411
+DTEND;VALUE=DATE:20000412
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Apollo 13 (1970)
+DESCRIPTION:Die geplante dritte Mondlandung wird nach einem technischen Def
+ ekt zur Rettungsmission.\n\nOriginaldatum: 1970-04-11\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/April_11
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gagarin-vostok-1@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000412
+DTEND;VALUE=DATE:20000413
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Mensch im Weltraum (1961)
+DESCRIPTION:Juri Gagarin umrundet mit Wostok 1 als erster Mensch die Erde.\
+ n\nOriginaldatum: 1961-04-12\n\nQuellen:\nhttps://www.nasa.gov/history/the
+ -human-desire-for-exploration-leads-to-discovery/
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:space-shuttle-first-flight@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000412
+DTEND;VALUE=DATE:20000413
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Space-Shuttle-Flug (1981)
+DESCRIPTION:Columbia startet zu STS-1\, dem ersten orbitalen Flug eines Spa
+ ce Shuttles.\n\nOriginaldatum: 1981-04-12\n\nQuellen:\nhttps://www.nasa.go
+ v/specials/timeline/topics.html
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1960-04-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000413
+DTEND;VALUE=DATE:20000414
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Transit 1B startet (1960)
+DESCRIPTION:Das Transit-Programm erprobt die Positionsbestimmung mithilfe v
+ on Satellitensignalen.\n\nOriginaldatum: 1960-04-13\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/April_13
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2003-04-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20030414
+DTEND;VALUE=DATE:20030415
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Humangenomprojekt abgeschlossen (2003)
+DESCRIPTION:Das internationale Forschungsprojekt liefert eine Referenzseque
+ nz des menschlichen Erbguts.\n\nOriginaldatum: 2003-04-14\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/April_14
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1452-04-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000415
+DTEND;VALUE=DATE:20000416
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Geburtstag von Leonardo da Vinci (1452)
+DESCRIPTION:Seine Notizbücher vereinen Anatomie\, Mechanik\, Kunst und tec
+ hnische Entwürfe.\n\nOriginaldatum: 1452-04-15\n\nQuellen:\nhttps://en.wi
+ kipedia.org/wiki/Leonardo_da_Vinci
+CATEGORIES:technik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1972-04-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000416
+DTEND;VALUE=DATE:20000417
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Apollo 16 (1972)
+DESCRIPTION:Die Besatzung erforscht später das Hochland des Mondes.\n\nOri
+ ginaldatum: 1972-04-16\n\nQuellen:\nhttps://en.wikipedia.org/wiki/April_16
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2014-04-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20140417
+DTEND;VALUE=DATE:20140418
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Kepler-186f bekanntgegeben (2014)
+DESCRIPTION:Der Exoplanet besitzt ungefähr Erdgröße und liegt in der hab
+ itablen Zone seines Sterns.\n\nOriginaldatum: 2014-04-17\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/April_17
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1955-04-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000418
+DTEND;VALUE=DATE:20000419
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Todestag von Albert Einstein (1955)
+DESCRIPTION:Seine Arbeiten verändern das Verständnis von Raum\, Zeit\, En
+ ergie und Materie.\n\nOriginaldatum: 1955-04-18\n\nQuellen:\nhttps://en.wi
+ kipedia.org/wiki/Albert_Einstein
+CATEGORIES:wissenschaft,todestag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2021-04-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210419
+DTEND;VALUE=DATE:20210420
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Ingenuity fliegt auf dem Mars (2021)
+DESCRIPTION:Zum ersten Mal hebt ein motorgetriebenes Fluggerät auf einem a
+ nderen Planeten ab.\n\nOriginaldatum: 2021-04-19\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/April_19
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1865-04-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000420
+DTEND;VALUE=DATE:20000421
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Secchi-Scheibe wird erprobt (1865)
+DESCRIPTION:Die Messmethode bestimmt die Sichttiefe in Gewässern und wird 
+ noch heute eingesetzt.\n\nOriginaldatum: 1865-04-20\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/April_20
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1989-04-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000421
+DTEND;VALUE=DATE:20000422
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Nintendo Game Boy erscheint in Japan (1989)
+DESCRIPTION:Die tragbare Konsole macht austauschbare Spielmodule unterwegs 
+ populär.\n\nOriginaldatum: 1989-04-21\n\nQuellen:\nhttps://en.wikipedia.o
+ rg/wiki/Game_Boy
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1977-04-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000422
+DTEND;VALUE=DATE:20000423
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Telefonie über Glasfaser (1977)
+DESCRIPTION:Lichtwellenleiter übertragen erstmals kommerziellen Live-Telef
+ onverkehr.\n\nOriginaldatum: 1977-04-22\n\nQuellen:\nhttps://en.wikipedia.
+ org/wiki/April_22
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2005-04-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20050423
+DTEND;VALUE=DATE:20050424
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Erstes YouTube-Video (2005)
+DESCRIPTION:Me at the zoo markiert den Beginn der Videoplattform.\n\nOrigin
+ aldatum: 2005-04-23\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Me_at_the_z
+ oo
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1922-04-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000424
+DTEND;VALUE=DATE:20000425
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Drahtlose Telegrafie zwischen England und Ägypten (1922)
+DESCRIPTION:Ein Abschnitt der Imperial Wireless Chain nimmt seinen Betrieb 
+ auf.\n\nOriginaldatum: 1922-04-24\n\nQuellen:\nhttps://en.wikipedia.org/wi
+ ki/April_24
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1961-04-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000425
+DTEND;VALUE=DATE:20000426
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Robert Noyce erhält IC-Patent (1961)
+DESCRIPTION:Der integrierte Schaltkreis wird zu einer Grundlage moderner Mi
+ kroprozessoren.\n\nOriginaldatum: 1961-04-25\n\nQuellen:\nhttps://en.wikip
+ edia.org/wiki/April_25
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1889-04-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000426
+DTEND;VALUE=DATE:20000427
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Ludwig Wittgenstein (1889)
+DESCRIPTION:Der Philosoph erforscht die Beziehungen zwischen Sprache\, Logi
+ k und Welt.\n\nOriginaldatum: 1889-04-26\n\nQuellen:\nhttps://en.wikipedia
+ .org/wiki/Ludwig_Wittgenstein
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2005-04-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20050427
+DTEND;VALUE=DATE:20050428
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Jungfernflug des Airbus A380 (2005)
+DESCRIPTION:Das doppelstöckige Großraumflugzeug absolviert seinen ersten 
+ Testflug.\n\nOriginaldatum: 2005-04-27\n\nQuellen:\nhttps://en.wikipedia.o
+ rg/wiki/April_27
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1906-04-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000428
+DTEND;VALUE=DATE:20000429
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Geburtstag von Kurt Gödel (1906)
+DESCRIPTION:Seine Unvollständigkeitssätze zeigen fundamentale Grenzen for
+ maler mathematischer Systeme.\n\nOriginaldatum: 1906-04-28\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1953-04-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000429
+DTEND;VALUE=DATE:20000430
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Experimentelles 3D-Fernsehen (1953)
+DESCRIPTION:Eine US-Fernsehstation zeigt eine Folge der Science-Fiction-Ser
+ ie Space Patrol in einem stereoskopischen Verfahren.\n\nOriginaldatum: 195
+ 3-04-29\n\nQuellen:\nhttps://en.wikipedia.org/wiki/April_29
+CATEGORIES:scifi,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:www-public-domain@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000430
+DTEND;VALUE=DATE:20000501
+RRULE:FREQ=YEARLY
+SUMMARY:💻 CERN gibt Web-Software frei (1993)
+DESCRIPTION:CERN gibt zentrale Komponenten der Web-Software zur freien Nutz
+ ung frei und erleichtert so die Verbreitung des WWW.\n\nOriginaldatum: 199
+ 3-04-30\n\nQuellen:\nhttps://home.cern/science/computing/the-birth-of-the-
+ web/licensing-web/
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1964-05-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000501
+DTEND;VALUE=DATE:20000502
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Erste BASIC-Programme laufen (1964)
+DESCRIPTION:Am Dartmouth College beginnt die Geschichte einer besonders zug
+ änglichen Programmiersprache.\n\nOriginaldatum: 1964-05-01\n\nQuellen:\nh
+ ttps://en.wikipedia.org/wiki/BASIC
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1963-05-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000502
+DTEND;VALUE=DATE:20000503
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Seliger-Höhenforschungsrakete (1963)
+DESCRIPTION:Nahe Cuxhaven erreicht eine dreistufige Forschungsrakete eine H
+ öhe von über 100 Kilometern.\n\nOriginaldatum: 1963-05-02\n\nQuellen:\nh
+ ttps://en.wikipedia.org/wiki/May_2
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1978-05-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000503
+DTEND;VALUE=DATE:20000504
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Frühe Spam-Mail im ARPANET (1978)
+DESCRIPTION:Eine Werbenachricht für DEC-Computer geht an zahlreiche Empfä
+ nger des Forschungsnetzes.\n\nOriginaldatum: 1978-05-03\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/Email_spam
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-aktion-05-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000504
+DTEND;VALUE=DATE:20000505
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Wars Day
+DESCRIPTION:Der jährliche Fantag beruht auf dem englischen Wortspiel May t
+ he Fourth be with you.\n\nOriginaldatum: 05-04\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/Star_Wars_Day
+CATEGORIES:scifi,aktionstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1961-05-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000505
+DTEND;VALUE=DATE:20000506
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Alan Shepard fliegt ins All (1961)
+DESCRIPTION:Mit Freedom 7 absolviert der erste US-Amerikaner einen suborbit
+ alen Raumflug.\n\nOriginaldatum: 1961-05-05\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/Mercury-Redstone_3
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1949-05-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000506
+DTEND;VALUE=DATE:20000507
+RRULE:FREQ=YEARLY
+SUMMARY:💻 EDSAC führt erste Programme aus (1949)
+DESCRIPTION:Der frühe elektronische Rechner in Cambridge speichert Program
+ me im Arbeitsspeicher.\n\nOriginaldatum: 1949-05-06\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/May_6
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1895-05-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000507
+DTEND;VALUE=DATE:20000508
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Alexander Popow demonstriert Funkempfang (1895)
+DESCRIPTION:Der Physiker führt ein Gerät zur Erfassung elektromagnetische
+ r Signale vor.\n\nOriginaldatum: 1895-05-07\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/Alexander_Stepanovich_Popov
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1980-05-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000508
+DTEND;VALUE=DATE:20000509
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Pocken gelten als ausgerottet (1980)
+DESCRIPTION:Die Weltgesundheitsversammlung bestätigt den Erfolg internatio
+ naler Impfprogramme.\n\nOriginaldatum: 1980-05-08\n\nQuellen:\nhttps://en.
+ wikipedia.org/wiki/Smallpox
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1860-05-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000509
+DTEND;VALUE=DATE:20000510
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von J. M. Barrie (1860)
+DESCRIPTION:Der schottische Autor erschafft Peter Pan und das fantastische 
+ Nimmerland.\n\nOriginaldatum: 1860-05-09\n\nQuellen:\nhttps://en.wikipedia
+ .org/wiki/J._M._Barrie
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1869-05-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000510
+DTEND;VALUE=DATE:20000511
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Transkontinentale Eisenbahn der USA vollendet (1869)
+DESCRIPTION:In Utah werden die von Osten und Westen gebauten Strecken verbu
+ nden.\n\nOriginaldatum: 1869-05-10\n\nQuellen:\nhttps://en.wikipedia.org/w
+ iki/First_transcontinental_railroad
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1997-05-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000511
+DTEND;VALUE=DATE:20000512
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Deep Blue gewinnt das Match gegen Kasparow (1997)
+DESCRIPTION:Die Schachpartien demonstrieren die Leistungsfähigkeit spezial
+ isierter Rechner.\n\nOriginaldatum: 1997-05-11\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/May_11
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1941-05-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000512
+DTEND;VALUE=DATE:20000513
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Konrad Zuse präsentiert die Z3 (1941)
+DESCRIPTION:Der in Berlin vorgestellte programmierbare Rechner arbeitet mit
+  elektromechanischen Relais.\n\nOriginaldatum: 1941-05-12\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/May_12
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1861-05-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000513
+DTEND;VALUE=DATE:20000514
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Großer Komet von 1861 entdeckt (1861)
+DESCRIPTION:John Tebbutt beobachtet den später außergewöhnlich hellen Ko
+ meten.\n\nOriginaldatum: 1861-05-13\n\nQuellen:\nhttps://en.wikipedia.org/
+ wiki/May_13
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2021-05-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210514
+DTEND;VALUE=DATE:20210515
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Zhurong erreicht den Mars (2021)
+DESCRIPTION:Die chinesische Landung erfolgt am 14. Mai UTC\, am 15. Mai nac
+ h chinesischer Ortszeit.\n\nOriginaldatum: 2021-05-14\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/May_14
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1859-05-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000515
+DTEND;VALUE=DATE:20000516
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Pierre Curie (1859)
+DESCRIPTION:Der Physiker erforscht Magnetismus\, Piezoelektrizität und Rad
+ ioaktivität.\n\nOriginaldatum: 1859-05-15\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/Pierre_Curie
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1960-05-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000516
+DTEND;VALUE=DATE:20000517
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Erster funktionsfähiger Rubinlaser (1960)
+DESCRIPTION:Theodore Maiman demonstriert die Erzeugung kohärenter Lichtimp
+ ulse.\n\nOriginaldatum: 1960-05-16\n\nQuellen:\nhttps://en.wikipedia.org/w
+ iki/May_16
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1902-05-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000517
+DTEND;VALUE=DATE:20000518
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Zahnradmechanismus von Antikythera erkannt (1902)
+DESCRIPTION:Valerios Stais identifiziert mechanische Bauteile des antiken a
+ stronomischen Rechners.\n\nOriginaldatum: 1902-05-17\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/May_17
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-05-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000518
+DTEND;VALUE=DATE:20000519
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Apollo 10 (1969)
+DESCRIPTION:Die Mission probt den Ablauf einer Mondlandung bis auf den tats
+ ächlichen Abstieg.\n\nOriginaldatum: 1969-05-18\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/May_18
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1961-05-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000519
+DTEND;VALUE=DATE:20000520
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Venera 1 passiert die Venus (1961)
+DESCRIPTION:Die sowjetische Sonde erreicht einen anderen Planeten\, kann ab
+ er keine Daten mehr übertragen.\n\nOriginaldatum: 1961-05-19\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/May_19
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1983-05-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000520
+DTEND;VALUE=DATE:20000521
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Forschung zum HI-Virus veröffentlicht (1983)
+DESCRIPTION:Eine französische Forschungsgruppe berichtet in Science über 
+ ein mit AIDS verbundenes Retrovirus.\n\nOriginaldatum: 1983-05-20\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/May_20
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1927-05-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000521
+DTEND;VALUE=DATE:20000522
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Lindbergh landet in Paris (1927)
+DESCRIPTION:Die Spirit of St. Louis beendet den ersten Nonstop-Alleinflug 
+ über den Atlantik.\n\nOriginaldatum: 1927-05-21\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/Charles_Lindbergh
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2012-05-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20120522
+DTEND;VALUE=DATE:20120523
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Dragon startet zur ISS (2012)
+DESCRIPTION:Die Demonstrationsmission erprobt kommerziellen Frachttransport
+  zur Raumstation.\n\nOriginaldatum: 2012-05-22\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/May_22
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1995-05-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000523
+DTEND;VALUE=DATE:20000524
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Java wird öffentlich vorgestellt (1995)
+DESCRIPTION:Sun Microsystems präsentiert die plattformübergreifende Progr
+ ammiersprache.\n\nOriginaldatum: 1995-05-23\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/May_23
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1844-05-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000524
+DTEND;VALUE=DATE:20000525
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Morses Telegrafenleitung eröffnet (1844)
+DESCRIPTION:Eine Nachricht zwischen Washington und Baltimore demonstriert s
+ chnelle Fernkommunikation.\n\nOriginaldatum: 1844-05-24\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/May_24
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1977-05-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000525
+DTEND;VALUE=DATE:20000526
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Wars kommt in die US-Kinos (1977)
+DESCRIPTION:George Lucas eröffnet mit dem später als Episode IV bezeichne
+ ten Film eine neue Science-Fiction-Saga.\n\nOriginaldatum: 1977-05-25\n\nQ
+ uellen:\nhttps://en.wikipedia.org/wiki/Star_Wars_(film)
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-05-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000526
+DTEND;VALUE=DATE:20000527
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Apollo 10 kehrt zurück (1969)
+DESCRIPTION:Die Generalprobe der Mondlandetechnik endet mit der Wasserung i
+ m Pazifik.\n\nOriginaldatum: 1969-05-26\n\nQuellen:\nhttps://en.wikipedia.
+ org/wiki/May_26
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1999-05-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000527
+DTEND;VALUE=DATE:20000528
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Discovery startet zu STS-96 (1999)
+DESCRIPTION:Das Shuttle soll Versorgungsgüter zur noch jungen ISS bringen.
+ \n\nOriginaldatum: 1999-05-27\n\nQuellen:\nhttps://en.wikipedia.org/wiki/M
+ ay_27
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1959-05-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000528
+DTEND;VALUE=DATE:20000529
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Able und Baker überstehen einen Raumflug (1959)
+DESCRIPTION:Die beiden Affen werden nach einem suborbitalen Forschungsflug 
+ lebend geborgen.\n\nOriginaldatum: 1959-05-28\n\nQuellen:\nhttps://en.wiki
+ pedia.org/wiki/Miss_Baker
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1999-05-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000529
+DTEND;VALUE=DATE:20000530
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erste Shuttle-Kopplung mit der ISS (1999)
+DESCRIPTION:Discovery verbindet sich mit der Internationalen Raumstation.\n
+ \nOriginaldatum: 1999-05-29\n\nQuellen:\nhttps://en.wikipedia.org/wiki/May
+ _29
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2020-05-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200530
+DTEND;VALUE=DATE:20200531
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Crew Dragon startet bemannt (2020)
+DESCRIPTION:Demo-2 eröffnet eine neue Phase kommerziell entwickelter beman
+ nter Orbitalflüge.\n\nOriginaldatum: 2020-05-30\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/May_30
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1859-05-31@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000531
+DTEND;VALUE=DATE:20000601
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Uhr des Elizabeth Tower nimmt Betrieb auf (1859)
+DESCRIPTION:Das Uhrwerk des Londoner Parlamentsgebäudes beginnt zu laufen\
+ ; Big Ben bezeichnet eigentlich die große Glocke.\n\nOriginaldatum: 1859-
+ 05-31\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Big_Ben
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1999-06-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000601
+DTEND;VALUE=DATE:20000602
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Napster startet (1999)
+DESCRIPTION:Die Peer-to-Peer-Plattform verändert die Verbreitung digitaler
+  Musik und die Debatte um Urheberrecht.\n\nOriginaldatum: 1999-06-01\n\nQu
+ ellen:\nhttps://en.wikipedia.org/wiki/Napster
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1896-06-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000602
+DTEND;VALUE=DATE:20000603
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Marconi meldet Funktelegrafie zum Patent an (1896)
+DESCRIPTION:Drahtlose Übertragung wird zu einer kommerziell nutzbaren Komm
+ unikationstechnik.\n\nOriginaldatum: 1896-06-02\n\nQuellen:\nhttps://en.wi
+ kipedia.org/wiki/June_2
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1965-06-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000603
+DTEND;VALUE=DATE:20000604
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Gemini 4 (1965)
+DESCRIPTION:Ed White führt während der Mission den ersten US-amerikanisch
+ en Weltraumspaziergang durch.\n\nOriginaldatum: 1965-06-03\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/June_3
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2010-06-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20100604
+DTEND;VALUE=DATE:20100605
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Jungfernflug der Falcon 9 (2010)
+DESCRIPTION:SpaceX bringt seine neue zweistufige Trägerrakete erstmals in 
+ den Orbit.\n\nOriginaldatum: 2010-06-04\n\nQuellen:\nhttps://en.wikipedia.
+ org/wiki/June_4
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2025-06-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250605
+DTEND;VALUE=DATE:20250606
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Nintendo Switch 2 erscheint (2025)
+DESCRIPTION:Die neue Hybridkonsole verbindet mobilen und stationären Spiel
+ betrieb.\n\nOriginaldatum: 2025-06-05\n\nQuellen:\nhttps://en.wikipedia.or
+ g/wiki/June_5
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1984-06-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000606
+DTEND;VALUE=DATE:20000607
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Tetris entsteht (1984)
+DESCRIPTION:Alexei Paschitnow entwickelt das Puzzlespiel mit fallenden Tetr
+ ominos.\n\nOriginaldatum: 1984-06-06\n\nQuellen:\nhttps://en.wikipedia.org
+ /wiki/Tetris
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:alan-turing-death@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000607
+DTEND;VALUE=DATE:20000608
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Todestag von Alan Turing (1954)
+DESCRIPTION:Der Mathematiker und Pionier der theoretischen Informatik stirb
+ t im Alter von 41 Jahren.\n\nOriginaldatum: 1954-06-07\n\nQuellen:\nhttps:
+ //mathshistory.st-andrews.ac.uk/Biographies/Turing/
+CATEGORIES:informatik,todestag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1949-06-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000608
+DTEND;VALUE=DATE:20000609
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 George Orwells 1984 erscheint (1949)
+DESCRIPTION:Der dystopische Roman untersucht Überwachung\, Manipulation un
+ d autoritäre Herrschaft.\n\nOriginaldatum: 1949-06-08\n\nQuellen:\nhttps:
+ //en.wikipedia.org/wiki/June_8
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1934-06-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000609
+DTEND;VALUE=DATE:20000610
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Donald Duck hat seinen ersten Filmauftritt (1934)
+DESCRIPTION:In The Wise Little Hen erscheint eine der bekanntesten Zeichent
+ rickfiguren Disneys.\n\nOriginaldatum: 1934-06-09\n\nQuellen:\nhttps://en.
+ wikipedia.org/wiki/The_Wise_Little_Hen
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1947-06-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000610
+DTEND;VALUE=DATE:20000611
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Saab präsentiert sein erstes Auto (1947)
+DESCRIPTION:Der aus dem Flugzeugbau hervorgegangene Hersteller zeigt den Pr
+ ototyp Ursaab.\n\nOriginaldatum: 1947-06-10\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/June_10
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2002-06-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20020611
+DTEND;VALUE=DATE:20020612
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ US-Repräsentantenhaus würdigt Antonio Meucci (2002)
+DESCRIPTION:Eine Resolution erinnert an seine frühen Arbeiten zur elektris
+ chen Sprachübertragung.\n\nOriginaldatum: 2002-06-11\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/June_11
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1981-06-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000612
+DTEND;VALUE=DATE:20000613
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Jäger des verlorenen Schatzes erscheint (1981)
+DESCRIPTION:Indiana Jones verbindet Archäologie mit Abenteuer und übernat
+ ürlichen Elementen.\n\nOriginaldatum: 1981-06-12\n\nQuellen:\nhttps://en.
+ wikipedia.org/wiki/June_12
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2010-06-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20100613
+DTEND;VALUE=DATE:20100614
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Hayabusa bringt Asteroidenmaterial zur Erde (2010)
+DESCRIPTION:Die Rückkehrkapsel liefert Proben des Asteroiden Itokawa.\n\nO
+ riginaldatum: 2010-06-13\n\nQuellen:\nhttps://en.wikipedia.org/wiki/June_1
+ 3
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1962-06-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000614
+DTEND;VALUE=DATE:20000615
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Gründungsübereinkommen der ESRO unterzeichnet (1962)
+DESCRIPTION:Die europäische Weltraumforschungsorganisation wird später Te
+ il der ESA.\n\nOriginaldatum: 1962-06-14\n\nQuellen:\nhttps://en.wikipedia
+ .org/wiki/June_14
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1988-06-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000615
+DTEND;VALUE=DATE:20000616
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Start der Ariane 4 (1988)
+DESCRIPTION:Die europäische Rakete entwickelt sich zu einem wichtigen Sate
+ llitenträger.\n\nOriginaldatum: 1988-06-15\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/June_15
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1884-06-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000616
+DTEND;VALUE=DATE:20000617
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Switchback Railway eröffnet (1884)
+DESCRIPTION:Eine frühe speziell für Vergnügungsfahrten gebaute Achterbah
+ n nimmt in Coney Island den Betrieb auf.\n\nOriginaldatum: 1884-06-16\n\nQ
+ uellen:\nhttps://en.wikipedia.org/wiki/June_16
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1985-06-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000617
+DTEND;VALUE=DATE:20000618
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Sultan bin Salman fliegt ins All (1985)
+DESCRIPTION:Er wird bei STS-51-G der erste Araber und Muslim im Weltraum.\n
+ \nOriginaldatum: 1985-06-17\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Jun
+ e_17
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2009-06-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20090618
+DTEND;VALUE=DATE:20090619
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Lunar Reconnaissance Orbiter startet (2009)
+DESCRIPTION:Die NASA-Sonde kartiert die Mondoberfläche in hoher Auflösung
+ .\n\nOriginaldatum: 2009-06-18\n\nQuellen:\nhttps://en.wikipedia.org/wiki/
+ June_18
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1623-06-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000619
+DTEND;VALUE=DATE:20000620
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Geburtstag von Blaise Pascal (1623)
+DESCRIPTION:Der Mathematiker entwickelt eine frühe mechanische Rechenmasch
+ ine und prägt die Wahrscheinlichkeitstheorie.\n\nOriginaldatum: 1623-06-1
+ 9\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Blaise_Pascal
+CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1875-06-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000620
+DTEND;VALUE=DATE:20000621
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Reginald Crundall Punnett (1875)
+DESCRIPTION:Der Genetiker entwickelt das nach ihm benannte Schema zur Vorhe
+ rsage von Erbgängen.\n\nOriginaldatum: 1875-06-20\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/Reginald_Punnett
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2006-06-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20060621
+DTEND;VALUE=DATE:20060622
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Plutomonde erhalten Namen (2006)
+DESCRIPTION:Die Internationale Astronomische Union benennt die Monde Nix un
+ d Hydra.\n\nOriginaldatum: 2006-06-21\n\nQuellen:\nhttps://en.wikipedia.or
+ g/wiki/June_21
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1978-06-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000622
+DTEND;VALUE=DATE:20000623
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Charon entdeckt (1978)
+DESCRIPTION:James Christy erkennt den größten Mond Plutos auf astronomisc
+ hen Aufnahmen.\n\nOriginaldatum: 1978-06-22\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/June_22
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:alan-turing-birth@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000623
+DTEND;VALUE=DATE:20000624
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Geburtstag von Alan Turing (1912)
+DESCRIPTION:Turing legt mit seinen theoretischen Arbeiten Grundlagen der In
+ formatik und beschäftigt sich mit maschineller Intelligenz.\n\nOriginalda
+ tum: 1912-06-23\n\nQuellen:\nhttps://mathshistory.st-andrews.ac.uk/Biograp
+ hies/Turing/
+CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1947-06-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000624
+DTEND;VALUE=DATE:20000625
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Kenneth Arnold berichtet von ungewöhnlichen Flugobjekten (194
+ 7)
+DESCRIPTION:Seine Sichtungsmeldung trägt zur Entstehung der modernen UFO-K
+ ultur bei\; eine außerirdische Herkunft ist nicht belegt.\n\nOriginaldatu
+ m: 1947-06-24\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Kenneth_Arnold_UF
+ O_sighting
+CATEGORIES:scifi,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1900-06-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000625
+DTEND;VALUE=DATE:20000626
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Dunhuang-Manuskripte entdeckt (1900)
+DESCRIPTION:Wang Yuanlu findet in den Mogao-Grotten eine umfangreiche Samml
+ ung alter Schriften.\n\nOriginaldatum: 1900-06-25\n\nQuellen:\nhttps://en.
+ wikipedia.org/wiki/June_25
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1948-06-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000626
+DTEND;VALUE=DATE:20000627
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Shockley meldet Übergangstransistor zum Patent an (1948)
+DESCRIPTION:Der Entwurf des Bipolartransistors wird für die Halbleitertech
+ nik wegweisend.\n\nOriginaldatum: 1948-06-26\n\nQuellen:\nhttps://en.wikip
+ edia.org/wiki/June_26
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1982-06-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000627
+DTEND;VALUE=DATE:20000628
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Columbia startet zu STS-4 (1982)
+DESCRIPTION:Der vierte Shuttleflug beendet die anfängliche Testphase des R
+ aumfahrzeugs.\n\nOriginaldatum: 1982-06-27\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/June_27
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1912-06-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000628
+DTEND;VALUE=DATE:20000629
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Carl Friedrich von Weizsäcker (1912)
+DESCRIPTION:Der Physiker untersucht Kernprozesse in Sternen und philosophis
+ che Grundlagen der Wissenschaft.\n\nOriginaldatum: 1912-06-28\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/Carl_Friedrich_von_Weizs%C3%A4cker
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2007-06-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20070629
+DTEND;VALUE=DATE:20070630
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Erstes iPhone kommt auf den Markt (2007)
+DESCRIPTION:Das Smartphone verbindet einen berührungsempfindlichen Bildsch
+ irm mit Internetfunktionen.\n\nOriginaldatum: 2007-06-29\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/IPhone_(1st_generation)
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1937-06-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000630
+DTEND;VALUE=DATE:20000701
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Erste einheitliche Notrufnummer 999 (1937)
+DESCRIPTION:London führt eine leicht merkbare Nummer zur telefonischen Ala
+ rmierung von Rettungsdiensten ein.\n\nOriginaldatum: 1937-06-30\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/June_30
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1819-07-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000701
+DTEND;VALUE=DATE:20000702
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Großer Komet von 1819 entdeckt (1819)
+DESCRIPTION:Johann Georg Tralles entdeckt einen Kometen\, dessen Licht spä
+ ter mit Polarimetrie untersucht wird.\n\nOriginaldatum: 1819-07-01\n\nQuel
+ len:\nhttps://en.wikipedia.org/wiki/July_1
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1900-07-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000702
+DTEND;VALUE=DATE:20000703
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Erster Flug des Zeppelin LZ 1 (1900)
+DESCRIPTION:Über dem Bodensee erhebt sich das erste Starrluftschiff des Gr
+ afen Zeppelin.\n\nOriginaldatum: 1900-07-02\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/LZ_1
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1883-07-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000703
+DTEND;VALUE=DATE:20000704
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von Franz Kafka (1883)
+DESCRIPTION:Seine surrealen Erzählungen und Romane beeinflussen fantastisc
+ he und dystopische Literatur.\n\nOriginaldatum: 1883-07-03\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/Franz_Kafka
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1951-07-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000704
+DTEND;VALUE=DATE:20000705
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Shockleys Übergangstransistor vorgestellt (1951)
+DESCRIPTION:Die Halbleitertechnik gewinnt eine Alternative zum Punktkontakt
+ transistor.\n\nOriginaldatum: 1951-07-04\n\nQuellen:\nhttps://en.wikipedia
+ .org/wiki/July_4
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1954-07-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000705
+DTEND;VALUE=DATE:20000706
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ BBC startet tägliche Fernsehnachrichten (1954)
+DESCRIPTION:Das Fernsehen entwickelt sich zu einem regelmäßigen Informati
+ onsmedium.\n\nOriginaldatum: 1954-07-05\n\nQuellen:\nhttps://en.wikipedia.
+ org/wiki/July_5
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1885-07-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000706
+DTEND;VALUE=DATE:20000707
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Pasteurs Tollwutimpfung (1885)
+DESCRIPTION:Joseph Meister erhält eine experimentelle Impfung und überleb
+ t die drohende Erkrankung.\n\nOriginaldatum: 1885-07-06\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/July_6
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2003-07-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20030707
+DTEND;VALUE=DATE:20030708
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Marsrover Opportunity startet (2003)
+DESCRIPTION:Der Rover wird später wesentlich länger als geplant auf dem M
+ ars arbeiten.\n\nOriginaldatum: 2003-07-07\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/July_7
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1838-07-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000708
+DTEND;VALUE=DATE:20000709
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Geburtstag von Ferdinand von Zeppelin (1838)
+DESCRIPTION:Der Ingenieur und Unternehmer treibt die Entwicklung starrer Lu
+ ftschiffe voran.\n\nOriginaldatum: 1838-07-08\n\nQuellen:\nhttps://en.wiki
+ pedia.org/wiki/Ferdinand_von_Zeppelin
+CATEGORIES:technik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1893-07-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000709
+DTEND;VALUE=DATE:20000710
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Wegweisende Herzoperation von Daniel Hale Williams (1893)
+DESCRIPTION:Der Chirurg versorgt eine Verletzung des Herzbeutels erfolgreic
+ h operativ.\n\nOriginaldatum: 1893-07-09\n\nQuellen:\nhttps://en.wikipedia
+ .org/wiki/July_9
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1856-07-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000710
+DTEND;VALUE=DATE:20000711
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Geburtstag von Nikola Tesla (1856)
+DESCRIPTION:Seine Entwicklungen prägen Wechselstromtechnik\, Elektromotore
+ n und Hochfrequenztechnik.\n\nOriginaldatum: 1856-07-10\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/Nikola_Tesla
+CATEGORIES:elektronik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1962-07-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000711
+DTEND;VALUE=DATE:20000712
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Fernsehbilder über Telstar (1962)
+DESCRIPTION:Der Satellit ermöglicht frühe transatlantische Fernsehübertr
+ agungen.\n\nOriginaldatum: 1962-07-11\n\nQuellen:\nhttps://en.wikipedia.or
+ g/wiki/July_11
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-07-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20010712
+DTEND;VALUE=DATE:20010713
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 ISS-Luftschleuse Quest startet (2001)
+DESCRIPTION:Atlantis transportiert das Modul für Weltraumausstiege zur Rau
+ mstation.\n\nOriginaldatum: 2001-07-12\n\nQuellen:\nhttps://en.wikipedia.o
+ rg/wiki/July_12
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1942-07-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000713
+DTEND;VALUE=DATE:20000714
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Geburtstag von Harrison Ford (1942)
+DESCRIPTION:Der Schauspieler verkörpert Han Solo\, Indiana Jones und Rick 
+ Deckard.\n\nOriginaldatum: 1942-07-13\n\nQuellen:\nhttps://en.wikipedia.or
+ g/wiki/Harrison_Ford
+CATEGORIES:scifi,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1902-07-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000714
+DTEND;VALUE=DATE:20000715
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Agustín Lizárraga erreicht Machu Picchu (1902)
+DESCRIPTION:Der peruanische Landwirt dokumentiert seinen Besuch der Inka-St
+ ätte noch vor Binghams Expedition.\n\nOriginaldatum: 1902-07-14\n\nQuelle
+ n:\nhttps://en.wikipedia.org/wiki/July_14
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1983-07-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000715
+DTEND;VALUE=DATE:20000716
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Famicom und Sega SG-1000 erscheinen (1983)
+DESCRIPTION:Nintendo und Sega starten am selben Tag ihre Heimkonsolen in Ja
+ pan.\n\nOriginaldatum: 1983-07-15\n\nQuellen:\nhttps://en.wikipedia.org/wi
+ ki/July_15
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-07-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000716
+DTEND;VALUE=DATE:20000717
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Apollo 11 (1969)
+DESCRIPTION:Die Saturn V bringt Armstrong\, Aldrin und Collins auf den Weg 
+ zum Mond.\n\nOriginaldatum: 1969-07-16\n\nQuellen:\nhttps://en.wikipedia.o
+ rg/wiki/July_16
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1975-07-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000717
+DTEND;VALUE=DATE:20000718
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Apollo und Sojus koppeln im All (1975)
+DESCRIPTION:Das gemeinsame Raumfahrtprojekt verbindet amerikanische und sow
+ jetische Technik.\n\nOriginaldatum: 1975-07-17\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/July_17
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1992-07-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000718
+DTEND;VALUE=DATE:20000719
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Foto der CERN-Band Les Horribles Cernettes (1992)
+DESCRIPTION:Das bei einem CERN-Festival entstandene Bild wird als eines der
+  ersten Fotos im Web bekannt.\n\nOriginaldatum: 1992-07-18\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/July_18
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1977-07-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000719
+DTEND;VALUE=DATE:20000720
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Frühes GPS-Signal empfangen (1977)
+DESCRIPTION:Ein Navigationssatellit liefert Signale für die Erprobung sate
+ llitengestützter Positionsbestimmung.\n\nOriginaldatum: 1977-07-19\n\nQue
+ llen:\nhttps://en.wikipedia.org/wiki/July_19
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:apollo-11-landing@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000720
+DTEND;VALUE=DATE:20000721
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Apollo 11 landet auf dem Mond (1969)
+DESCRIPTION:Die Mondlandefähre Eagle erreicht die Mondoberfläche. Neil Ar
+ mstrong und Buzz Aldrin sind an Bord.\n\nOriginaldatum: 1969-07-20\n\nQuel
+ len:\nhttps://science.nasa.gov/moon/missions/
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2023-07-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Barbie und Oppenheimer starten in US-Kinos (2023)
+DESCRIPTION:Zwei sehr unterschiedliche Filme werden als Barbenheimer zum ge
+ meinsamen Kinoereignis.\n\nOriginaldatum: 2023-07-21\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/July_21
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2019-07-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20190722
+DTEND;VALUE=DATE:20190723
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Chandrayaan-2 (2019)
+DESCRIPTION:Indiens zweite Mondmission besteht aus Orbiter\, Landegerät un
+ d Rover.\n\nOriginaldatum: 2019-07-22\n\nQuellen:\nhttps://en.wikipedia.or
+ g/wiki/July_22
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1962-07-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000723
+DTEND;VALUE=DATE:20000724
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Öffentliche Live-Fernsehübertragung über Telstar (1962)
+DESCRIPTION:Zuschauer erleben erstmals eine öffentliche Live-Sendung über
+  den Atlantik per Satellit.\n\nOriginaldatum: 1962-07-23\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/July_23
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1897-07-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000724
+DTEND;VALUE=DATE:20000725
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Geburtstag von Amelia Earhart (1897)
+DESCRIPTION:Die Pilotin stellt Rekorde in der Langstreckenfliegerei auf.\n\
+ nOriginaldatum: 1897-07-24\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Amel
+ ia_Earhart
+CATEGORIES:technik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1837-07-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000725
+DTEND;VALUE=DATE:20000726
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Elektrischer Telegraf von Cooke und Wheatstone demonstriert (1
+ 837)
+DESCRIPTION:Die Vorführung in London ebnet den Weg für praktische Telegra
+ fie im Eisenbahnverkehr.\n\nOriginaldatum: 1837-07-25\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/July_25
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1989-07-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000726
+DTEND;VALUE=DATE:20000727
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Anklage wegen des Morris-Wurms (1989)
+DESCRIPTION:Der Fall wird zu einem frühen Beispiel der rechtlichen Folgen 
+ von Schadsoftware im Internet.\n\nOriginaldatum: 1989-07-26\n\nQuellen:\nh
+ ttps://en.wikipedia.org/wiki/July_26
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1866-07-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000727
+DTEND;VALUE=DATE:20000728
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Dauerhaftes Transatlantikkabel fertiggestellt (1866)
+DESCRIPTION:Die Telegrafenverbindung ermöglicht schnelle Kommunikation zwi
+ schen Europa und Nordamerika.\n\nOriginaldatum: 1866-07-27\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/July_27
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1996-07-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000728
+DTEND;VALUE=DATE:20000729
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Kennewick-Mann entdeckt (1996)
+DESCRIPTION:Der Fund eines alten menschlichen Skeletts löst Forschungen un
+ d Debatten über indigene Rechte aus.\n\nOriginaldatum: 1996-07-28\n\nQuel
+ len:\nhttps://en.wikipedia.org/wiki/July_28
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1851-07-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000729
+DTEND;VALUE=DATE:20000730
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Asteroid Eunomia entdeckt (1851)
+DESCRIPTION:Annibale de Gasparis identifiziert einen der größeren Körper
+  des Asteroidengürtels.\n\nOriginaldatum: 1851-07-29\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/July_29
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2020-07-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200730
+DTEND;VALUE=DATE:20200731
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start der Mars-2020-Mission (2020)
+DESCRIPTION:Perseverance und der Hubschrauber Ingenuity machen sich auf den
+  Weg zum Mars.\n\nOriginaldatum: 2020-07-30\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/July_30
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1971-07-31@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000731
+DTEND;VALUE=DATE:20000801
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erste Fahrt mit dem Lunar Roving Vehicle (1971)
+DESCRIPTION:Die Apollo-15-Besatzung erweitert mit einem Elektrofahrzeug ihr
+ en Aktionsradius auf dem Mond.\n\nOriginaldatum: 1971-07-31\n\nQuellen:\nh
+ ttps://en.wikipedia.org/wiki/July_31
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1774-08-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000801
+DTEND;VALUE=DATE:20000802
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Joseph Priestley isoliert Sauerstoff (1774)
+DESCRIPTION:Experimente mit Quecksilberoxid liefern ein Gas\, dessen Rolle 
+ bei Verbrennung später neu erklärt wird.\n\nOriginaldatum: 1774-08-01\n\
+ nQuellen:\nhttps://en.wikipedia.org/wiki/Joseph_Priestley
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1932-08-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000802
+DTEND;VALUE=DATE:20000803
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Entdeckung des Positrons (1932)
+DESCRIPTION:Carl Anderson identifiziert das positiv geladene Antiteilchen d
+ es Elektrons.\n\nOriginaldatum: 1932-08-02\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/August_2
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1977-08-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000803
+DTEND;VALUE=DATE:20000804
+RRULE:FREQ=YEARLY
+SUMMARY:💻 TRS-80 vorgestellt (1977)
+DESCRIPTION:Tandy präsentiert einen der frühen in großen Stückzahlen ve
+ rkauften Personal Computer.\n\nOriginaldatum: 1977-08-03\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/August_3
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1792-08-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000804
+DTEND;VALUE=DATE:20000805
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von Percy Bysshe Shelley (1792)
+DESCRIPTION:Der romantische Dichter schreibt unter anderem das mythologisch
+  inspirierte Prometheus Unbound.\n\nOriginaldatum: 1792-08-04\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/Percy_Bysshe_Shelley
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1930-08-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000805
+DTEND;VALUE=DATE:20000806
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Geburtstag von Neil Armstrong (1930)
+DESCRIPTION:Der Testpilot und Astronaut wird später der erste Mensch auf d
+ er Mondoberfläche.\n\nOriginaldatum: 1930-08-05\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/Neil_Armstrong
+CATEGORIES:raumfahrt,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1991-08-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000806
+DTEND;VALUE=DATE:20000807
+RRULE:FREQ=YEARLY
+SUMMARY:💻 WWW wird öffentlich angekündigt (1991)
+DESCRIPTION:Tim Berners-Lee macht sein Hypertextprojekt einer Internet-News
+ group bekannt.\n\nOriginaldatum: 1991-08-06\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/August_6
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1997-08-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000807
+DTEND;VALUE=DATE:20000808
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start der Mission STS-85 (1997)
+DESCRIPTION:Discovery transportiert unter anderem Instrumente zur Erforschu
+ ng der Erdatmosphäre.\n\nOriginaldatum: 1997-08-07\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/August_7
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1901-08-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000808
+DTEND;VALUE=DATE:20000809
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Ernest Lawrence (1901)
+DESCRIPTION:Der Physiker entwickelt das Zyklotron zur Beschleunigung gelade
+ ner Teilchen.\n\nOriginaldatum: 1901-08-08\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/Ernest_Lawrence
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1892-08-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000809
+DTEND;VALUE=DATE:20000810
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Edison erhält Telegrafenpatent (1892)
+DESCRIPTION:Seine Arbeiten verbessern die Möglichkeiten\, Signale über el
+ ektrische Leitungen zu übertragen.\n\nOriginaldatum: 1892-08-09\n\nQuelle
+ n:\nhttps://en.wikipedia.org/wiki/August_9
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-08-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20010810
+DTEND;VALUE=DATE:20010811
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start der ISS-Expedition 3 (2001)
+DESCRIPTION:Discovery bringt die nächste Langzeitbesatzung zur Internation
+ alen Raumstation.\n\nOriginaldatum: 2001-08-10\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/August_10
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1942-08-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000811
+DTEND;VALUE=DATE:20000812
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Patent von Hedy Lamarr und George Antheil (1942)
+DESCRIPTION:Das Frequenzsprungverfahren ist ein frühes Konzept robuster Fu
+ nkübertragung.\n\nOriginaldatum: 1942-08-11\n\nQuellen:\nhttps://en.wikip
+ edia.org/wiki/August_11
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1981-08-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000812
+DTEND;VALUE=DATE:20000813
+RRULE:FREQ=YEARLY
+SUMMARY:💻 IBM PC vorgestellt (1981)
+DESCRIPTION:Der IBM 5150 prägt die Architektur vieler späterer kompatible
+ r Personal Computer.\n\nOriginaldatum: 1981-08-12\n\nQuellen:\nhttps://en.
+ wikipedia.org/wiki/August_12
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1898-08-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000813
+DTEND;VALUE=DATE:20000814
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erdnaher Asteroid Eros entdeckt (1898)
+DESCRIPTION:Carl Gustav Witt beobachtet den später von NEAR Shoemaker besu
+ chten Himmelskörper.\n\nOriginaldatum: 1898-08-13\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/August_13
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1885-08-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000814
+DTEND;VALUE=DATE:20000815
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Erstes japanisches Patent erteilt (1885)
+DESCRIPTION:Es betrifft einen Schutzanstrich gegen Rost und markiert einen 
+ frühen Schritt des japanischen Patentsystems.\n\nOriginaldatum: 1885-08-1
+ 4\n\nQuellen:\nhttps://en.wikipedia.org/wiki/August_14
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1998-08-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000815
+DTEND;VALUE=DATE:20000816
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Erster iMac kommt in den Handel (1998)
+DESCRIPTION:Apple setzt auf ein farbiges All-in-One-Gehäuse und USB-Anschl
+ üsse.\n\nOriginaldatum: 1998-08-15\n\nQuellen:\nhttps://en.wikipedia.org/
+ wiki/August_15
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1960-08-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000816
+DTEND;VALUE=DATE:20000817
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Joseph Kittingers Stratosphärensprung (1960)
+DESCRIPTION:Beim Projekt Excelsior erprobt der Pilot einen Fallschirmabspru
+ ng aus großer Höhe.\n\nOriginaldatum: 1960-08-16\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/Project_Excelsior
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1970-08-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000817
+DTEND;VALUE=DATE:20000818
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Venera 7 (1970)
+DESCRIPTION:Die Sonde wird später erstmals Daten von der Oberfläche der V
+ enus übertragen.\n\nOriginaldatum: 1970-08-17\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/August_17
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1976-08-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000818
+DTEND;VALUE=DATE:20000819
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Luna 24 landet auf dem Mond (1976)
+DESCRIPTION:Die sowjetische Mission entnimmt Mondbodenproben für den Rück
+ transport.\n\nOriginaldatum: 1976-08-18\n\nQuellen:\nhttps://en.wikipedia.
+ org/wiki/August_18
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1964-08-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000819
+DTEND;VALUE=DATE:20000820
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Syncom 3 startet (1964)
+DESCRIPTION:Der geostationäre Kommunikationssatellit ermöglicht Fernsehü
+ bertragungen der Olympischen Spiele in Tokio.\n\nOriginaldatum: 1964-08-19
+ \n\nQuellen:\nhttps://en.wikipedia.org/wiki/August_19
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1977-08-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000820
+DTEND;VALUE=DATE:20000821
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Voyager 2 (1977)
+DESCRIPTION:Die Sonde wird Jupiter\, Saturn\, Uranus und Neptun aus der Nä
+ he untersuchen.\n\nOriginaldatum: 1977-08-20\n\nQuellen:\nhttps://en.wikip
+ edia.org/wiki/August_20
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2017-08-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170821
+DTEND;VALUE=DATE:20170822
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Totale Sonnenfinsternis über den USA (2017)
+DESCRIPTION:Der Kernschatten des Mondes zieht vom Pazifik bis zur Atlantikk
+ üste.\n\nOriginaldatum: 2017-08-21\n\nQuellen:\nhttps://en.wikipedia.org/
+ wiki/Solar_eclipse_of_August_21\,_2017
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1920-08-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000822
+DTEND;VALUE=DATE:20000823
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Geburtstag von Ray Bradbury (1920)
+DESCRIPTION:Der Autor von Fahrenheit 451 und Die Mars-Chroniken verbindet S
+ cience-Fiction mit Gesellschaftskritik.\n\nOriginaldatum: 1920-08-22\n\nQu
+ ellen:\nhttps://en.wikipedia.org/wiki/Ray_Bradbury
+CATEGORIES:scifi,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1966-08-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000823
+DTEND;VALUE=DATE:20000824
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erstes Foto der Erde aus dem Mondorbit (1966)
+DESCRIPTION:Lunar Orbiter 1 liefert eine neue Perspektive auf unseren Plane
+ ten.\n\nOriginaldatum: 1966-08-23\n\nQuellen:\nhttps://en.wikipedia.org/wi
+ ki/Lunar_Orbiter_1
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2016-08-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20160824
+DTEND;VALUE=DATE:20160825
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Proxima Centauri b bekanntgegeben (2016)
+DESCRIPTION:Der Exoplanet um den sonnennächsten Stern wird durch Radialges
+ chwindigkeitsmessungen nachgewiesen.\n\nOriginaldatum: 2016-08-24\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/August_24
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1989-08-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000825
+DTEND;VALUE=DATE:20000826
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Voyager 2 passiert Neptun (1989)
+DESCRIPTION:Die bislang einzige Sonde in Neptuns Nähe liefert Detailbilder
+  des Planeten und Tritons.\n\nOriginaldatum: 1989-08-25\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/Voyager_2
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1791-08-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000826
+DTEND;VALUE=DATE:20000827
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ John Fitch erhält Dampfschiffpatent (1791)
+DESCRIPTION:Die Nutzung von Dampfmaschinen für den Schiffsantrieb wird tec
+ hnisch weiterentwickelt.\n\nOriginaldatum: 1791-08-26\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/August_26
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1985-08-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000827
+DTEND;VALUE=DATE:20000828
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Discovery startet zu STS-51-I (1985)
+DESCRIPTION:Die Besatzung bringt Kommunikationssatelliten in den Orbit und 
+ repariert einen defekten Satelliten.\n\nOriginaldatum: 1985-08-27\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/August_27
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1993-08-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000828
+DTEND;VALUE=DATE:20000829
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Galileo passiert den Asteroiden Ida (1993)
+DESCRIPTION:Die Bilder führen zur Entdeckung seines kleinen Begleiters Dac
+ tyl.\n\nOriginaldatum: 1993-08-28\n\nQuellen:\nhttps://en.wikipedia.org/wi
+ ki/August_28
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1997-08-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000829
+DTEND;VALUE=DATE:20000830
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Netflix gegründet (1997)
+DESCRIPTION:Das Unternehmen beginnt als Versanddienst für DVDs und entwick
+ elt später einen Streamingdienst.\n\nOriginaldatum: 1997-08-29\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/Netflix
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1984-08-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000830
+DTEND;VALUE=DATE:20000831
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Flug von Discovery (1984)
+DESCRIPTION:Das Space Shuttle beginnt seine lange Einsatzgeschichte.\n\nOri
+ ginaldatum: 1984-08-30\n\nQuellen:\nhttps://en.wikipedia.org/wiki/August_3
+ 0
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1895-08-31@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000831
+DTEND;VALUE=DATE:20000901
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Patent für Zeppelins Luftschiffkonzept (1895)
+DESCRIPTION:Graf Zeppelin lässt eine Konstruktion für ein lenkbares Starr
+ luftschiff schützen.\n\nOriginaldatum: 1895-08-31\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/August_31
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1804-09-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000901
+DTEND;VALUE=DATE:20000902
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Asteroid Juno entdeckt (1804)
+DESCRIPTION:Karl Ludwig Harding findet den dritten bekannten Asteroiden.\n\
+ nOriginaldatum: 1804-09-01\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Sept
+ ember_1
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-09-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000902
+DTEND;VALUE=DATE:20000903
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Erster US-Geldautomat von Chemical Bank (1969)
+DESCRIPTION:Ein Automat in New York ermöglicht Bargeldabhebungen ohne Bank
+ schalter.\n\nOriginaldatum: 1969-09-02\n\nQuellen:\nhttps://en.wikipedia.o
+ rg/wiki/Automated_teller_machine
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1976-09-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000903
+DTEND;VALUE=DATE:20000904
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Viking 2 landet auf dem Mars (1976)
+DESCRIPTION:Das Landegerät führt Experimente durch und sendet Bilder der 
+ Utopia Planitia.\n\nOriginaldatum: 1976-09-03\n\nQuellen:\nhttps://en.wiki
+ pedia.org/wiki/Viking_2
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1998-09-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000904
+DTEND;VALUE=DATE:20000905
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Google wird als Unternehmen gegründet (1998)
+DESCRIPTION:Die Suchmaschine geht aus einem Forschungsprojekt zur Bewertung
+  von Weblinks hervor.\n\nOriginaldatum: 1998-09-04\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/Google
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1977-09-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000905
+DTEND;VALUE=DATE:20000906
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Voyager 1 (1977)
+DESCRIPTION:Die Sonde erforscht die äußeren Planeten und erreicht Jahrzeh
+ nte später den interstellaren Raum.\n\nOriginaldatum: 1977-09-05\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/Voyager_1
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1766-09-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000906
+DTEND;VALUE=DATE:20000907
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von John Dalton (1766)
+DESCRIPTION:Der Chemiker entwickelt eine frühe moderne Atomtheorie.\n\nOri
+ ginaldatum: 1766-09-06\n\nQuellen:\nhttps://en.wikipedia.org/wiki/John_Dal
+ ton
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1927-09-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000907
+DTEND;VALUE=DATE:20000908
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Farnsworth überträgt elektronisch ein Fernsehbild (1927)
+DESCRIPTION:Sein Bildzerleger erprobt eine vollelektronische Alternative zu
+ m mechanischen Fernsehen.\n\nOriginaldatum: 1927-09-07\n\nQuellen:\nhttps:
+ //en.wikipedia.org/wiki/September_7
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:star-trek-day@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000908
+DTEND;VALUE=DATE:20000909
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Trek Day (1966)
+DESCRIPTION:Die Episode The Man Trap wird im US-Fernsehen ausgestrahlt und 
+ begründet den jährlichen Star Trek Day.\n\nOriginaldatum: 1966-09-08\n\n
+ Quellen:\nhttps://www.startrek.com/news/join-us-to-celebrate-star-trek-day
+ -the-ultimate-trek-celebration
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1940-09-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000909
+DTEND;VALUE=DATE:20000910
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Fernbedienung eines Rechners demonstriert (1940)
+DESCRIPTION:George Stibitz verbindet ein entferntes Terminal über Telefonl
+ eitungen mit einem Rechner.\n\nOriginaldatum: 1940-09-09\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/September_9
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1858-09-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000910
+DTEND;VALUE=DATE:20000911
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Asteroid Pandora entdeckt (1858)
+DESCRIPTION:George Mary Searle beobachtet einen weiteren Himmelskörper im 
+ Hauptgürtel.\n\nOriginaldatum: 1858-09-10\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/September_10
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1877-09-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000911
+DTEND;VALUE=DATE:20000912
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von James Jeans (1877)
+DESCRIPTION:Der Physiker untersucht unter anderem die Entstehung von Sterne
+ n durch gravitative Instabilität.\n\nOriginaldatum: 1877-09-11\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/James_Jeans
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1958-09-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000912
+DTEND;VALUE=DATE:20000913
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Kilby demonstriert integrierten Schaltkreis (1958)
+DESCRIPTION:Bei Texas Instruments zeigt er\, wie mehrere elektronische Funk
+ tionen auf einem Halbleiter vereint werden können.\n\nOriginaldatum: 1958
+ -09-12\n\nQuellen:\nhttps://en.wikipedia.org/wiki/September_12
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1956-09-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000913
+DTEND;VALUE=DATE:20000914
+RRULE:FREQ=YEARLY
+SUMMARY:💻 IBM 305 RAMAC vorgestellt (1956)
+DESCRIPTION:Der kommerzielle Rechner nutzt eine magnetische Festplatte für
+  den direkten Datenzugriff.\n\nOriginaldatum: 1956-09-13\n\nQuellen:\nhttp
+ s://en.wikipedia.org/wiki/September_13
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2015-09-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150914
+DTEND;VALUE=DATE:20150915
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erste direkte Messung von Gravitationswellen (2015)
+DESCRIPTION:LIGO registriert das Signal GW150914 von verschmelzenden Schwar
+ zen Löchern.\n\nOriginaldatum: 2015-09-14\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/GW150914
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1968-09-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000915
+DTEND;VALUE=DATE:20000916
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Zond 5 (1968)
+DESCRIPTION:Die Sonde umrundet mit biologischen Proben den Mond und kehrt z
+ ur Erde zurück.\n\nOriginaldatum: 1968-09-15\n\nQuellen:\nhttps://en.wiki
+ pedia.org/wiki/September_15
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1959-09-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000916
+DTEND;VALUE=DATE:20000917
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Xerox 914 vorgestellt (1959)
+DESCRIPTION:Der Kopierer macht elektrofotografisches Vervielfältigen auf N
+ ormalpapier praktikabel.\n\nOriginaldatum: 1959-09-16\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/September_16
+CATEGORIES:technik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1991-09-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000917
+DTEND;VALUE=DATE:20000918
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Linux-Kernel 0.01 veröffentlicht (1991)
+DESCRIPTION:Linus Torvalds stellt eine frühe Version des später weltweit 
+ eingesetzten Kernels bereit.\n\nOriginaldatum: 1991-09-17\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/September_17
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1964-09-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000918
+DTEND;VALUE=DATE:20000919
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Addams Family startet im Fernsehen (1964)
+DESCRIPTION:Die makabre Familienkomödie basiert auf den Zeichnungen von Ch
+ arles Addams.\n\nOriginaldatum: 1964-09-18\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/September_18
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1852-09-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000919
+DTEND;VALUE=DATE:20000920
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Asteroid Massalia entdeckt (1852)
+DESCRIPTION:Annibale de Gasparis beobachtet den Himmelskörper von Neapel a
+ us.\n\nOriginaldatum: 1852-09-19\n\nQuellen:\nhttps://en.wikipedia.org/wik
+ i/September_19
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1893-09-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000920
+DTEND;VALUE=DATE:20000921
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Duryea-Brüder testen ihr Automobil (1893)
+DESCRIPTION:Eine Probefahrt dokumentiert einen frühen US-amerikanischen Be
+ nzinmotorwagen.\n\nOriginaldatum: 1893-09-20\n\nQuellen:\nhttps://en.wikip
+ edia.org/wiki/September_20
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1937-09-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000921
+DTEND;VALUE=DATE:20000922
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Der Hobbit erscheint (1937)
+DESCRIPTION:Tolkiens Roman führt Leser in die Welt Mittelerdes ein und ber
+ eitet den Weg für Der Herr der Ringe.\n\nOriginaldatum: 1937-09-21\n\nQue
+ llen:\nhttps://en.wikipedia.org/wiki/September_21
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hobbit-day@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000922
+DTEND;VALUE=DATE:20000923
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Hobbit-Tag [Fiktion]
+DESCRIPTION:Bilbo und Frodo feiern in Tolkiens Mittelerde am selben Kalende
+ rtag Geburtstag.\n\nOriginaldatum: 09-22\nFiktives Ereignis.\n\nQuellen:\n
+ https://ipo.blog.gov.uk/2026/09/22/hobbit-day-and-the-legacy-of-middle-ear
+ th/
+CATEGORIES:fantasy,fiktiv
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1846-09-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000923
+DTEND;VALUE=DATE:20000924
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Neptun wird beobachtet (1846)
+DESCRIPTION:Johann Gottfried Galle und Heinrich d'Arrest finden den Planete
+ n nahe der von Le Verrier berechneten Position.\n\nOriginaldatum: 1846-09-
+ 23\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Discovery_of_Neptune
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2023-09-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 OSIRIS-REx liefert Bennu-Proben (2023)
+DESCRIPTION:Die Rückkehrkapsel bringt Material des Asteroiden zur Erde.\n\
+ nOriginaldatum: 2023-09-24\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Sept
+ ember_24
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1956-09-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000925
+DTEND;VALUE=DATE:20000926
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Transatlantisches Telefonkabel TAT-1 eröffnet (1956)
+DESCRIPTION:Erstmals ermöglicht ein Seekabel reguläre Telefongespräche 
+ über den Nordatlantik.\n\nOriginaldatum: 1956-09-25\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/September_25
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1905-09-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000926
+DTEND;VALUE=DATE:20000927
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Einsteins Arbeit zur speziellen Relativität erscheint (1905)
+DESCRIPTION:Die Abhandlung Zur Elektrodynamik bewegter Körper verändert d
+ as Verständnis von Raum und Zeit.\n\nOriginaldatum: 1905-09-26\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/September_26
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1998-09-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000927
+DTEND;VALUE=DATE:20000928
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Google-Geburtstag (1998)
+DESCRIPTION:Google feiert sein Jubiläum traditionell am 27. September\; di
+ e Unternehmensgründung erfolgte am 4. September.\n\nOriginaldatum: 1998-0
+ 9-27\n\nQuellen:\nhttps://en.wikipedia.org/wiki/September_27
+CATEGORIES:informatik,aktionstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1928-09-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Flemings Penicillin-Entdeckung (1928)
+DESCRIPTION:Alexander Fleming beobachtet\, dass ein Schimmelpilz das Wachst
+ um von Bakterien hemmt.\n\nOriginaldatum: 1928-09-28\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/Alexander_Fleming
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1954-09-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000929
+DTEND;VALUE=DATE:20000930
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 CERN entsteht (1954)
+DESCRIPTION:Das europäische Forschungszentrum wird durch Inkrafttreten sei
+ ner Gründungskonvention offiziell gegründet.\n\nOriginaldatum: 1954-09-2
+ 9\n\nQuellen:\nhttps://en.wikipedia.org/wiki/CERN
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1960-09-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000930
+DTEND;VALUE=DATE:20001001
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Familie Feuerstein startet (1960)
+DESCRIPTION:Die Zeichentrickserie verlegt moderne Alltagssituationen in ein
+ e fantasievolle Steinzeit.\n\nOriginaldatum: 1960-09-30\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/September_30
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1982-10-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001001
+DTEND;VALUE=DATE:20001002
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 EPCOT Center eröffnet (1982)
+DESCRIPTION:Der Disney-Themenpark verbindet Unterhaltung mit Zukunftsvision
+ en\, Technik und internationalen Kulturen.\n\nOriginaldatum: 1982-10-01\n\
+ nQuellen:\nhttps://en.wikipedia.org/wiki/October_1
+CATEGORIES:fantasy,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1950-10-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001002
+DTEND;VALUE=DATE:20001003
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Erster Peanuts-Comicstrip erscheint (1950)
+DESCRIPTION:Charles M. Schulz beginnt die Serie um Charlie Brown und seine 
+ Freunde.\n\nOriginaldatum: 1950-10-02\n\nQuellen:\nhttps://en.wikipedia.or
+ g/wiki/Peanuts
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1955-10-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001003
+DTEND;VALUE=DATE:20001004
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Mickey Mouse Club startet (1955)
+DESCRIPTION:Disneys Fernsehformat verbindet Zeichentrick\, Musik und Geschi
+ chten für ein junges Publikum.\n\nOriginaldatum: 1955-10-03\n\nQuellen:\n
+ https://en.wikipedia.org/wiki/The_Mickey_Mouse_Club
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:sputnik-1@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001004
+DTEND;VALUE=DATE:20001005
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Sputnik 1 startet (1957)
+DESCRIPTION:Der erste künstliche Erdsatellit eröffnet das Zeitalter der R
+ aumfahrt.\n\nOriginaldatum: 1957-10-04\n\nQuellen:\nhttps://www.nasa.gov/w
+ p-content/uploads/static/history/sputnik.html
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1962-10-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001005
+DTEND;VALUE=DATE:20001006
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 James Bond 007 jagt Dr. No erscheint (1962)
+DESCRIPTION:Der erste Film der Eon-Bondreihe etabliert die Mischung aus Spi
+ onage und fantastischer Technik.\n\nOriginaldatum: 1962-10-05\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/October_5
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1995-10-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001006
+DTEND;VALUE=DATE:20001007
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 51 Pegasi b wird bekanntgegeben (1995)
+DESCRIPTION:Michel Mayor und Didier Queloz präsentieren den ersten bestät
+ igten Planeten um einen sonnenähnlichen Hauptreihenstern.\n\nOriginaldatu
+ m: 1995-10-06\n\nQuellen:\nhttps://en.wikipedia.org/wiki/October_6
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1959-10-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001007
+DTEND;VALUE=DATE:20001008
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Luna 3 fotografiert die Mondrückseite (1959)
+DESCRIPTION:Die sowjetische Sonde nimmt erstmals Bilder des von der Erde ni
+ cht sichtbaren Mondteils auf.\n\nOriginaldatum: 1959-10-07\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/Luna_3
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1982-10-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001008
+DTEND;VALUE=DATE:20001009
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Cats feiert Broadway-Premiere (1982)
+DESCRIPTION:Das Musical nach Gedichten von T. S. Eliot erzählt von einer n
+ ächtlichen Versammlung fantastischer Katzen.\n\nOriginaldatum: 1982-10-08
+ \n\nQuellen:\nhttps://en.wikipedia.org/wiki/Cats_(musical)
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2009-10-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20091009
+DTEND;VALUE=DATE:20091010
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 LCROSS untersucht Wasser am Mond (2009)
+DESCRIPTION:Der gezielte Aufprall einer Raketenstufe und einer Sonde liefer
+ t Daten zum Material eines Mondkraters.\n\nOriginaldatum: 2009-10-09\n\nQu
+ ellen:\nhttps://en.wikipedia.org/wiki/October_9
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1846-10-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001010
+DTEND;VALUE=DATE:20001011
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Neptunmond Triton entdeckt (1846)
+DESCRIPTION:William Lassell beobachtet den größten Mond Neptuns kurz nach
+  der Entdeckung des Planeten.\n\nOriginaldatum: 1846-10-10\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/October_10
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1950-10-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001011
+DTEND;VALUE=DATE:20001012
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 US-Zulassung eines Farbfernsehsystems (1950)
+DESCRIPTION:Die FCC genehmigt das von CBS entwickelte feldsequenzielle Farb
+ verfahren.\n\nOriginaldatum: 1950-10-11\n\nQuellen:\nhttps://en.wikipedia.
+ org/wiki/October_11
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1964-10-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001012
+DTEND;VALUE=DATE:20001013
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Woschod 1 (1964)
+DESCRIPTION:Erstmals fliegt eine mehrköpfige Besatzung gemeinsam in einem 
+ Raumschiff.\n\nOriginaldatum: 1964-10-12\n\nQuellen:\nhttps://en.wikipedia
+ .org/wiki/October_12
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1885-10-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001013
+DTEND;VALUE=DATE:20001014
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Georgia Institute of Technology gegründet (1885)
+DESCRIPTION:Die Hochschule in Atlanta entwickelt sich zu einem bedeutenden 
+ Zentrum für Ingenieurwissenschaften.\n\nOriginaldatum: 1885-10-13\n\nQuel
+ len:\nhttps://en.wikipedia.org/wiki/October_13
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1968-10-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001014
+DTEND;VALUE=DATE:20001015
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Apollo 7 sendet live aus dem Orbit (1968)
+DESCRIPTION:Die US-Astronauten übertragen bewegte Bilder aus ihrem Raumsch
+ iff zur Erde.\n\nOriginaldatum: 1968-10-14\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/October_14
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1956-10-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001015
+DTEND;VALUE=DATE:20001016
+RRULE:FREQ=YEARLY
+SUMMARY:💻 FORTRAN wird der Programmierwelt vorgestellt (1956)
+DESCRIPTION:Die Sprache erleichtert die Formulierung numerischer und wissen
+ schaftlicher Berechnungen.\n\nOriginaldatum: 1956-10-15\n\nQuellen:\nhttps
+ ://en.wikipedia.org/wiki/October_15
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1846-10-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001016
+DTEND;VALUE=DATE:20001017
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Öffentliche Demonstration der Ethernarkose (1846)
+DESCRIPTION:In Boston wird eine Operation unter einer für die moderne Anä
+ sthesie wegweisenden Narkose durchgeführt.\n\nOriginaldatum: 1846-10-16\n
+ \nQuellen:\nhttps://en.wikipedia.org/wiki/Ether_Dome
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1956-10-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001017
+DTEND;VALUE=DATE:20001018
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Calder Hall eröffnet (1956)
+DESCRIPTION:Das britische Kernkraftwerk speist Strom in das öffentliche Ne
+ tz ein und dient zugleich der Plutoniumproduktion.\n\nOriginaldatum: 1956-
+ 10-17\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Sellafield
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1954-10-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001018
+DTEND;VALUE=DATE:20001019
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Regency TR-1 vorgestellt (1954)
+DESCRIPTION:Das frühe kommerzielle Transistorradio zeigt das Potenzial kle
+ iner batteriebetriebener Elektronik.\n\nOriginaldatum: 1954-10-18\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/October_18
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1943-10-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001019
+DTEND;VALUE=DATE:20001020
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Streptomycin isoliert (1943)
+DESCRIPTION:Die Entdeckung des Antibiotikums ermöglicht später neue Behan
+ dlungsmöglichkeiten gegen Tuberkulose.\n\nOriginaldatum: 1943-10-19\n\nQu
+ ellen:\nhttps://en.wikipedia.org/wiki/October_19
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1882-10-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001020
+DTEND;VALUE=DATE:20001021
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von Bela Lugosi (1882)
+DESCRIPTION:Seine Darstellung des Dracula prägt das Bild des Vampirs in de
+ r Filmgeschichte.\n\nOriginaldatum: 1882-10-20\n\nQuellen:\nhttps://en.wik
+ ipedia.org/wiki/Bela_Lugosi
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2015-10-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001021
+DTEND;VALUE=DATE:20001022
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Zurück-in-die-Zukunft-Tag [Fiktion] (2015)
+DESCRIPTION:Im zweiten Film erreichen Marty McFly und Doc Brown das Datum 2
+ 1. Oktober 2015.\n\nOriginaldatum: 2015-10-21\nFiktives Ereignis.\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/Back_to_the_Future_Part_II
+CATEGORIES:scifi,fiktiv
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1797-10-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001022
+DTEND;VALUE=DATE:20001023
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ André-Jacques Garnerin demonstriert Fallschirmabsprung (179
+ 7)
+DESCRIPTION:Über Paris erprobt er einen Fallschirm ohne starres Gestell.\n
+ \nOriginaldatum: 1797-10-22\n\nQuellen:\nhttps://en.wikipedia.org/wiki/And
+ r%C3%A9-Jacques_Garnerin
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-10-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20011023
+DTEND;VALUE=DATE:20011024
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Erster iPod vorgestellt (2001)
+DESCRIPTION:Apple präsentiert einen tragbaren Musikspieler mit Festplatte 
+ und einfacher Bedienung.\n\nOriginaldatum: 2001-10-23\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/IPod
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1946-10-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001024
+DTEND;VALUE=DATE:20001025
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erste Fotos der Erde aus dem Weltraum (1946)
+DESCRIPTION:Eine Forschungsrakete mit Kamera liefert Aufnahmen aus über 10
+ 0 Kilometern Höhe.\n\nOriginaldatum: 1946-10-24\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/First_photograph_from_space
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-10-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20011025
+DTEND;VALUE=DATE:20011026
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Windows XP erscheint (2001)
+DESCRIPTION:Microsoft führt die auf Windows NT beruhende Version für priv
+ ate und geschäftliche PCs ein.\n\nOriginaldatum: 2001-10-25\n\nQuellen:\n
+ https://en.wikipedia.org/wiki/October_25
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2004-10-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20041026
+DTEND;VALUE=DATE:20041027
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 GTA San Andreas erscheint in Nordamerika (2004)
+DESCRIPTION:Rockstar erweitert die offene Spielwelt der Grand-Theft-Auto-Re
+ ihe um umfangreiche Rollenspielelemente.\n\nOriginaldatum: 2004-10-26\n\nQ
+ uellen:\nhttps://en.wikipedia.org/wiki/October_26
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1961-10-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001027
+DTEND;VALUE=DATE:20001028
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Testflug der Saturn I (1961)
+DESCRIPTION:Der Flug SA-1 erprobt die gebündelten Triebwerke der ersten St
+ ufe.\n\nOriginaldatum: 1961-10-27\n\nQuellen:\nhttps://en.wikipedia.org/wi
+ ki/October_27
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1955-10-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001028
+DTEND;VALUE=DATE:20001029
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Geburtstag von Bill Gates (1955)
+DESCRIPTION:Der Programmierer und Unternehmer gründet später gemeinsam mi
+ t Paul Allen Microsoft.\n\nOriginaldatum: 1955-10-28\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/Bill_Gates
+CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-10-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001029
+DTEND;VALUE=DATE:20001030
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Erste ARPANET-Nachricht (1969)
+DESCRIPTION:Die Verbindung zwischen UCLA und SRI demonstriert die paketverm
+ ittelte Rechnerkommunikation.\n\nOriginaldatum: 1969-10-29\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/October_29
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1938-10-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001030
+DTEND;VALUE=DATE:20001031
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Orson Welles sendet Krieg der Welten (1938)
+DESCRIPTION:Das Hörspiel inszeniert H. G. Wells’ Marsinvasion im Stil vo
+ n Nachrichtensendungen.\n\nOriginaldatum: 1938-10-30\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2000-10-31@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001031
+DTEND;VALUE=DATE:20001101
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 ISS-Expedition 1 startet (2000)
+DESCRIPTION:Sojus TM-31 bringt die erste langfristig auf der ISS stationier
+ te Besatzung ins All.\n\nOriginaldatum: 2000-10-31\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/October_31
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1963-11-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001101
+DTEND;VALUE=DATE:20001102
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Arecibo-Observatorium eingeweiht (1963)
+DESCRIPTION:Das große Radioteleskop in Puerto Rico dient jahrzehntelang as
+ tronomischer Forschung.\n\nOriginaldatum: 1963-11-01\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/Arecibo_Observatory
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2000-11-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001102
+DTEND;VALUE=DATE:20001103
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erste Langzeitbesatzung erreicht die ISS (2000)
+DESCRIPTION:Mit der Ankunft von Expedition 1 beginnt die dauerhafte menschl
+ iche Präsenz auf der Raumstation.\n\nOriginaldatum: 2000-11-02\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/Expedition_1
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1957-11-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001103
+DTEND;VALUE=DATE:20001104
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Sputnik 2 startet (1957)
+DESCRIPTION:Mit der Hündin Laika gelangt erstmals ein Tier in eine Erdumla
+ ufbahn\; eine Rückkehr war nicht vorgesehen.\n\nOriginaldatum: 1957-11-03
+ \n\nQuellen:\nhttps://en.wikipedia.org/wiki/Sputnik_2
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1847-11-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001104
+DTEND;VALUE=DATE:20001105
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Chloroform als Narkosemittel erprobt (1847)
+DESCRIPTION:James Young Simpson erkennt die anästhetischen Eigenschaften d
+ er Substanz.\n\nOriginaldatum: 1847-11-04\n\nQuellen:\nhttps://en.wikipedi
+ a.org/wiki/November_4
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2007-11-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20071105
+DTEND;VALUE=DATE:20071106
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Android wird angekündigt (2007)
+DESCRIPTION:Die Open Handset Alliance stellt eine auf Linux basierende Plat
+ tform für Mobilgeräte vor.\n\nOriginaldatum: 2007-11-05\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/November_5
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1914-11-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001106
+DTEND;VALUE=DATE:20001107
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Geburtstag von Jonathan Harris (1914)
+DESCRIPTION:Der Schauspieler wird als Dr. Zachary Smith in Lost in Space be
+ kannt.\n\nOriginaldatum: 1914-11-06\n\nQuellen:\nhttps://en.wikipedia.org/
+ wiki/Jonathan_Harris
+CATEGORIES:scifi,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1994-11-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001107
+DTEND;VALUE=DATE:20001108
+RRULE:FREQ=YEARLY
+SUMMARY:💻 WXYC startet Internet-Radio (1994)
+DESCRIPTION:Die US-Universitätsstation beginnt\, ihr Rundfunkprogramm im I
+ nternet zu übertragen.\n\nOriginaldatum: 1994-11-07\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/November_7
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1895-11-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001108
+DTEND;VALUE=DATE:20001109
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Röntgen entdeckt die X-Strahlen (1895)
+DESCRIPTION:Experimente mit Entladungsröhren führen zu einer neuen Method
+ e\, das Innere von Gegenständen sichtbar zu machen.\n\nOriginaldatum: 189
+ 5-11-08\n\nQuellen:\nhttps://en.wikipedia.org/wiki/November_8
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1994-11-09@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001109
+DTEND;VALUE=DATE:20001110
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Element Darmstadtium erzeugt (1994)
+DESCRIPTION:Am GSI Helmholtzzentrum entsteht das superschwere Element mit d
+ er Ordnungszahl 110.\n\nOriginaldatum: 1994-11-09\n\nQuellen:\nhttps://en.
+ wikipedia.org/wiki/November_9
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-11-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001110
+DTEND;VALUE=DATE:20001111
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Sesamstraße startet in den USA (1969)
+DESCRIPTION:Die Sendung verbindet Puppen\, Animationen und pädagogisch ent
+ wickelte Geschichten.\n\nOriginaldatum: 1969-11-10\n\nQuellen:\nhttps://en
+ .wikipedia.org/wiki/November_10
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2002-11-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20021111
+DTEND;VALUE=DATE:20021112
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Perelman veröffentlicht ersten Poincaré-Beweistext (2002)
+DESCRIPTION:Seine Arbeiten zum Ricci-Fluss lösen später eines der berühm
+ testen mathematischen Probleme.\n\nOriginaldatum: 2002-11-11\n\nQuellen:\n
+ https://en.wikipedia.org/wiki/November_11
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2020-11-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201112
+DTEND;VALUE=DATE:20201113
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 PlayStation 5 erscheint in ersten Märkten (2020)
+DESCRIPTION:Sonys Konsole nutzt schnelle SSD-Technik und hardwaregestützte
+ s Raytracing.\n\nOriginaldatum: 2020-11-12\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/November_12
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1996-11-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001113
+DTEND;VALUE=DATE:20001114
+RRULE:FREQ=YEARLY
+SUMMARY:💻 GIMPS findet seine erste Mersenne-Primzahl (1996)
+DESCRIPTION:Das verteilte Rechenprojekt zeigt\, wie viele freiwillige Compu
+ ter gemeinsam mathematische Probleme bearbeiten.\n\nOriginaldatum: 1996-11
+ -13\n\nQuellen:\nhttps://en.wikipedia.org/wiki/November_13
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1967-11-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001114
+DTEND;VALUE=DATE:20001115
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Maiman erhält US-Laserpatent (1967)
+DESCRIPTION:Das Patent beschreibt ein Rubinlasersystem zur Erzeugung kohär
+ enten Lichts.\n\nOriginaldatum: 1967-11-14\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/November_14
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:intel-4004-announcement@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001115
+DTEND;VALUE=DATE:20001116
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Intel 4004 wird öffentlich vorgestellt (1971)
+DESCRIPTION:Eine Anzeige macht den frühen kommerziellen Mikroprozessor bek
+ annt. Er verarbeitet Daten mit vier Bit.\n\nOriginaldatum: 1971-11-15\n\nQ
+ uellen:\nhttps://www.computerhistory.org/tdih/november/15/
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1992-11-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001116
+DTEND;VALUE=DATE:20001117
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Schatz von Hoxne entdeckt (1992)
+DESCRIPTION:Ein Metalldetektor führt zu einem bedeutenden Fund römischer 
+ Münzen und Schmuckstücke in England.\n\nOriginaldatum: 1992-11-16\n\nQue
+ llen:\nhttps://en.wikipedia.org/wiki/November_16
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1970-11-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001117
+DTEND;VALUE=DATE:20001118
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Lunochod 1 erreicht die Mondoberfläche (1970)
+DESCRIPTION:Das ferngesteuerte Mondfahrzeug beginnt seine Erkundung des Mar
+ e Imbrium.\n\nOriginaldatum: 1970-11-17\n\nQuellen:\nhttps://en.wikipedia.
+ org/wiki/November_17
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1963-11-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001118
+DTEND;VALUE=DATE:20001119
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Touch-Tone-Telefone eingeführt (1963)
+DESCRIPTION:Die Tastwahl mit Mehrfrequenztönen ersetzt schrittweise die kl
+ assische Wählscheibe.\n\nOriginaldatum: 1963-11-18\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/November_18
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1969-11-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001119
+DTEND;VALUE=DATE:20001120
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Apollo 12 landet auf dem Mond (1969)
+DESCRIPTION:Die präzise Landung ermöglicht den Besuch der früheren Surve
+ yor-3-Sonde.\n\nOriginaldatum: 1969-11-19\n\nQuellen:\nhttps://en.wikipedi
+ a.org/wiki/Apollo_12
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1985-11-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001120
+DTEND;VALUE=DATE:20001121
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Windows 1.0 erscheint (1985)
+DESCRIPTION:Microsoft bietet eine grafische Bedienumgebung für MS-DOS-Rech
+ ner an.\n\nOriginaldatum: 1985-11-20\n\nQuellen:\nhttps://en.wikipedia.org
+ /wiki/November_20
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1953-11-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001121
+DTEND;VALUE=DATE:20001122
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Piltdown-Mensch als Fälschung entlarvt (1953)
+DESCRIPTION:Wissenschaftliche Untersuchungen zeigen\, dass der vermeintlich
+ e Fossilienfund manipuliert wurde.\n\nOriginaldatum: 1953-11-21\n\nQuellen
+ :\nhttps://en.wikipedia.org/wiki/November_21
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1995-11-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001122
+DTEND;VALUE=DATE:20001123
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Toy Story startet in US-Kinos (1995)
+DESCRIPTION:Pixars vollständig computeranimierter Langfilm verändert die 
+ Animationsfilmbranche.\n\nOriginaldatum: 1995-11-22\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/Toy_Story
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1963-11-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001123
+DTEND;VALUE=DATE:20001124
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Doctor Who startet im BBC-Fernsehen (1963)
+DESCRIPTION:Die Folge An Unearthly Child eröffnet die Abenteuer des zeitre
+ isenden Doctors.\n\nOriginaldatum: 1963-11-23\n\nQuellen:\nhttps://en.wiki
+ pedia.org/wiki/November_23
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1859-11-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001124
+DTEND;VALUE=DATE:20001125
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Darwins Entstehung der Arten erscheint (1859)
+DESCRIPTION:Das Buch erklärt biologische Vielfalt durch natürliche Selekt
+ ion.\n\nOriginaldatum: 1859-11-24\n\nQuellen:\nhttps://en.wikipedia.org/wi
+ ki/On_the_Origin_of_Species
+CATEGORIES:wissenschaft,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1915-11-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001125
+DTEND;VALUE=DATE:20001126
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Einstein präsentiert die Feldgleichungen (1915)
+DESCRIPTION:Die allgemeine Relativitätstheorie beschreibt Gravitation durc
+ h die Geometrie der Raumzeit.\n\nOriginaldatum: 1915-11-25\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/Einstein_field_equations
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2018-11-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20181126
+DTEND;VALUE=DATE:20181127
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 InSight landet auf dem Mars (2018)
+DESCRIPTION:Das stationäre Landegerät untersucht mit einem Seismometer da
+ s Innere des Planeten.\n\nOriginaldatum: 2018-11-26\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/November_26
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-11-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20011127
+DTEND;VALUE=DATE:20011128
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erste Atmosphäre eines Exoplaneten nachgewiesen (2001)
+DESCRIPTION:Hubble-Beobachtungen weisen Natrium in der Atmosphäre von HD 2
+ 09458 b nach.\n\nOriginaldatum: 2001-11-27\n\nQuellen:\nhttps://en.wikiped
+ ia.org/wiki/November_27
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1967-11-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001128
+DTEND;VALUE=DATE:20001129
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erstes Pulsarsignal erkannt (1967)
+DESCRIPTION:Jocelyn Bell Burnell identifiziert regelmäßig wiederkehrende 
+ Radiosignale eines später als Neutronenstern erkannten Objekts.\n\nOrigin
+ aldatum: 1967-11-28\n\nQuellen:\nhttps://en.wikipedia.org/wiki/November_28
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1972-11-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001129
+DTEND;VALUE=DATE:20001130
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Atari veröffentlicht Pong (1972)
+DESCRIPTION:Das elektronische Tischtennisspiel wird zum kommerziellen Durch
+ bruch für Arcade-Spiele.\n\nOriginaldatum: 1972-11-29\n\nQuellen:\nhttps:
+ //en.wikipedia.org/wiki/November_29
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1835-11-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001130
+DTEND;VALUE=DATE:20001201
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Geburtstag von Mark Twain (1835)
+DESCRIPTION:Sein Roman Ein Yankee am Hofe des König Artus verbindet Zeitre
+ ise mit Gesellschaftssatire.\n\nOriginaldatum: 1835-11-30\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/Mark_Twain
+CATEGORIES:scifi,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1913-12-01@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001201
+DTEND;VALUE=DATE:20001202
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ U-Bahn von Buenos Aires eröffnet (1913)
+DESCRIPTION:Die Linie A beginnt als erste Untergrundbahn Lateinamerikas ihr
+ en Betrieb.\n\nOriginaldatum: 1913-12-01\n\nQuellen:\nhttps://en.wikipedia
+ .org/wiki/December_1
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1942-12-02@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001202
+DTEND;VALUE=DATE:20001203
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erste kontrollierte nukleare Kettenreaktion (1942)
+DESCRIPTION:Das Experiment Chicago Pile-1 zeigt eine sich selbst erhaltende
+ \, kontrollierte Kernspaltung.\n\nOriginaldatum: 1942-12-02\n\nQuellen:\nh
+ ttps://en.wikipedia.org/wiki/Chicago_Pile-1
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1992-12-03@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001203
+DTEND;VALUE=DATE:20001204
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Erste SMS verschickt (1992)
+DESCRIPTION:Ein Computer sendet über das Vodafone-Netz die Nachricht Merry
+  Christmas an ein Mobiltelefon.\n\nOriginaldatum: 1992-12-03\n\nQuellen:\n
+ https://en.wikipedia.org/wiki/December_3
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1996-12-04@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001204
+DTEND;VALUE=DATE:20001205
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Mars Pathfinder startet (1996)
+DESCRIPTION:Die Mission wird später den kleinen Rover Sojourner auf der Ma
+ rsoberfläche absetzen.\n\nOriginaldatum: 1996-12-04\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/Mars_Pathfinder
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1901-12-05@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001205
+DTEND;VALUE=DATE:20001206
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von Walt Disney (1901)
+DESCRIPTION:Der Filmproduzent prägt Zeichentrickfilm und fantastische Unte
+ rhaltung.\n\nOriginaldatum: 1901-12-05\n\nQuellen:\nhttps://en.wikipedia.o
+ rg/wiki/Walt_Disney
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1912-12-06@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001206
+DTEND;VALUE=DATE:20001207
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Büste der Nofretete entdeckt (1912)
+DESCRIPTION:Bei Ausgrabungen in Amarna findet das Team von Ludwig Borchardt
+  das berühmte antike Kunstwerk.\n\nOriginaldatum: 1912-12-06\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/December_6
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1930-12-07@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001207
+DTEND;VALUE=DATE:20001208
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Frühe Fernsehwerbung in Boston (1930)
+DESCRIPTION:W1XAV überträgt experimentell Bilder zu einem Radioprogramm e
+ inschließlich eines Werbebeitrags.\n\nOriginaldatum: 1930-12-07\n\nQuelle
+ n:\nhttps://en.wikipedia.org/wiki/December_7
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2010-12-08@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20101208
+DTEND;VALUE=DATE:20101209
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Erster Orbitalflug einer Dragon-Kapsel (2010)
+DESCRIPTION:SpaceX demonstriert Start\, Umlaufbahn und sichere Rückkehr ei
+ nes privat entwickelten Raumfahrzeugs.\n\nOriginaldatum: 2010-12-08\n\nQue
+ llen:\nhttps://en.wikipedia.org/wiki/December_8
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mother-of-all-demos@nauen.github.io
+DTSTAMP:20261203T000000Z
+LAST-MODIFIED:20261203T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001209
+DTEND;VALUE=DATE:20001210
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Mother of All Demos (1968)
+DESCRIPTION:Douglas Engelbart demonstriert wegweisende Konzepte der interak
+ tiven Computerbedienung.\n\nOriginaldatum: 1968-12-09\n\nQuellen:\nhttps:/
+ /computerhistory.org/sri-mouse-mn052024/
+CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1815-12-10@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001210
+DTEND;VALUE=DATE:20001211
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Geburtstag von Ada Lovelace (1815)
+DESCRIPTION:Ihre Anmerkungen zu Babbages Analytical Engine enthalten einen 
+ frühen veröffentlichten Algorithmus für eine Rechenmaschine.\n\nOrigina
+ ldatum: 1815-12-10\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Ada_Lovelace
+CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2020-12-11@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201211
+DTEND;VALUE=DATE:20201212
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Erste US-Notfallzulassung eines COVID-19-Impfstoffs (2020)
+DESCRIPTION:Die FDA erteilt dem mRNA-Impfstoff von BioNTech und Pfizer eine
+  Emergency Use Authorization.\n\nOriginaldatum: 2020-12-11\n\nQuellen:\nht
+ tps://en.wikipedia.org/wiki/December_11
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1901-12-12@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001212
+DTEND;VALUE=DATE:20001213
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Marconi empfängt ein transatlantisches Funksignal (1901)
+DESCRIPTION:Sein Experiment in Neufundland demonstriert nach eigener Darste
+ llung Funkübertragung über den Atlantik.\n\nOriginaldatum: 1901-12-12\n\
+ nQuellen:\nhttps://en.wikipedia.org/wiki/Guglielmo_Marconi
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1962-12-13@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001213
+DTEND;VALUE=DATE:20001214
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Kommunikationssatellit Relay 1 startet (1962)
+DESCRIPTION:Die NASA erprobt aktive Signalweiterleitung aus dem Orbit.\n\nO
+ riginaldatum: 1962-12-13\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Decemb
+ er_13
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1948-12-14@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001214
+DTEND;VALUE=DATE:20001215
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Patent für ein Kathodenstrahlröhren-Spielgerät erteilt (194
+ 8)
+DESCRIPTION:Goldsmith und Mann schützen eine frühe interaktive elektronis
+ che Spielidee.\n\nOriginaldatum: 1948-12-14\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/December_14
+CATEGORIES:gaming,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1970-12-15@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001215
+DTEND;VALUE=DATE:20001216
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Venera 7 landet auf der Venus (1970)
+DESCRIPTION:Die sowjetische Sonde überträgt erstmals Messdaten von der Ob
+ erfläche eines anderen Planeten.\n\nOriginaldatum: 1970-12-15\n\nQuellen:
+ \nhttps://en.wikipedia.org/wiki/December_15
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1947-12-16@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001216
+DTEND;VALUE=DATE:20001217
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Punktkontakttransistor funktioniert (1947)
+DESCRIPTION:Bardeen und Brattain erzielen bei Bell Labs einen Durchbruch in
+  der Halbleitertechnik.\n\nOriginaldatum: 1947-12-16\n\nQuellen:\nhttps://
+ en.wikipedia.org/wiki/History_of_the_transistor
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1938-12-17@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001217
+DTEND;VALUE=DATE:20001218
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Experimente zur Kernspaltung (1938)
+DESCRIPTION:Otto Hahn und Fritz Straßmann weisen Barium nach der Bestrahlu
+ ng von Uran nach\; Lise Meitner und Otto Frisch erklären später die Spal
+ tung.\n\nOriginaldatum: 1938-12-17\n\nQuellen:\nhttps://en.wikipedia.org/w
+ iki/December_17
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1966-12-18@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001218
+DTEND;VALUE=DATE:20001219
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Saturnmond Epimetheus beobachtet (1966)
+DESCRIPTION:Richard Walker entdeckt einen kleinen Saturnmond\, dessen ungew
+ öhnliche gemeinsame Bahn mit Janus später geklärt wird.\n\nOriginaldatu
+ m: 1966-12-18\n\nQuellen:\nhttps://en.wikipedia.org/wiki/December_18
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2001-12-19@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20011219
+DTEND;VALUE=DATE:20011220
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Der Herr der Ringe: Die Gefährten startet in vielen Kinos (20
+ 01)
+DESCRIPTION:Peter Jacksons Verfilmung bringt Tolkiens Mittelerde auf die gr
+ oße Leinwand.\n\nOriginaldatum: 2001-12-19\n\nQuellen:\nhttps://en.wikipe
+ dia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1957-12-20@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001220
+DTEND;VALUE=DATE:20001221
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Produktionsversion der Boeing 707 fliegt erstmals (1957)
+DESCRIPTION:Das Strahlflugzeug trägt später zur Verbreitung des Langstrec
+ kenjetverkehrs bei.\n\nOriginaldatum: 1957-12-20\n\nQuellen:\nhttps://en.w
+ ikipedia.org/wiki/December_20
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1968-12-21@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001221
+DTEND;VALUE=DATE:20001222
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Start von Apollo 8 (1968)
+DESCRIPTION:Erstmals macht sich eine bemannte Mission auf den Weg zur Umlau
+ fbahn eines anderen Himmelskörpers.\n\nOriginaldatum: 1968-12-21\n\nQuell
+ en:\nhttps://en.wikipedia.org/wiki/December_21
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1882-12-22@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001222
+DTEND;VALUE=DATE:20001223
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Elektrisch beleuchteter Weihnachtsbaum (1882)
+DESCRIPTION:Edward H. Johnson präsentiert einen Baum mit farbigen elektris
+ chen Lämpchen.\n\nOriginaldatum: 1882-12-22\n\nQuellen:\nhttps://en.wikip
+ edia.org/wiki/Edward_H._Johnson
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1947-12-23@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001223
+DTEND;VALUE=DATE:20001224
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Transistor wird bei Bell Labs demonstriert (1947)
+DESCRIPTION:Die interne Präsentation zeigt das Verstärkungspotenzial eine
+ s Halbleiterbauelements.\n\nOriginaldatum: 1947-12-23\n\nQuellen:\nhttps:/
+ /en.wikipedia.org/wiki/December_23
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1968-12-24@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001224
+DTEND;VALUE=DATE:20001225
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Apollo 8 erreicht den Mondorbit (1968)
+DESCRIPTION:Die Besatzung blickt auf die aufgehende Erde und sendet eine We
+ ihnachtsbotschaft.\n\nOriginaldatum: 1968-12-24\n\nQuellen:\nhttps://en.wi
+ kipedia.org/wiki/Apollo_8
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-2021-12-25@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20211225
+DTEND;VALUE=DATE:20211226
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 James-Webb-Weltraumteleskop startet (2021)
+DESCRIPTION:Das Infrarotobservatorium beginnt seine Reise in die Umgebung d
+ es Sonne-Erde-Lagrangepunkts L2.\n\nOriginaldatum: 2021-12-25\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/James_Webb_Space_Telescope
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1898-12-26@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001226
+DTEND;VALUE=DATE:20001227
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Radium wird bekanntgegeben (1898)
+DESCRIPTION:Marie und Pierre Curie sowie Gustave Bémont berichten über ei
+ n weiteres radioaktives Element.\n\nOriginaldatum: 1898-12-26\n\nQuellen:\
+ nhttps://en.wikipedia.org/wiki/Radium
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1571-12-27@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001227
+DTEND;VALUE=DATE:20001228
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Johannes Kepler (1571)
+DESCRIPTION:Seine Gesetze der Planetenbewegung beschreiben elliptische Umla
+ ufbahnen mathematisch.\n\nOriginaldatum: 1571-12-27\n\nQuellen:\nhttps://e
+ n.wikipedia.org/wiki/Johannes_Kepler
+CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1895-12-28@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001228
+DTEND;VALUE=DATE:20001229
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Öffentliche Filmvorführung der Brüder Lumière (1895)
+DESCRIPTION:Das Cinématographe-Verfahren zeigt zahlenden Zuschauern in Par
+ is bewegte Bilder.\n\nOriginaldatum: 1895-12-28\n\nQuellen:\nhttps://en.wi
+ kipedia.org/wiki/Cin%C3%A9matographe
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1959-12-29@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001229
+DTEND;VALUE=DATE:20001230
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Feynman spricht über Technik im Kleinsten (1959)
+DESCRIPTION:Der Vortrag There's Plenty of Room at the Bottom wird später a
+ ls wichtiger Impuls für Nanotechnologie verstanden.\n\nOriginaldatum: 195
+ 9-12-29\n\nQuellen:\nhttps://en.wikipedia.org/wiki/There's_Plenty_of_Room_
+ at_the_Bottom
+CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1865-12-30@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001230
+DTEND;VALUE=DATE:20001231
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von Rudyard Kipling (1865)
+DESCRIPTION:Der Autor verbindet in Das Dschungelbuch Abenteuer\, sprechende
+  Tiere und Fabeltraditionen.\n\nOriginaldatum: 1865-12-30\n\nQuellen:\nhtt
+ ps://en.wikipedia.org/wiki/Rudyard_Kipling
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:jahresbasis-1995-12-31@nauen.github.io
+DTSTAMP:20261203T105200Z
+LAST-MODIFIED:20261203T105200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001231
+DTEND;VALUE=DATE:20010101
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Letzter Calvin-und-Hobbes-Comicstrip erscheint (1995)
+DESCRIPTION:Bill Watterson beendet die Serie um einen fantasievollen Jungen
+  und seinen Tiger.\n\nOriginaldatum: 1995-12-31\n\nQuellen:\nhttps://en.wi
+ kipedia.org/wiki/Calvin_and_Hobbes
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

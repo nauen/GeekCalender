@@ -11,10 +11,23 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s tests
       - run: python3 scripts/generate_calendar.py
+      - name: Save generated calendar to main
+        run: |
+          git add public/calendar.ics
+          if git diff --cached --quiet; then
+            echo "Calendar already current"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update generated calendar feed"
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
@@ -31,3 +44,12 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check public Pages feed
+        run: |
+          curl --fail --silent --show-error --location --retry 5 --retry-all-errors --retry-delay 5 --max-time 30 'https://nauen.github.io/GeekCalender/calendar.ics' -o /tmp/calendar.ics
+          grep -q '^BEGIN:VCALENDAR' /tmp/calendar.ics
+          grep -q '^END:VCALENDAR' /tmp/calendar.ics
