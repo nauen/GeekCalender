@@ -1,0 +1,1248 @@
+[
+  {
+    "id": "jahresbasis-1982-10-01",
+    "date": "1982-10-01",
+    "category": "fantasy",
+    "type": "meilenstein",
+    "title": "EPCOT Center eröffnet",
+    "description": "Der Disney-Themenpark verbindet Unterhaltung mit Zukunftsvisionen, Technik und internationalen Kulturen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1950-10-02",
+    "date": "1950-10-02",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Erster Peanuts-Comicstrip erscheint",
+    "description": "Charles M. Schulz beginnt die Serie um Charlie Brown und seine Freunde.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peanuts"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1955-10-03",
+    "date": "1955-10-03",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Mickey Mouse Club startet",
+    "description": "Disneys Fernsehformat verbindet Zeichentrick, Musik und Geschichten für ein junges Publikum.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Mickey_Mouse_Club"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1962-10-05",
+    "date": "1962-10-05",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "James Bond 007 jagt Dr. No erscheint",
+    "description": "Der erste Film der Eon-Bondreihe etabliert die Mischung aus Spionage und fantastischer Technik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_5"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1995-10-06",
+    "date": "1995-10-06",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "51 Pegasi b wird bekanntgegeben",
+    "description": "Michel Mayor und Didier Queloz präsentieren den ersten bestätigten Planeten um einen sonnenähnlichen Hauptreihenstern.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_6"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1959-10-07",
+    "date": "1959-10-07",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Luna 3 fotografiert die Mondrückseite",
+    "description": "Die sowjetische Sonde nimmt erstmals Bilder des von der Erde nicht sichtbaren Mondteils auf.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luna_3"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1982-10-08",
+    "date": "1982-10-08",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Cats feiert Broadway-Premiere",
+    "description": "Das Musical nach Gedichten von T. S. Eliot erzählt von einer nächtlichen Versammlung fantastischer Katzen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cats_(musical)"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2009-10-09",
+    "date": "2009-10-09",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "LCROSS untersucht Wasser am Mond",
+    "description": "Der gezielte Aufprall einer Raketenstufe und einer Sonde liefert Daten zum Material eines Mondkraters.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_9"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1846-10-10",
+    "date": "1846-10-10",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Neptunmond Triton entdeckt",
+    "description": "William Lassell beobachtet den größten Mond Neptuns kurz nach der Entdeckung des Planeten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_10"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1950-10-11",
+    "date": "1950-10-11",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "US-Zulassung eines Farbfernsehsystems",
+    "description": "Die FCC genehmigt das von CBS entwickelte feldsequenzielle Farbverfahren.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_11"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1964-10-12",
+    "date": "1964-10-12",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Woschod 1",
+    "description": "Erstmals fliegt eine mehrköpfige Besatzung gemeinsam in einem Raumschiff.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1885-10-13",
+    "date": "1885-10-13",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Georgia Institute of Technology gegründet",
+    "description": "Die Hochschule in Atlanta entwickelt sich zu einem bedeutenden Zentrum für Ingenieurwissenschaften.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_13"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1968-10-14",
+    "date": "1968-10-14",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Apollo 7 sendet live aus dem Orbit",
+    "description": "Die US-Astronauten übertragen bewegte Bilder aus ihrem Raumschiff zur Erde.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_14"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1956-10-15",
+    "date": "1956-10-15",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "FORTRAN wird der Programmierwelt vorgestellt",
+    "description": "Die Sprache erleichtert die Formulierung numerischer und wissenschaftlicher Berechnungen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_15"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1846-10-16",
+    "date": "1846-10-16",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Öffentliche Demonstration der Ethernarkose",
+    "description": "In Boston wird eine Operation unter einer für die moderne Anästhesie wegweisenden Narkose durchgeführt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ether_Dome"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1956-10-17",
+    "date": "1956-10-17",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Calder Hall eröffnet",
+    "description": "Das britische Kernkraftwerk speist Strom in das öffentliche Netz ein und dient zugleich der Plutoniumproduktion.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sellafield"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1954-10-18",
+    "date": "1954-10-18",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Regency TR-1 vorgestellt",
+    "description": "Das frühe kommerzielle Transistorradio zeigt das Potenzial kleiner batteriebetriebener Elektronik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1943-10-19",
+    "date": "1943-10-19",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Streptomycin isoliert",
+    "description": "Die Entdeckung des Antibiotikums ermöglicht später neue Behandlungsmöglichkeiten gegen Tuberkulose.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_19"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1882-10-20",
+    "date": "1882-10-20",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von Bela Lugosi",
+    "description": "Seine Darstellung des Dracula prägt das Bild des Vampirs in der Filmgeschichte.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bela_Lugosi"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2015-10-21",
+    "date": "2015-10-21",
+    "category": "scifi",
+    "type": "fiktiv",
+    "title": "Zurück-in-die-Zukunft-Tag",
+    "description": "Im zweiten Film erreichen Marty McFly und Doc Brown das Datum 21. Oktober 2015.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_II"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1797-10-22",
+    "date": "1797-10-22",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "André-Jacques Garnerin demonstriert Fallschirmabsprung",
+    "description": "Über Paris erprobt er einen Fallschirm ohne starres Gestell.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-10-23",
+    "date": "2001-10-23",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Erster iPod vorgestellt",
+    "description": "Apple präsentiert einen tragbaren Musikspieler mit Festplatte und einfacher Bedienung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IPod"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1946-10-24",
+    "date": "1946-10-24",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erste Fotos der Erde aus dem Weltraum",
+    "description": "Eine Forschungsrakete mit Kamera liefert Aufnahmen aus über 100 Kilometern Höhe.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/First_photograph_from_space"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-10-25",
+    "date": "2001-10-25",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Windows XP erscheint",
+    "description": "Microsoft führt die auf Windows NT beruhende Version für private und geschäftliche PCs ein.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_25"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2004-10-26",
+    "date": "2004-10-26",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "GTA San Andreas erscheint in Nordamerika",
+    "description": "Rockstar erweitert die offene Spielwelt der Grand-Theft-Auto-Reihe um umfangreiche Rollenspielelemente.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_26"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1961-10-27",
+    "date": "1961-10-27",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erster Testflug der Saturn I",
+    "description": "Der Flug SA-1 erprobt die gebündelten Triebwerke der ersten Stufe.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_27"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1955-10-28",
+    "date": "1955-10-28",
+    "category": "informatik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Bill Gates",
+    "description": "Der Programmierer und Unternehmer gründet später gemeinsam mit Paul Allen Microsoft.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Gates"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1969-10-29",
+    "date": "1969-10-29",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Erste ARPANET-Nachricht",
+    "description": "Die Verbindung zwischen UCLA und SRI demonstriert die paketvermittelte Rechnerkommunikation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_29"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1938-10-30",
+    "date": "1938-10-30",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Orson Welles sendet Krieg der Welten",
+    "description": "Das Hörspiel inszeniert H. G. Wells’ Marsinvasion im Stil von Nachrichtensendungen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2000-10-31",
+    "date": "2000-10-31",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "ISS-Expedition 1 startet",
+    "description": "Sojus TM-31 bringt die erste langfristig auf der ISS stationierte Besatzung ins All.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/October_31"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1963-11-01",
+    "date": "1963-11-01",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Arecibo-Observatorium eingeweiht",
+    "description": "Das große Radioteleskop in Puerto Rico dient jahrzehntelang astronomischer Forschung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arecibo_Observatory"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2000-11-02",
+    "date": "2000-11-02",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erste Langzeitbesatzung erreicht die ISS",
+    "description": "Mit der Ankunft von Expedition 1 beginnt die dauerhafte menschliche Präsenz auf der Raumstation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Expedition_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1957-11-03",
+    "date": "1957-11-03",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Sputnik 2 startet",
+    "description": "Mit der Hündin Laika gelangt erstmals ein Tier in eine Erdumlaufbahn; eine Rückkehr war nicht vorgesehen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sputnik_2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1847-11-04",
+    "date": "1847-11-04",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Chloroform als Narkosemittel erprobt",
+    "description": "James Young Simpson erkennt die anästhetischen Eigenschaften der Substanz.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_4"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2007-11-05",
+    "date": "2007-11-05",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Android wird angekündigt",
+    "description": "Die Open Handset Alliance stellt eine auf Linux basierende Plattform für Mobilgeräte vor.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_5"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1914-11-06",
+    "date": "1914-11-06",
+    "category": "scifi",
+    "type": "geburtstag",
+    "title": "Geburtstag von Jonathan Harris",
+    "description": "Der Schauspieler wird als Dr. Zachary Smith in Lost in Space bekannt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_Harris"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1994-11-07",
+    "date": "1994-11-07",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "WXYC startet Internet-Radio",
+    "description": "Die US-Universitätsstation beginnt, ihr Rundfunkprogramm im Internet zu übertragen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_7"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1895-11-08",
+    "date": "1895-11-08",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Röntgen entdeckt die X-Strahlen",
+    "description": "Experimente mit Entladungsröhren führen zu einer neuen Methode, das Innere von Gegenständen sichtbar zu machen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_8"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1994-11-09",
+    "date": "1994-11-09",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Element Darmstadtium erzeugt",
+    "description": "Am GSI Helmholtzzentrum entsteht das superschwere Element mit der Ordnungszahl 110.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_9"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1969-11-10",
+    "date": "1969-11-10",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Sesamstraße startet in den USA",
+    "description": "Die Sendung verbindet Puppen, Animationen und pädagogisch entwickelte Geschichten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_10"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2002-11-11",
+    "date": "2002-11-11",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Perelman veröffentlicht ersten Poincaré-Beweistext",
+    "description": "Seine Arbeiten zum Ricci-Fluss lösen später eines der berühmtesten mathematischen Probleme.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_11"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2020-11-12",
+    "date": "2020-11-12",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "PlayStation 5 erscheint in ersten Märkten",
+    "description": "Sonys Konsole nutzt schnelle SSD-Technik und hardwaregestütztes Raytracing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1996-11-13",
+    "date": "1996-11-13",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "GIMPS findet seine erste Mersenne-Primzahl",
+    "description": "Das verteilte Rechenprojekt zeigt, wie viele freiwillige Computer gemeinsam mathematische Probleme bearbeiten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_13"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1967-11-14",
+    "date": "1967-11-14",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Maiman erhält US-Laserpatent",
+    "description": "Das Patent beschreibt ein Rubinlasersystem zur Erzeugung kohärenten Lichts.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_14"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1992-11-16",
+    "date": "1992-11-16",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Schatz von Hoxne entdeckt",
+    "description": "Ein Metalldetektor führt zu einem bedeutenden Fund römischer Münzen und Schmuckstücke in England.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_16"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1970-11-17",
+    "date": "1970-11-17",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Lunochod 1 erreicht die Mondoberfläche",
+    "description": "Das ferngesteuerte Mondfahrzeug beginnt seine Erkundung des Mare Imbrium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_17"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1963-11-18",
+    "date": "1963-11-18",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Touch-Tone-Telefone eingeführt",
+    "description": "Die Tastwahl mit Mehrfrequenztönen ersetzt schrittweise die klassische Wählscheibe.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1969-11-19",
+    "date": "1969-11-19",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Apollo 12 landet auf dem Mond",
+    "description": "Die präzise Landung ermöglicht den Besuch der früheren Surveyor-3-Sonde.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apollo_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1985-11-20",
+    "date": "1985-11-20",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Windows 1.0 erscheint",
+    "description": "Microsoft bietet eine grafische Bedienumgebung für MS-DOS-Rechner an.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_20"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1953-11-21",
+    "date": "1953-11-21",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Piltdown-Mensch als Fälschung entlarvt",
+    "description": "Wissenschaftliche Untersuchungen zeigen, dass der vermeintliche Fossilienfund manipuliert wurde.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_21"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1995-11-22",
+    "date": "1995-11-22",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Toy Story startet in US-Kinos",
+    "description": "Pixars vollständig computeranimierter Langfilm verändert die Animationsfilmbranche.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Toy_Story"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1963-11-23",
+    "date": "1963-11-23",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Doctor Who startet im BBC-Fernsehen",
+    "description": "Die Folge An Unearthly Child eröffnet die Abenteuer des zeitreisenden Doctors.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_23"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1859-11-24",
+    "date": "1859-11-24",
+    "category": "wissenschaft",
+    "type": "veroeffentlichung",
+    "title": "Darwins Entstehung der Arten erscheint",
+    "description": "Das Buch erklärt biologische Vielfalt durch natürliche Selektion.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1915-11-25",
+    "date": "1915-11-25",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Einstein präsentiert die Feldgleichungen",
+    "description": "Die allgemeine Relativitätstheorie beschreibt Gravitation durch die Geometrie der Raumzeit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Einstein_field_equations"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2018-11-26",
+    "date": "2018-11-26",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "InSight landet auf dem Mars",
+    "description": "Das stationäre Landegerät untersucht mit einem Seismometer das Innere des Planeten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_26"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-11-27",
+    "date": "2001-11-27",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Erste Atmosphäre eines Exoplaneten nachgewiesen",
+    "description": "Hubble-Beobachtungen weisen Natrium in der Atmosphäre von HD 209458 b nach.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_27"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1967-11-28",
+    "date": "1967-11-28",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Erstes Pulsarsignal erkannt",
+    "description": "Jocelyn Bell Burnell identifiziert regelmäßig wiederkehrende Radiosignale eines später als Neutronenstern erkannten Objekts.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_28"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1972-11-29",
+    "date": "1972-11-29",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Atari veröffentlicht Pong",
+    "description": "Das elektronische Tischtennisspiel wird zum kommerziellen Durchbruch für Arcade-Spiele.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/November_29"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1835-11-30",
+    "date": "1835-11-30",
+    "category": "scifi",
+    "type": "geburtstag",
+    "title": "Geburtstag von Mark Twain",
+    "description": "Sein Roman Ein Yankee am Hofe des König Artus verbindet Zeitreise mit Gesellschaftssatire.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Twain"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1913-12-01",
+    "date": "1913-12-01",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "U-Bahn von Buenos Aires eröffnet",
+    "description": "Die Linie A beginnt als erste Untergrundbahn Lateinamerikas ihren Betrieb.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1942-12-02",
+    "date": "1942-12-02",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Erste kontrollierte nukleare Kettenreaktion",
+    "description": "Das Experiment Chicago Pile-1 zeigt eine sich selbst erhaltende, kontrollierte Kernspaltung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1992-12-03",
+    "date": "1992-12-03",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Erste SMS verschickt",
+    "description": "Ein Computer sendet über das Vodafone-Netz die Nachricht Merry Christmas an ein Mobiltelefon.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_3"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1996-12-04",
+    "date": "1996-12-04",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Mars Pathfinder startet",
+    "description": "Die Mission wird später den kleinen Rover Sojourner auf der Marsoberfläche absetzen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mars_Pathfinder"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1901-12-05",
+    "date": "1901-12-05",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von Walt Disney",
+    "description": "Der Filmproduzent prägt Zeichentrickfilm und fantastische Unterhaltung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walt_Disney"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1912-12-06",
+    "date": "1912-12-06",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Büste der Nofretete entdeckt",
+    "description": "Bei Ausgrabungen in Amarna findet das Team von Ludwig Borchardt das berühmte antike Kunstwerk.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_6"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1930-12-07",
+    "date": "1930-12-07",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Frühe Fernsehwerbung in Boston",
+    "description": "W1XAV überträgt experimentell Bilder zu einem Radioprogramm einschließlich eines Werbebeitrags.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_7"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2010-12-08",
+    "date": "2010-12-08",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erster Orbitalflug einer Dragon-Kapsel",
+    "description": "SpaceX demonstriert Start, Umlaufbahn und sichere Rückkehr eines privat entwickelten Raumfahrzeugs.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_8"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1815-12-10",
+    "date": "1815-12-10",
+    "category": "informatik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Ada Lovelace",
+    "description": "Ihre Anmerkungen zu Babbages Analytical Engine enthalten einen frühen veröffentlichten Algorithmus für eine Rechenmaschine.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ada_Lovelace"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2020-12-11",
+    "date": "2020-12-11",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Erste US-Notfallzulassung eines COVID-19-Impfstoffs",
+    "description": "Die FDA erteilt dem mRNA-Impfstoff von BioNTech und Pfizer eine Emergency Use Authorization.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_11"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1901-12-12",
+    "date": "1901-12-12",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Marconi empfängt ein transatlantisches Funksignal",
+    "description": "Sein Experiment in Neufundland demonstriert nach eigener Darstellung Funkübertragung über den Atlantik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1962-12-13",
+    "date": "1962-12-13",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Kommunikationssatellit Relay 1 startet",
+    "description": "Die NASA erprobt aktive Signalweiterleitung aus dem Orbit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_13"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1948-12-14",
+    "date": "1948-12-14",
+    "category": "gaming",
+    "type": "meilenstein",
+    "title": "Patent für ein Kathodenstrahlröhren-Spielgerät erteilt",
+    "description": "Goldsmith und Mann schützen eine frühe interaktive elektronische Spielidee.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_14"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1970-12-15",
+    "date": "1970-12-15",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Venera 7 landet auf der Venus",
+    "description": "Die sowjetische Sonde überträgt erstmals Messdaten von der Oberfläche eines anderen Planeten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_15"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1947-12-16",
+    "date": "1947-12-16",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Punktkontakttransistor funktioniert",
+    "description": "Bardeen und Brattain erzielen bei Bell Labs einen Durchbruch in der Halbleitertechnik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_the_transistor"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1938-12-17",
+    "date": "1938-12-17",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Experimente zur Kernspaltung",
+    "description": "Otto Hahn und Fritz Straßmann weisen Barium nach der Bestrahlung von Uran nach; Lise Meitner und Otto Frisch erklären später die Spaltung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_17"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1966-12-18",
+    "date": "1966-12-18",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Saturnmond Epimetheus beobachtet",
+    "description": "Richard Walker entdeckt einen kleinen Saturnmond, dessen ungewöhnliche gemeinsame Bahn mit Janus später geklärt wird.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-12-19",
+    "date": "2001-12-19",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Der Herr der Ringe: Die Gefährten startet in vielen Kinos",
+    "description": "Peter Jacksons Verfilmung bringt Tolkiens Mittelerde auf die große Leinwand.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1957-12-20",
+    "date": "1957-12-20",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Produktionsversion der Boeing 707 fliegt erstmals",
+    "description": "Das Strahlflugzeug trägt später zur Verbreitung des Langstreckenjetverkehrs bei.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_20"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1968-12-21",
+    "date": "1968-12-21",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Apollo 8",
+    "description": "Erstmals macht sich eine bemannte Mission auf den Weg zur Umlaufbahn eines anderen Himmelskörpers.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_21"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1882-12-22",
+    "date": "1882-12-22",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Elektrisch beleuchteter Weihnachtsbaum",
+    "description": "Edward H. Johnson präsentiert einen Baum mit farbigen elektrischen Lämpchen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edward_H._Johnson"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1947-12-23",
+    "date": "1947-12-23",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Transistor wird bei Bell Labs demonstriert",
+    "description": "Die interne Präsentation zeigt das Verstärkungspotenzial eines Halbleiterbauelements.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/December_23"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1968-12-24",
+    "date": "1968-12-24",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Apollo 8 erreicht den Mondorbit",
+    "description": "Die Besatzung blickt auf die aufgehende Erde und sendet eine Weihnachtsbotschaft.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apollo_8"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2021-12-25",
+    "date": "2021-12-25",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "James-Webb-Weltraumteleskop startet",
+    "description": "Das Infrarotobservatorium beginnt seine Reise in die Umgebung des Sonne-Erde-Lagrangepunkts L2.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1898-12-26",
+    "date": "1898-12-26",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Radium wird bekanntgegeben",
+    "description": "Marie und Pierre Curie sowie Gustave Bémont berichten über ein weiteres radioaktives Element.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radium"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1571-12-27",
+    "date": "1571-12-27",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von Johannes Kepler",
+    "description": "Seine Gesetze der Planetenbewegung beschreiben elliptische Umlaufbahnen mathematisch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1895-12-28",
+    "date": "1895-12-28",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Öffentliche Filmvorführung der Brüder Lumière",
+    "description": "Das Cinématographe-Verfahren zeigt zahlenden Zuschauern in Paris bewegte Bilder.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cin%C3%A9matographe"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1959-12-29",
+    "date": "1959-12-29",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Feynman spricht über Technik im Kleinsten",
+    "description": "Der Vortrag There's Plenty of Room at the Bottom wird später als wichtiger Impuls für Nanotechnologie verstanden.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/There's_Plenty_of_Room_at_the_Bottom"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1865-12-30",
+    "date": "1865-12-30",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von Rudyard Kipling",
+    "description": "Der Autor verbindet in Das Dschungelbuch Abenteuer, sprechende Tiere und Fabeltraditionen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rudyard_Kipling"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1995-12-31",
+    "date": "1995-12-31",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Letzter Calvin-und-Hobbes-Comicstrip erscheint",
+    "description": "Bill Watterson beendet die Serie um einen fantasievollen Jungen und seinen Tiger.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calvin_and_Hobbes"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  }
+]
