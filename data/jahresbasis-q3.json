@@ -1,0 +1,1248 @@
+[
+  {
+    "id": "jahresbasis-1819-07-01",
+    "date": "1819-07-01",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Großer Komet von 1819 entdeckt",
+    "description": "Johann Georg Tralles entdeckt einen Kometen, dessen Licht später mit Polarimetrie untersucht wird.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1900-07-02",
+    "date": "1900-07-02",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Erster Flug des Zeppelin LZ 1",
+    "description": "Über dem Bodensee erhebt sich das erste Starrluftschiff des Grafen Zeppelin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/LZ_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1883-07-03",
+    "date": "1883-07-03",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von Franz Kafka",
+    "description": "Seine surrealen Erzählungen und Romane beeinflussen fantastische und dystopische Literatur.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franz_Kafka"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1951-07-04",
+    "date": "1951-07-04",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Shockleys Übergangstransistor vorgestellt",
+    "description": "Die Halbleitertechnik gewinnt eine Alternative zum Punktkontakttransistor.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_4"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1954-07-05",
+    "date": "1954-07-05",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "BBC startet tägliche Fernsehnachrichten",
+    "description": "Das Fernsehen entwickelt sich zu einem regelmäßigen Informationsmedium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_5"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1885-07-06",
+    "date": "1885-07-06",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Pasteurs Tollwutimpfung",
+    "description": "Joseph Meister erhält eine experimentelle Impfung und überlebt die drohende Erkrankung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_6"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2003-07-07",
+    "date": "2003-07-07",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Marsrover Opportunity startet",
+    "description": "Der Rover wird später wesentlich länger als geplant auf dem Mars arbeiten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_7"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1838-07-08",
+    "date": "1838-07-08",
+    "category": "technik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Ferdinand von Zeppelin",
+    "description": "Der Ingenieur und Unternehmer treibt die Entwicklung starrer Luftschiffe voran.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferdinand_von_Zeppelin"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1893-07-09",
+    "date": "1893-07-09",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Wegweisende Herzoperation von Daniel Hale Williams",
+    "description": "Der Chirurg versorgt eine Verletzung des Herzbeutels erfolgreich operativ.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_9"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1856-07-10",
+    "date": "1856-07-10",
+    "category": "elektronik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Nikola Tesla",
+    "description": "Seine Entwicklungen prägen Wechselstromtechnik, Elektromotoren und Hochfrequenztechnik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikola_Tesla"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1962-07-11",
+    "date": "1962-07-11",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Fernsehbilder über Telstar",
+    "description": "Der Satellit ermöglicht frühe transatlantische Fernsehübertragungen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_11"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-07-12",
+    "date": "2001-07-12",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "ISS-Luftschleuse Quest startet",
+    "description": "Atlantis transportiert das Modul für Weltraumausstiege zur Raumstation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1942-07-13",
+    "date": "1942-07-13",
+    "category": "scifi",
+    "type": "geburtstag",
+    "title": "Geburtstag von Harrison Ford",
+    "description": "Der Schauspieler verkörpert Han Solo, Indiana Jones und Rick Deckard.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harrison_Ford"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1902-07-14",
+    "date": "1902-07-14",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Agustín Lizárraga erreicht Machu Picchu",
+    "description": "Der peruanische Landwirt dokumentiert seinen Besuch der Inka-Stätte noch vor Binghams Expedition.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_14"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1983-07-15",
+    "date": "1983-07-15",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Famicom und Sega SG-1000 erscheinen",
+    "description": "Nintendo und Sega starten am selben Tag ihre Heimkonsolen in Japan.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_15"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1969-07-16",
+    "date": "1969-07-16",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Apollo 11",
+    "description": "Die Saturn V bringt Armstrong, Aldrin und Collins auf den Weg zum Mond.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_16"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1975-07-17",
+    "date": "1975-07-17",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Apollo und Sojus koppeln im All",
+    "description": "Das gemeinsame Raumfahrtprojekt verbindet amerikanische und sowjetische Technik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_17"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1992-07-18",
+    "date": "1992-07-18",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Foto der CERN-Band Les Horribles Cernettes",
+    "description": "Das bei einem CERN-Festival entstandene Bild wird als eines der ersten Fotos im Web bekannt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1977-07-19",
+    "date": "1977-07-19",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Frühes GPS-Signal empfangen",
+    "description": "Ein Navigationssatellit liefert Signale für die Erprobung satellitengestützter Positionsbestimmung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_19"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2023-07-21",
+    "date": "2023-07-21",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Barbie und Oppenheimer starten in US-Kinos",
+    "description": "Zwei sehr unterschiedliche Filme werden als Barbenheimer zum gemeinsamen Kinoereignis.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_21"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2019-07-22",
+    "date": "2019-07-22",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Chandrayaan-2",
+    "description": "Indiens zweite Mondmission besteht aus Orbiter, Landegerät und Rover.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_22"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1962-07-23",
+    "date": "1962-07-23",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Öffentliche Live-Fernsehübertragung über Telstar",
+    "description": "Zuschauer erleben erstmals eine öffentliche Live-Sendung über den Atlantik per Satellit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_23"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1897-07-24",
+    "date": "1897-07-24",
+    "category": "technik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Amelia Earhart",
+    "description": "Die Pilotin stellt Rekorde in der Langstreckenfliegerei auf.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amelia_Earhart"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1837-07-25",
+    "date": "1837-07-25",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Elektrischer Telegraf von Cooke und Wheatstone demonstriert",
+    "description": "Die Vorführung in London ebnet den Weg für praktische Telegrafie im Eisenbahnverkehr.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_25"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1989-07-26",
+    "date": "1989-07-26",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Anklage wegen des Morris-Wurms",
+    "description": "Der Fall wird zu einem frühen Beispiel der rechtlichen Folgen von Schadsoftware im Internet.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_26"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1866-07-27",
+    "date": "1866-07-27",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Dauerhaftes Transatlantikkabel fertiggestellt",
+    "description": "Die Telegrafenverbindung ermöglicht schnelle Kommunikation zwischen Europa und Nordamerika.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_27"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1996-07-28",
+    "date": "1996-07-28",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Kennewick-Mann entdeckt",
+    "description": "Der Fund eines alten menschlichen Skeletts löst Forschungen und Debatten über indigene Rechte aus.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_28"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1851-07-29",
+    "date": "1851-07-29",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Asteroid Eunomia entdeckt",
+    "description": "Annibale de Gasparis identifiziert einen der größeren Körper des Asteroidengürtels.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_29"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2020-07-30",
+    "date": "2020-07-30",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start der Mars-2020-Mission",
+    "description": "Perseverance und der Hubschrauber Ingenuity machen sich auf den Weg zum Mars.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_30"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1971-07-31",
+    "date": "1971-07-31",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erste Fahrt mit dem Lunar Roving Vehicle",
+    "description": "Die Apollo-15-Besatzung erweitert mit einem Elektrofahrzeug ihren Aktionsradius auf dem Mond.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/July_31"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1774-08-01",
+    "date": "1774-08-01",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Joseph Priestley isoliert Sauerstoff",
+    "description": "Experimente mit Quecksilberoxid liefern ein Gas, dessen Rolle bei Verbrennung später neu erklärt wird.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Priestley"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1932-08-02",
+    "date": "1932-08-02",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Entdeckung des Positrons",
+    "description": "Carl Anderson identifiziert das positiv geladene Antiteilchen des Elektrons.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1977-08-03",
+    "date": "1977-08-03",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "TRS-80 vorgestellt",
+    "description": "Tandy präsentiert einen der frühen in großen Stückzahlen verkauften Personal Computer.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_3"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1792-08-04",
+    "date": "1792-08-04",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von Percy Bysshe Shelley",
+    "description": "Der romantische Dichter schreibt unter anderem das mythologisch inspirierte Prometheus Unbound.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Bysshe_Shelley"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1930-08-05",
+    "date": "1930-08-05",
+    "category": "raumfahrt",
+    "type": "geburtstag",
+    "title": "Geburtstag von Neil Armstrong",
+    "description": "Der Testpilot und Astronaut wird später der erste Mensch auf der Mondoberfläche.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neil_Armstrong"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1991-08-06",
+    "date": "1991-08-06",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "WWW wird öffentlich angekündigt",
+    "description": "Tim Berners-Lee macht sein Hypertextprojekt einer Internet-Newsgroup bekannt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_6"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1997-08-07",
+    "date": "1997-08-07",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start der Mission STS-85",
+    "description": "Discovery transportiert unter anderem Instrumente zur Erforschung der Erdatmosphäre.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_7"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1901-08-08",
+    "date": "1901-08-08",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von Ernest Lawrence",
+    "description": "Der Physiker entwickelt das Zyklotron zur Beschleunigung geladener Teilchen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernest_Lawrence"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1892-08-09",
+    "date": "1892-08-09",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Edison erhält Telegrafenpatent",
+    "description": "Seine Arbeiten verbessern die Möglichkeiten, Signale über elektrische Leitungen zu übertragen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_9"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2001-08-10",
+    "date": "2001-08-10",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start der ISS-Expedition 3",
+    "description": "Discovery bringt die nächste Langzeitbesatzung zur Internationalen Raumstation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_10"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1942-08-11",
+    "date": "1942-08-11",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Patent von Hedy Lamarr und George Antheil",
+    "description": "Das Frequenzsprungverfahren ist ein frühes Konzept robuster Funkübertragung.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_11"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1981-08-12",
+    "date": "1981-08-12",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "IBM PC vorgestellt",
+    "description": "Der IBM 5150 prägt die Architektur vieler späterer kompatibler Personal Computer.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1898-08-13",
+    "date": "1898-08-13",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Erdnaher Asteroid Eros entdeckt",
+    "description": "Carl Gustav Witt beobachtet den später von NEAR Shoemaker besuchten Himmelskörper.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_13"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1885-08-14",
+    "date": "1885-08-14",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Erstes japanisches Patent erteilt",
+    "description": "Es betrifft einen Schutzanstrich gegen Rost und markiert einen frühen Schritt des japanischen Patentsystems.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_14"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1998-08-15",
+    "date": "1998-08-15",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Erster iMac kommt in den Handel",
+    "description": "Apple setzt auf ein farbiges All-in-One-Gehäuse und USB-Anschlüsse.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_15"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1960-08-16",
+    "date": "1960-08-16",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Joseph Kittingers Stratosphärensprung",
+    "description": "Beim Projekt Excelsior erprobt der Pilot einen Fallschirmabsprung aus großer Höhe.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Project_Excelsior"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1970-08-17",
+    "date": "1970-08-17",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Venera 7",
+    "description": "Die Sonde wird später erstmals Daten von der Oberfläche der Venus übertragen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_17"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1976-08-18",
+    "date": "1976-08-18",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Luna 24 landet auf dem Mond",
+    "description": "Die sowjetische Mission entnimmt Mondbodenproben für den Rücktransport.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1964-08-19",
+    "date": "1964-08-19",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Syncom 3 startet",
+    "description": "Der geostationäre Kommunikationssatellit ermöglicht Fernsehübertragungen der Olympischen Spiele in Tokio.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_19"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1977-08-20",
+    "date": "1977-08-20",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Voyager 2",
+    "description": "Die Sonde wird Jupiter, Saturn, Uranus und Neptun aus der Nähe untersuchen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_20"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2017-08-21",
+    "date": "2017-08-21",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Totale Sonnenfinsternis über den USA",
+    "description": "Der Kernschatten des Mondes zieht vom Pazifik bis zur Atlantikküste.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_21,_2017"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1920-08-22",
+    "date": "1920-08-22",
+    "category": "scifi",
+    "type": "geburtstag",
+    "title": "Geburtstag von Ray Bradbury",
+    "description": "Der Autor von Fahrenheit 451 und Die Mars-Chroniken verbindet Science-Fiction mit Gesellschaftskritik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ray_Bradbury"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1966-08-23",
+    "date": "1966-08-23",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erstes Foto der Erde aus dem Mondorbit",
+    "description": "Lunar Orbiter 1 liefert eine neue Perspektive auf unseren Planeten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lunar_Orbiter_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2016-08-24",
+    "date": "2016-08-24",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Proxima Centauri b bekanntgegeben",
+    "description": "Der Exoplanet um den sonnennächsten Stern wird durch Radialgeschwindigkeitsmessungen nachgewiesen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_24"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1989-08-25",
+    "date": "1989-08-25",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Voyager 2 passiert Neptun",
+    "description": "Die bislang einzige Sonde in Neptuns Nähe liefert Detailbilder des Planeten und Tritons.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Voyager_2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1791-08-26",
+    "date": "1791-08-26",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "John Fitch erhält Dampfschiffpatent",
+    "description": "Die Nutzung von Dampfmaschinen für den Schiffsantrieb wird technisch weiterentwickelt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_26"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1985-08-27",
+    "date": "1985-08-27",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Discovery startet zu STS-51-I",
+    "description": "Die Besatzung bringt Kommunikationssatelliten in den Orbit und repariert einen defekten Satelliten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_27"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1993-08-28",
+    "date": "1993-08-28",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Galileo passiert den Asteroiden Ida",
+    "description": "Die Bilder führen zur Entdeckung seines kleinen Begleiters Dactyl.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_28"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1997-08-29",
+    "date": "1997-08-29",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Netflix gegründet",
+    "description": "Das Unternehmen beginnt als Versanddienst für DVDs und entwickelt später einen Streamingdienst.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Netflix"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1984-08-30",
+    "date": "1984-08-30",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erster Flug von Discovery",
+    "description": "Das Space Shuttle beginnt seine lange Einsatzgeschichte.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_30"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1895-08-31",
+    "date": "1895-08-31",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Patent für Zeppelins Luftschiffkonzept",
+    "description": "Graf Zeppelin lässt eine Konstruktion für ein lenkbares Starrluftschiff schützen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/August_31"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1804-09-01",
+    "date": "1804-09-01",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Asteroid Juno entdeckt",
+    "description": "Karl Ludwig Harding findet den dritten bekannten Asteroiden.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1969-09-02",
+    "date": "1969-09-02",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Erster US-Geldautomat von Chemical Bank",
+    "description": "Ein Automat in New York ermöglicht Bargeldabhebungen ohne Bankschalter.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Automated_teller_machine"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1976-09-03",
+    "date": "1976-09-03",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Viking 2 landet auf dem Mars",
+    "description": "Das Landegerät führt Experimente durch und sendet Bilder der Utopia Planitia.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viking_2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1998-09-04",
+    "date": "1998-09-04",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Google wird als Unternehmen gegründet",
+    "description": "Die Suchmaschine geht aus einem Forschungsprojekt zur Bewertung von Weblinks hervor.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Google"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1977-09-05",
+    "date": "1977-09-05",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Voyager 1",
+    "description": "Die Sonde erforscht die äußeren Planeten und erreicht Jahrzehnte später den interstellaren Raum.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Voyager_1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1766-09-06",
+    "date": "1766-09-06",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von John Dalton",
+    "description": "Der Chemiker entwickelt eine frühe moderne Atomtheorie.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Dalton"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1927-09-07",
+    "date": "1927-09-07",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Farnsworth überträgt elektronisch ein Fernsehbild",
+    "description": "Sein Bildzerleger erprobt eine vollelektronische Alternative zum mechanischen Fernsehen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_7"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1940-09-09",
+    "date": "1940-09-09",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Fernbedienung eines Rechners demonstriert",
+    "description": "George Stibitz verbindet ein entferntes Terminal über Telefonleitungen mit einem Rechner.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_9"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1858-09-10",
+    "date": "1858-09-10",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Asteroid Pandora entdeckt",
+    "description": "George Mary Searle beobachtet einen weiteren Himmelskörper im Hauptgürtel.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_10"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1877-09-11",
+    "date": "1877-09-11",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von James Jeans",
+    "description": "Der Physiker untersucht unter anderem die Entstehung von Sternen durch gravitative Instabilität.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Jeans"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1958-09-12",
+    "date": "1958-09-12",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Kilby demonstriert integrierten Schaltkreis",
+    "description": "Bei Texas Instruments zeigt er, wie mehrere elektronische Funktionen auf einem Halbleiter vereint werden können.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_12"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1956-09-13",
+    "date": "1956-09-13",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "IBM 305 RAMAC vorgestellt",
+    "description": "Der kommerzielle Rechner nutzt eine magnetische Festplatte für den direkten Datenzugriff.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_13"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2015-09-14",
+    "date": "2015-09-14",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Erste direkte Messung von Gravitationswellen",
+    "description": "LIGO registriert das Signal GW150914 von verschmelzenden Schwarzen Löchern.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GW150914"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1968-09-15",
+    "date": "1968-09-15",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Start von Zond 5",
+    "description": "Die Sonde umrundet mit biologischen Proben den Mond und kehrt zur Erde zurück.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_15"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1959-09-16",
+    "date": "1959-09-16",
+    "category": "technik",
+    "type": "veroeffentlichung",
+    "title": "Xerox 914 vorgestellt",
+    "description": "Der Kopierer macht elektrofotografisches Vervielfältigen auf Normalpapier praktikabel.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_16"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1991-09-17",
+    "date": "1991-09-17",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Linux-Kernel 0.01 veröffentlicht",
+    "description": "Linus Torvalds stellt eine frühe Version des später weltweit eingesetzten Kernels bereit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_17"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1964-09-18",
+    "date": "1964-09-18",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Addams Family startet im Fernsehen",
+    "description": "Die makabre Familienkomödie basiert auf den Zeichnungen von Charles Addams.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1852-09-19",
+    "date": "1852-09-19",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Asteroid Massalia entdeckt",
+    "description": "Annibale de Gasparis beobachtet den Himmelskörper von Neapel aus.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_19"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1893-09-20",
+    "date": "1893-09-20",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Duryea-Brüder testen ihr Automobil",
+    "description": "Eine Probefahrt dokumentiert einen frühen US-amerikanischen Benzinmotorwagen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_20"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1937-09-21",
+    "date": "1937-09-21",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Der Hobbit erscheint",
+    "description": "Tolkiens Roman führt Leser in die Welt Mittelerdes ein und bereitet den Weg für Der Herr der Ringe.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_21"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1846-09-23",
+    "date": "1846-09-23",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Neptun wird beobachtet",
+    "description": "Johann Gottfried Galle und Heinrich d'Arrest finden den Planeten nahe der von Le Verrier berechneten Position.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Discovery_of_Neptune"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-2023-09-24",
+    "date": "2023-09-24",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "OSIRIS-REx liefert Bennu-Proben",
+    "description": "Die Rückkehrkapsel bringt Material des Asteroiden zur Erde.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_24"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1956-09-25",
+    "date": "1956-09-25",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Transatlantisches Telefonkabel TAT-1 eröffnet",
+    "description": "Erstmals ermöglicht ein Seekabel reguläre Telefongespräche über den Nordatlantik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_25"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1905-09-26",
+    "date": "1905-09-26",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Einsteins Arbeit zur speziellen Relativität erscheint",
+    "description": "Die Abhandlung Zur Elektrodynamik bewegter Körper verändert das Verständnis von Raum und Zeit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_26"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1998-09-27",
+    "date": "1998-09-27",
+    "category": "informatik",
+    "type": "aktionstag",
+    "title": "Google-Geburtstag",
+    "description": "Google feiert sein Jubiläum traditionell am 27. September; die Unternehmensgründung erfolgte am 4. September.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_27"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1928-09-28",
+    "date": "1928-09-28",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "Flemings Penicillin-Entdeckung",
+    "description": "Alexander Fleming beobachtet, dass ein Schimmelpilz das Wachstum von Bakterien hemmt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Fleming"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1954-09-29",
+    "date": "1954-09-29",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "CERN entsteht",
+    "description": "Das europäische Forschungszentrum wird durch Inkrafttreten seiner Gründungskonvention offiziell gegründet.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CERN"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "jahresbasis-1960-09-30",
+    "date": "1960-09-30",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Familie Feuerstein startet",
+    "description": "Die Zeichentrickserie verlegt moderne Alltagssituationen in eine fantasievolle Steinzeit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/September_30"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T10:52:00Z",
+    "sequence": 0
+  }
+]
