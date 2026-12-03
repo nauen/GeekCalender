@@ -434,18 +434,19 @@
     "sequence": 0
   },
   {
-    "id": "jahresbasis-1882-02-02",
-    "date": "1882-02-02",
-    "category": "fantasy",
+    "id": "jahresbasis-1949-02-02",
+    "date": "1949-02-02",
+    "category": "scifi",
     "type": "geburtstag",
-    "title": "Geburtstag von James Joyce",
-    "description": "Der irische Schriftsteller experimentiert mit Sprache, Mythos und Erzählperspektiven in der modernen Literatur.",
+    "title": "Geburtstag von Brent Spiner",
+    "description": "Der Schauspieler verkörpert den Androiden Data in Star Trek: The Next Generation und weiteren Star-Trek-Produktionen.",
     "sources": [
-      "https://en.wikipedia.org/wiki/James_Joyce"
+      "https://www.dailystartreknews.com/read/today-in-star-trek-history-brent-spiner-is-born",
+      "https://www.tvinsider.com/people/brent-spiner/"
     ],
     "recurring": true,
-    "updated": "2026-12-03T10:52:00Z",
-    "sequence": 0
+    "updated": "2026-12-03T11:00:00Z",
+    "sequence": 1
   },
   {
     "id": "jahresbasis-1995-02-03",
@@ -721,11 +722,11 @@
     "title": "Dolly wird der Öffentlichkeit vorgestellt",
     "description": "Das aus einer adulten Körperzelle geklonte Schaf löst eine Debatte über Klontechnik aus.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Dolly_(sheep)"
+      "https://www.nms.ac.uk/discover-catalogue/the-story-of-dolly-the-sheep"
     ],
     "recurring": true,
-    "updated": "2026-12-03T10:52:00Z",
-    "sequence": 0
+    "updated": "2026-12-03T11:00:00Z",
+    "sequence": 1
   },
   {
     "id": "jahresbasis-2008-02-23",
@@ -756,18 +757,19 @@
     "sequence": 0
   },
   {
-    "id": "jahresbasis-1901-02-25",
-    "date": "1901-02-25",
-    "category": "wissenschaft",
+    "id": "jahresbasis-1917-02-25",
+    "date": "1917-02-25",
+    "category": "scifi",
     "type": "geburtstag",
-    "title": "Geburtstag von Zeppo Marx",
-    "description": "Der Schauspieler und Erfinder arbeitet später auch an technischen Patenten.",
+    "title": "Geburtstag von Anthony Burgess",
+    "description": "Sein dystopischer Roman Uhrwerk Orange behandelt Gewalt, Manipulation und die Frage nach dem freien Willen.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Zeppo_Marx"
+      "https://www.anthonyburgess.org/about-anthony-burgess/",
+      "https://sf-encyclopedia.com/entry/burgess_anthony"
     ],
     "recurring": true,
-    "updated": "2026-12-03T10:52:00Z",
-    "sequence": 0
+    "updated": "2026-12-03T11:00:00Z",
+    "sequence": 1
   },
   {
     "id": "jahresbasis-1966-02-26",
@@ -803,13 +805,14 @@
     "category": "wissenschaft",
     "type": "meilenstein",
     "title": "Watson und Crick finden das DNA-Strukturmodell",
-    "description": "Die Doppelhelix erklärt, wie genetische Information gespeichert und kopiert werden kann.",
+    "description": "Auf Grundlage der Forschung von Rosalind Franklin, Maurice Wilkins und anderen entwickeln Watson und Crick das Doppelhelixmodell der DNA.",
     "sources": [
-      "https://en.wikipedia.org/wiki/DNA"
+      "https://circulatingnow.nlm.nih.gov/2026/04/23/national-dna-day-reflecting-on-crick-and-watson/",
+      "https://www.deutsches-patent-und-markenamt.de/english/our_office/publications/ingeniouswomen/rosalindfranklin/index.html"
     ],
     "recurring": true,
-    "updated": "2026-12-03T10:52:00Z",
-    "sequence": 0
+    "updated": "2026-12-03T11:00:00Z",
+    "sequence": 1
   },
   {
     "id": "jahresbasis-1860-02-29",
@@ -819,11 +822,12 @@
     "title": "Geburtstag von Herman Hollerith",
     "description": "Seine Lochkartentechnik beschleunigt die maschinelle Verarbeitung großer Datenmengen.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Herman_Hollerith"
+      "https://findingaids.loc.gov/repositories/19/resources/2225",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hollerith/"
     ],
     "recurring": true,
-    "updated": "2026-12-03T10:52:00Z",
-    "sequence": 0
+    "updated": "2026-12-03T11:00:00Z",
+    "sequence": 1
   },
   {
     "id": "jahresbasis-2002-03-01",
