@@ -1,0 +1,19 @@
+{
+  "language": "de",
+  "topics": [
+    "Science-Fiction",
+    "Fantasy",
+    "Technik",
+    "Elektronik",
+    "Mikrocontroller",
+    "Programmierung",
+    "Informatik",
+    "Raumfahrt",
+    "Wissenschaft",
+    "Gaming"
+  ],
+  "status": "Vorschlag; weitere Präferenzen noch nicht abgestimmt",
+  "all_day": true,
+  "notifications": false,
+  "include_sources": true
+}

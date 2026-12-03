@@ -1,0 +1,184 @@
+[
+  {
+    "id": "sputnik-1",
+    "date": "1957-10-04",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Sputnik 1 startet",
+    "description": "Der erste künstliche Erdsatellit eröffnet das Zeitalter der Raumfahrt.",
+    "sources": [
+      "https://www.nasa.gov/wp-content/uploads/static/history/sputnik.html"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "gagarin-vostok-1",
+    "date": "1961-04-12",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erster Mensch im Weltraum",
+    "description": "Juri Gagarin umrundet mit Wostok 1 als erster Mensch die Erde.",
+    "sources": [
+      "https://www.nasa.gov/history/the-human-desire-for-exploration-leads-to-discovery/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "apollo-11-landing",
+    "date": "1969-07-20",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Apollo 11 landet auf dem Mond",
+    "description": "Die Mondlandefähre Eagle erreicht die Mondoberfläche. Neil Armstrong und Buzz Aldrin sind an Bord.",
+    "sources": [
+      "https://science.nasa.gov/moon/missions/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "space-shuttle-first-flight",
+    "date": "1981-04-12",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Erster Space-Shuttle-Flug",
+    "description": "Columbia startet zu STS-1, dem ersten orbitalen Flug eines Space Shuttles.",
+    "sources": [
+      "https://www.nasa.gov/specials/timeline/topics.html"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "intel-4004-announcement",
+    "date": "1971-11-15",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Intel 4004 wird öffentlich vorgestellt",
+    "description": "Eine Anzeige macht den frühen kommerziellen Mikroprozessor bekannt. Er verarbeitet Daten mit vier Bit.",
+    "sources": [
+      "https://www.computerhistory.org/tdih/november/15/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "macintosh-debut",
+    "date": "1984-01-24",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Apple Macintosh vorgestellt",
+    "description": "Apple präsentiert den Macintosh mit grafischer Benutzeroberfläche und Maus.",
+    "sources": [
+      "https://computerhistory.org/apple-timeline/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "www-public-domain",
+    "date": "1993-04-30",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "CERN gibt Web-Software frei",
+    "description": "CERN gibt zentrale Komponenten der Web-Software zur freien Nutzung frei und erleichtert so die Verbreitung des WWW.",
+    "sources": [
+      "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "mother-of-all-demos",
+    "date": "1968-12-09",
+    "category": "informatik",
+    "type": "meilenstein",
+    "title": "Mother of All Demos",
+    "description": "Douglas Engelbart demonstriert wegweisende Konzepte der interaktiven Computerbedienung.",
+    "sources": [
+      "https://computerhistory.org/sri-mouse-mn052024/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "alan-turing-birth",
+    "date": "1912-06-23",
+    "category": "informatik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Alan Turing",
+    "description": "Turing legt mit seinen theoretischen Arbeiten Grundlagen der Informatik und beschäftigt sich mit maschineller Intelligenz.",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "alan-turing-death",
+    "date": "1954-06-07",
+    "category": "informatik",
+    "type": "todestag",
+    "title": "Todestag von Alan Turing",
+    "description": "Der Mathematiker und Pionier der theoretischen Informatik stirbt im Alter von 41 Jahren.",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-trek-first-contact",
+    "date": "2063-04-05",
+    "category": "scifi",
+    "type": "fiktiv",
+    "title": "Star Trek – First Contact Day",
+    "description": "Im Star-Trek-Universum gelingt Zefram Cochrane der erste Warpflug; Menschen begegnen Vulkaniern.",
+    "sources": [
+      "https://www.startrek.com/news/origin-of-first-contact-day-explained"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-trek-day",
+    "date": "1966-09-08",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Trek Day",
+    "description": "Die Episode The Man Trap wird im US-Fernsehen ausgestrahlt und begründet den jährlichen Star Trek Day.",
+    "sources": [
+      "https://www.startrek.com/news/join-us-to-celebrate-star-trek-day-the-ultimate-trek-celebration"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  },
+  {
+    "id": "hobbit-day",
+    "date": "09-22",
+    "category": "fantasy",
+    "type": "fiktiv",
+    "title": "Hobbit-Tag",
+    "description": "Bilbo und Frodo feiern in Tolkiens Mittelerde am selben Kalendertag Geburtstag.",
+    "sources": [
+      "https://ipo.blog.gov.uk/2026/09/22/hobbit-day-and-the-legacy-of-middle-earth/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-03T00:00:00Z",
+    "sequence": 0
+  }
+]
