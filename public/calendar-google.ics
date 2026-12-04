@@ -946,6 +946,54 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-pico-launch-2026@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+SUMMARY:🔌 Raspberry Pi Pico erscheint (2021)
+DESCRIPTION:Mit dem Pico stellt Raspberry Pi sein erstes Mikrocontroller-Bo
+ ard vor. Der selbst entwickelte RP2040 bildet die Grundlage für preiswert
+ e Embedded-Projekte.\n\nOriginaldatum: 2021-01-21\n\nQuellen:\nhttps://www
+ .raspberrypi.com/news/raspberry-pi-silicon-pico-now-on-sale/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-pico-launch-2027@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🔌 Raspberry Pi Pico erscheint (2021)
+DESCRIPTION:Mit dem Pico stellt Raspberry Pi sein erstes Mikrocontroller-Bo
+ ard vor. Der selbst entwickelte RP2040 bildet die Grundlage für preiswert
+ e Embedded-Projekte.\n\nOriginaldatum: 2021-01-21\n\nQuellen:\nhttps://www
+ .raspberrypi.com/news/raspberry-pi-silicon-pico-now-on-sale/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-pico-launch-2028@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280121
+DTEND;VALUE=DATE:20280122
+SUMMARY:🔌 Raspberry Pi Pico erscheint (2021)
+DESCRIPTION:Mit dem Pico stellt Raspberry Pi sein erstes Mikrocontroller-Bo
+ ard vor. Der selbst entwickelte RP2040 bildet die Grundlage für preiswert
+ e Embedded-Projekte.\n\nOriginaldatum: 2021-01-21\n\nQuellen:\nhttps://www
+ .raspberrypi.com/news/raspberry-pi-silicon-pico-now-on-sale/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1992-01-22-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2822,6 +2870,57 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:nintendo-switch-launch-2026@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:🎮 Nintendo Switch erscheint (2017)
+DESCRIPTION:Nintendo bringt eine Hybridkonsole auf den Markt\, die sowohl a
+ m Fernseher als auch unterwegs genutzt werden kann. Abnehmbare Joy-Con erm
+ öglichen gemeinsames Spielen.\n\nOriginaldatum: 2017-03-03\n\nQuellen:\nh
+ ttps://www.nintendo.com/de-de/News/2017/Marz/Jetzt-erhaltlich-Nintendo-Swi
+ tch-Zelda-1-2-Switch-und-Snipperclips--1204071.html
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:nintendo-switch-launch-2027@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:🎮 Nintendo Switch erscheint (2017)
+DESCRIPTION:Nintendo bringt eine Hybridkonsole auf den Markt\, die sowohl a
+ m Fernseher als auch unterwegs genutzt werden kann. Abnehmbare Joy-Con erm
+ öglichen gemeinsames Spielen.\n\nOriginaldatum: 2017-03-03\n\nQuellen:\nh
+ ttps://www.nintendo.com/de-de/News/2017/Marz/Jetzt-erhaltlich-Nintendo-Swi
+ tch-Zelda-1-2-Switch-und-Snipperclips--1204071.html
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:nintendo-switch-launch-2028@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280303
+DTEND;VALUE=DATE:20280304
+SUMMARY:🎮 Nintendo Switch erscheint (2017)
+DESCRIPTION:Nintendo bringt eine Hybridkonsole auf den Markt\, die sowohl a
+ m Fernseher als auch unterwegs genutzt werden kann. Abnehmbare Joy-Con erm
+ öglichen gemeinsames Spielen.\n\nOriginaldatum: 2017-03-03\n\nQuellen:\nh
+ ttps://www.nintendo.com/de-de/News/2017/Marz/Jetzt-erhaltlich-Nintendo-Swi
+ tch-Zelda-1-2-Switch-und-Snipperclips--1204071.html
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1852-03-04-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2863,6 +2962,54 @@ DESCRIPTION:Die irische Autorin und Dramatikerin sammelt und bearbeitet kel
  tische Mythen und Sagen.\n\nOriginaldatum: 1852-03-04\n\nQuellen:\nhttps:/
  /en.wikipedia.org/wiki/Lady_Gregory
 CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:playstation-2-japan-launch-2026@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:🎮 PlayStation 2 erscheint in Japan (2000)
+DESCRIPTION:Sony veröffentlicht die zweite PlayStation-Generation zunächs
+ t in Japan. DVD-basierte Spiele und die Wiedergabe von DVD-Filmen prägen 
+ die Konsole.\n\nOriginaldatum: 2000-03-04\n\nQuellen:\nhttps://www.playsta
+ tion.com/ja-jp/playstation-history/2000-ps2-psp/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:playstation-2-japan-launch-2027@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:🎮 PlayStation 2 erscheint in Japan (2000)
+DESCRIPTION:Sony veröffentlicht die zweite PlayStation-Generation zunächs
+ t in Japan. DVD-basierte Spiele und die Wiedergabe von DVD-Filmen prägen 
+ die Konsole.\n\nOriginaldatum: 2000-03-04\n\nQuellen:\nhttps://www.playsta
+ tion.com/ja-jp/playstation-history/2000-ps2-psp/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:playstation-2-japan-launch-2028@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280304
+DTEND;VALUE=DATE:20280305
+SUMMARY:🎮 PlayStation 2 erscheint in Japan (2000)
+DESCRIPTION:Sony veröffentlicht die zweite PlayStation-Generation zunächs
+ t in Japan. DVD-basierte Spiele und die Wiedergabe von DVD-Filmen prägen 
+ die Konsole.\n\nOriginaldatum: 2000-03-04\n\nQuellen:\nhttps://www.playsta
+ tion.com/ja-jp/playstation-history/2000-ps2-psp/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -11300,6 +11447,54 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:esp32-launch-announcement-2026@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:🔌 Espressif kündigt den ESP32 an (2016)
+DESCRIPTION:Espressif gibt die Einführung des ESP32 bekannt. Der 32-Bit-Mi
+ krocontroller vereint WLAN und Bluetooth und wird zu einer Plattform für 
+ vernetzte Embedded-Anwendungen.\n\nOriginaldatum: 2016-09-07\n\nQuellen:\n
+ https://www.espressif.com/en/media_overview/news/20160907-esp32briefing
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:esp32-launch-announcement-2027@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:🔌 Espressif kündigt den ESP32 an (2016)
+DESCRIPTION:Espressif gibt die Einführung des ESP32 bekannt. Der 32-Bit-Mi
+ krocontroller vereint WLAN und Bluetooth und wird zu einer Plattform für 
+ vernetzte Embedded-Anwendungen.\n\nOriginaldatum: 2016-09-07\n\nQuellen:\n
+ https://www.espressif.com/en/media_overview/news/20160907-esp32briefing
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:esp32-launch-announcement-2028@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280907
+DTEND;VALUE=DATE:20280908
+SUMMARY:🔌 Espressif kündigt den ESP32 an (2016)
+DESCRIPTION:Espressif gibt die Einführung des ESP32 bekannt. Der 32-Bit-Mi
+ krocontroller vereint WLAN und Bluetooth und wird zu einer Plattform für 
+ vernetzte Embedded-Anwendungen.\n\nOriginaldatum: 2016-09-07\n\nQuellen:\n
+ https://www.espressif.com/en/media_overview/news/20160907-esp32briefing
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1927-09-07-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -12292,6 +12487,57 @@ DESCRIPTION:Alexander Fleming beobachtet\, dass ein Schimmelpilz das Wachst
  um von Bakterien hemmt.\n\nOriginaldatum: 1928-09-28\n\nQuellen:\nhttps://
  en.wikipedia.org/wiki/Alexander_Fleming
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-5-announcement-2026@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:🔌 Raspberry Pi 5 wird vorgestellt (2023)
+DESCRIPTION:Raspberry Pi kündigt die fünfte Generation seines Einplatinen
+ computers an. Ein Cortex-A76-Prozessor und der selbst entwickelte RP1-Ein-
+ /Ausgabecontroller gehören zu den Neuerungen.\n\nOriginaldatum: 2023-09-2
+ 8\n\nQuellen:\nhttps://www.raspberrypi.com/news/introducing-raspberry-pi-5
+ /?ids=1594104
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-5-announcement-2027@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:🔌 Raspberry Pi 5 wird vorgestellt (2023)
+DESCRIPTION:Raspberry Pi kündigt die fünfte Generation seines Einplatinen
+ computers an. Ein Cortex-A76-Prozessor und der selbst entwickelte RP1-Ein-
+ /Ausgabecontroller gehören zu den Neuerungen.\n\nOriginaldatum: 2023-09-2
+ 8\n\nQuellen:\nhttps://www.raspberrypi.com/news/introducing-raspberry-pi-5
+ /?ids=1594104
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-5-announcement-2028@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280928
+DTEND;VALUE=DATE:20280929
+SUMMARY:🔌 Raspberry Pi 5 wird vorgestellt (2023)
+DESCRIPTION:Raspberry Pi kündigt die fünfte Generation seines Einplatinen
+ computers an. Ein Cortex-A76-Prozessor und der selbst entwickelte RP1-Ein-
+ /Ausgabecontroller gehören zu den Neuerungen.\n\nOriginaldatum: 2023-09-2
+ 8\n\nQuellen:\nhttps://www.raspberrypi.com/news/introducing-raspberry-pi-5
+ /?ids=1594104
+CATEGORIES:elektronik,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -15265,6 +15511,54 @@ DESCRIPTION:Ein Computer sendet über das Vodafone-Netz die Nachricht Merry
   Christmas an ein Mobiltelefon.\n\nOriginaldatum: 1992-12-03\n\nQuellen:\n
  https://en.wikipedia.org/wiki/December_3
 CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-3-release-2026@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:💻 Python 3.0 erscheint (2008)
+DESCRIPTION:Die erste stabile Version von Python 3 erscheint. Bewusste Inko
+ mpatibilitäten mit Python 2 und eine überarbeitete Standardbibliothek ma
+ rkieren einen grundlegenden Generationswechsel.\n\nOriginaldatum: 2008-12-
+ 03\n\nQuellen:\nhttps://www.python.org/downloads/release/python-300/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-3-release-2027@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:💻 Python 3.0 erscheint (2008)
+DESCRIPTION:Die erste stabile Version von Python 3 erscheint. Bewusste Inko
+ mpatibilitäten mit Python 2 und eine überarbeitete Standardbibliothek ma
+ rkieren einen grundlegenden Generationswechsel.\n\nOriginaldatum: 2008-12-
+ 03\n\nQuellen:\nhttps://www.python.org/downloads/release/python-300/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-3-release-2028@nauen.github.io
+DTSTAMP:20261204T074508Z
+LAST-MODIFIED:20261204T074508Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281203
+DTEND;VALUE=DATE:20281204
+SUMMARY:💻 Python 3.0 erscheint (2008)
+DESCRIPTION:Die erste stabile Version von Python 3 erscheint. Bewusste Inko
+ mpatibilitäten mit Python 2 und eine überarbeitete Standardbibliothek ma
+ rkieren einen grundlegenden Generationswechsel.\n\nOriginaldatum: 2008-12-
+ 03\n\nQuellen:\nhttps://www.python.org/downloads/release/python-300/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
