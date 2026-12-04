@@ -1,0 +1,86 @@
+[
+  {
+    "id": "raspberry-pi-pico-launch",
+    "date": "2021-01-21",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Pico erscheint",
+    "description": "Mit dem Pico stellt Raspberry Pi sein erstes Mikrocontroller-Board vor. Der selbst entwickelte RP2040 bildet die Grundlage für preiswerte Embedded-Projekte.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-silicon-pico-now-on-sale/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-04T07:45:08Z",
+    "sequence": 0
+  },
+  {
+    "id": "nintendo-switch-launch",
+    "date": "2017-03-03",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Nintendo Switch erscheint",
+    "description": "Nintendo bringt eine Hybridkonsole auf den Markt, die sowohl am Fernseher als auch unterwegs genutzt werden kann. Abnehmbare Joy-Con ermöglichen gemeinsames Spielen.",
+    "sources": [
+      "https://www.nintendo.com/de-de/News/2017/Marz/Jetzt-erhaltlich-Nintendo-Switch-Zelda-1-2-Switch-und-Snipperclips--1204071.html"
+    ],
+    "recurring": true,
+    "updated": "2026-12-04T07:45:08Z",
+    "sequence": 0
+  },
+  {
+    "id": "playstation-2-japan-launch",
+    "date": "2000-03-04",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "PlayStation 2 erscheint in Japan",
+    "description": "Sony veröffentlicht die zweite PlayStation-Generation zunächst in Japan. DVD-basierte Spiele und die Wiedergabe von DVD-Filmen prägen die Konsole.",
+    "sources": [
+      "https://www.playstation.com/ja-jp/playstation-history/2000-ps2-psp/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-04T07:45:08Z",
+    "sequence": 0
+  },
+  {
+    "id": "esp32-launch-announcement",
+    "date": "2016-09-07",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Espressif kündigt den ESP32 an",
+    "description": "Espressif gibt die Einführung des ESP32 bekannt. Der 32-Bit-Mikrocontroller vereint WLAN und Bluetooth und wird zu einer Plattform für vernetzte Embedded-Anwendungen.",
+    "sources": [
+      "https://www.espressif.com/en/media_overview/news/20160907-esp32briefing"
+    ],
+    "recurring": true,
+    "updated": "2026-12-04T07:45:08Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-5-announcement",
+    "date": "2023-09-28",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Raspberry Pi 5 wird vorgestellt",
+    "description": "Raspberry Pi kündigt die fünfte Generation seines Einplatinencomputers an. Ein Cortex-A76-Prozessor und der selbst entwickelte RP1-Ein-/Ausgabecontroller gehören zu den Neuerungen.",
+    "sources": [
+      "https://www.raspberrypi.com/news/introducing-raspberry-pi-5/?ids=1594104"
+    ],
+    "recurring": true,
+    "updated": "2026-12-04T07:45:08Z",
+    "sequence": 0
+  },
+  {
+    "id": "python-3-release",
+    "date": "2008-12-03",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Python 3.0 erscheint",
+    "description": "Die erste stabile Version von Python 3 erscheint. Bewusste Inkompatibilitäten mit Python 2 und eine überarbeitete Standardbibliothek markieren einen grundlegenden Generationswechsel.",
+    "sources": [
+      "https://www.python.org/downloads/release/python-300/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-04T07:45:08Z",
+    "sequence": 0
+  }
+]
