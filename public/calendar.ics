@@ -1551,6 +1551,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ipad-first-us-release@nauen.github.io
+DTSTAMP:20261205T074328Z
+LAST-MODIFIED:20261205T074328Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20100403
+DTEND;VALUE=DATE:20100404
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Erstes iPad kommt in den US-Handel (2010)
+DESCRIPTION:Apple beginnt mit dem Verkauf der WLAN-Version seines ersten iP
+ ad. Das Tablet verbindet eine Multitouch-Oberfläche mit Anwendungen zum L
+ esen\, Spielen und Surfen.\n\nOriginaldatum: 2010-04-03\n\nQuellen:\nhttps
+ ://www.apple.com/newsroom/2010/04/05Apple-Sells-Over-300-000-iPads-First-D
+ ay/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1981-04-03@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2895,6 +2913,24 @@ DESCRIPTION:Seine Sichtungsmeldung trägt zur Entstehung der modernen UFO-K
  m: 1947-06-24\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Kenneth_Arnold_UF
  O_sighting
 CATEGORIES:scifi,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-4-launch@nauen.github.io
+DTSTAMP:20261205T074328Z
+LAST-MODIFIED:20261205T074328Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20190624
+DTEND;VALUE=DATE:20190625
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi 4 Model B erscheint (2019)
+DESCRIPTION:Der Einplatinencomputer erhält einen Cortex-A72-Vierkernprozes
+ sor\, USB 3.0\, Gigabit-Ethernet und Unterstützung für zwei 4K-Bildschir
+ me. Er erweitert die Einsatzmöglichkeiten für Bastelprojekte und Desktop
+ -Anwendungen.\n\nOriginaldatum: 2019-06-24\n\nQuellen:\nhttps://www.raspbe
+ rrypi.com/news/raspberry-pi-4-on-sale-now-from-35/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4761,6 +4797,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:python-2-release@nauen.github.io
+DTSTAMP:20261205T074328Z
+LAST-MODIFIED:20261205T074328Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001016
+DTEND;VALUE=DATE:20001017
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Python 2.0 erscheint (2000)
+DESCRIPTION:Die zweite Hauptversion der Programmiersprache Python wird ver
+ öffentlicht und bildet den Ausgangspunkt der späteren Python-2-Reihe.\n\
+ nOriginaldatum: 2000-10-16\n\nQuellen:\nhttps://www.python.org/doc/version
+ s/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1956-10-17@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5290,6 +5343,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:minecraft-java-1-release@nauen.github.io
+DTSTAMP:20261205T074328Z
+LAST-MODIFIED:20261205T074328Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20111118
+DTEND;VALUE=DATE:20111119
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Minecraft Java Edition 1.0 erscheint (2011)
+DESCRIPTION:Auf der MINECON 2011 wird nach mehreren Entwicklungsphasen die 
+ erste Vollversion des Sandbox-Spiels veröffentlicht. Spieler können eine
+  aus Blöcken bestehende Welt erkunden und gestalten.\n\nOriginaldatum: 20
+ 11-11-18\n\nQuellen:\nhttps://minecraft.wiki/w/Java_Edition_1.0.0
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1969-11-19@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5414,6 +5484,23 @@ DESCRIPTION:Das stationäre Landegerät untersucht mit einem Seismometer da
  s Innere des Planeten.\n\nOriginaldatum: 2018-11-26\n\nQuellen:\nhttps://e
  n.wikipedia.org/wiki/November_26
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-zero-launch@nauen.github.io
+DTSTAMP:20261205T074328Z
+LAST-MODIFIED:20261205T074328Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20151126
+DTEND;VALUE=DATE:20151127
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Zero erscheint (2015)
+DESCRIPTION:Der kompakte Einplatinencomputer kommt für fünf US-Dollar auf
+  den Markt. Der niedrige Einstiegspreis soll Programmierung und Hardwarepr
+ ojekte zugänglicher machen.\n\nOriginaldatum: 2015-11-26\n\nQuellen:\nhtt
+ ps://www.raspberrypi.com/news/raspberry-pi-zero/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
