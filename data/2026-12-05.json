@@ -1,0 +1,72 @@
+[
+  {
+    "id": "raspberry-pi-4-launch",
+    "date": "2019-06-24",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi 4 Model B erscheint",
+    "description": "Der Einplatinencomputer erhält einen Cortex-A72-Vierkernprozessor, USB 3.0, Gigabit-Ethernet und Unterstützung für zwei 4K-Bildschirme. Er erweitert die Einsatzmöglichkeiten für Bastelprojekte und Desktop-Anwendungen.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-4-on-sale-now-from-35/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-05T07:43:28Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-zero-launch",
+    "date": "2015-11-26",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Zero erscheint",
+    "description": "Der kompakte Einplatinencomputer kommt für fünf US-Dollar auf den Markt. Der niedrige Einstiegspreis soll Programmierung und Hardwareprojekte zugänglicher machen.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-zero/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-05T07:43:28Z",
+    "sequence": 0
+  },
+  {
+    "id": "minecraft-java-1-release",
+    "date": "2011-11-18",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Minecraft Java Edition 1.0 erscheint",
+    "description": "Auf der MINECON 2011 wird nach mehreren Entwicklungsphasen die erste Vollversion des Sandbox-Spiels veröffentlicht. Spieler können eine aus Blöcken bestehende Welt erkunden und gestalten.",
+    "sources": [
+      "https://minecraft.wiki/w/Java_Edition_1.0.0"
+    ],
+    "recurring": true,
+    "updated": "2026-12-05T07:43:28Z",
+    "sequence": 0
+  },
+  {
+    "id": "ipad-first-us-release",
+    "date": "2010-04-03",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Erstes iPad kommt in den US-Handel",
+    "description": "Apple beginnt mit dem Verkauf der WLAN-Version seines ersten iPad. Das Tablet verbindet eine Multitouch-Oberfläche mit Anwendungen zum Lesen, Spielen und Surfen.",
+    "sources": [
+      "https://www.apple.com/newsroom/2010/04/05Apple-Sells-Over-300-000-iPads-First-Day/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-05T07:43:28Z",
+    "sequence": 0
+  },
+  {
+    "id": "python-2-release",
+    "date": "2000-10-16",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Python 2.0 erscheint",
+    "description": "Die zweite Hauptversion der Programmiersprache Python wird veröffentlicht und bildet den Ausgangspunkt der späteren Python-2-Reihe.",
+    "sources": [
+      "https://www.python.org/doc/versions/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-05T07:43:28Z",
+    "sequence": 0
+  }
+]
