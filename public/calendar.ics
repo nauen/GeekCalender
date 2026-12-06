@@ -1455,6 +1455,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:go-1-release@nauen.github.io
+DTSTAMP:20261206T072448Z
+LAST-MODIFIED:20261206T072448Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20120328
+DTEND;VALUE=DATE:20120329
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Go 1 erscheint (2012)
+DESCRIPTION:Die Programmiersprache Go erreicht Version 1. Nach einer Phase 
+ experimenteller Entwicklung schafft die stabile Veröffentlichung eine Gru
+ ndlage für langfristig nutzbare Programme und Bibliotheken.\n\nOriginalda
+ tum: 2012-03-28\n\nQuellen:\nhttps://go.dev/blog/toward-go2
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1802-03-28@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2270,6 +2287,23 @@ DESCRIPTION:Der Physiker erforscht Magnetismus\, Piezoelektrizität und Rad
  ioaktivität.\n\nOriginaldatum: 1859-05-15\n\nQuellen:\nhttps://en.wikiped
  ia.org/wiki/Pierre_Curie
 CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:rust-1-release@nauen.github.io
+DTSTAMP:20261206T072448Z
+LAST-MODIFIED:20261206T072448Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150515
+DTEND;VALUE=DATE:20150516
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Rust 1.0 erscheint (2015)
+DESCRIPTION:Das Rust-Team veröffentlicht die erste stabile Version der Sys
+ temsprache. Ihr Typsystem ermöglicht Speichersicherheit ohne obligatorisc
+ he automatische Speicherbereinigung.\n\nOriginaldatum: 2015-05-15\n\nQuell
+ en:\nhttps://blog.rust-lang.org/2015/05/15/Rust-1.0/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3656,6 +3690,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-pico-2-launch@nauen.github.io
+DTSTAMP:20261206T072448Z
+LAST-MODIFIED:20261206T072448Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240808
+DTEND;VALUE=DATE:20240809
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Pico 2 erscheint (2024)
+DESCRIPTION:Die zweite Generation der Mikrocontrollerplatine verwendet den 
+ RP2350 und bietet mehr Arbeitsspeicher\, leistungsfähigere Prozessorkerne
+  und erweiterte Sicherheitsfunktionen.\n\nOriginaldatum: 2024-08-08\n\nQue
+ llen:\nhttps://www.raspberrypi.com/news/raspberry-pi-pico-2-our-new-5-micr
+ ocontroller-board-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1892-08-09@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4943,6 +4995,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:python-311-release@nauen.github.io
+DTSTAMP:20261206T072448Z
+LAST-MODIFIED:20261206T072448Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20221024
+DTEND;VALUE=DATE:20221025
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Python 3.11 erscheint (2022)
+DESCRIPTION:Die stabile Version bringt schnellere CPython-Ausführung\, pr
+ äzisere Fehleranzeigen und Unterstützung für TOML-Dateien in der Standa
+ rdbibliothek.\n\nOriginaldatum: 2022-10-24\n\nQuellen:\nhttps://www.python
+ .org/downloads/release/python-3110/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2001-10-25@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5179,6 +5248,23 @@ DESCRIPTION:Experimente mit Entladungsröhren führen zu einer neuen Method
  e\, das Innere von Gegenständen sichtbar zu machen.\n\nOriginaldatum: 189
  5-11-08\n\nQuellen:\nhttps://en.wikipedia.org/wiki/November_8
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:firefox-1-release@nauen.github.io
+DTSTAMP:20261206T072448Z
+LAST-MODIFIED:20261206T072448Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20041109
+DTEND;VALUE=DATE:20041110
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Mozilla Firefox 1.0 erscheint (2004)
+DESCRIPTION:Mozilla veröffentlicht seinen freien Webbrowser für Windows\,
+  Mac OS X und Linux. Registerkarten\, Pop-up-Blockierung und Erweiterungen
+  gehören zu den zentralen Funktionen.\n\nOriginaldatum: 2004-11-09\n\nQue
+ llen:\nhttps://www-archive.mozilla.org/press/mozilla-2004-11-09.html
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
