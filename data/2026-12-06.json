@@ -1,0 +1,72 @@
+[
+  {
+    "id": "go-1-release",
+    "date": "2012-03-28",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Go 1 erscheint",
+    "description": "Die Programmiersprache Go erreicht Version 1. Nach einer Phase experimenteller Entwicklung schafft die stabile Veröffentlichung eine Grundlage für langfristig nutzbare Programme und Bibliotheken.",
+    "sources": [
+      "https://go.dev/blog/toward-go2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-06T07:24:48Z",
+    "sequence": 0
+  },
+  {
+    "id": "rust-1-release",
+    "date": "2015-05-15",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Rust 1.0 erscheint",
+    "description": "Das Rust-Team veröffentlicht die erste stabile Version der Systemsprache. Ihr Typsystem ermöglicht Speichersicherheit ohne obligatorische automatische Speicherbereinigung.",
+    "sources": [
+      "https://blog.rust-lang.org/2015/05/15/Rust-1.0/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-06T07:24:48Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-pico-2-launch",
+    "date": "2024-08-08",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Pico 2 erscheint",
+    "description": "Die zweite Generation der Mikrocontrollerplatine verwendet den RP2350 und bietet mehr Arbeitsspeicher, leistungsfähigere Prozessorkerne und erweiterte Sicherheitsfunktionen.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-pico-2-our-new-5-microcontroller-board-on-sale-now/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-06T07:24:48Z",
+    "sequence": 0
+  },
+  {
+    "id": "firefox-1-release",
+    "date": "2004-11-09",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Mozilla Firefox 1.0 erscheint",
+    "description": "Mozilla veröffentlicht seinen freien Webbrowser für Windows, Mac OS X und Linux. Registerkarten, Pop-up-Blockierung und Erweiterungen gehören zu den zentralen Funktionen.",
+    "sources": [
+      "https://www-archive.mozilla.org/press/mozilla-2004-11-09.html"
+    ],
+    "recurring": true,
+    "updated": "2026-12-06T07:24:48Z",
+    "sequence": 0
+  },
+  {
+    "id": "python-311-release",
+    "date": "2022-10-24",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Python 3.11 erscheint",
+    "description": "Die stabile Version bringt schnellere CPython-Ausführung, präzisere Fehleranzeigen und Unterstützung für TOML-Dateien in der Standardbibliothek.",
+    "sources": [
+      "https://www.python.org/downloads/release/python-3110/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-06T07:24:48Z",
+    "sequence": 0
+  }
+]
