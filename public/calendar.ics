@@ -987,6 +987,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-original-launch@nauen.github.io
+DTSTAMP:20261207T074346Z
+LAST-MODIFIED:20261207T074346Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20120229
+DTEND;VALUE=DATE:20120301
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Model B erscheint (2012)
+DESCRIPTION:Der erste Raspberry Pi Model B mit 256 MB Arbeitsspeicher kommt
+  auf den Markt. Der preiswerte Einplatinencomputer erleichtert den Einstie
+ g in Programmierung und Hardwareprojekte.\n\nOriginaldatum: 2012-02-29\n\n
+ Quellen:\nhttps://www.raspberrypi.com/news/raspberry-pi-3-on-sale/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2002-03-01@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4625,6 +4642,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:python-312-release@nauen.github.io
+DTSTAMP:20261207T074346Z
+LAST-MODIFIED:20261207T074346Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20231002
+DTEND;VALUE=DATE:20231003
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Python 3.12 erscheint (2023)
+DESCRIPTION:Die stabile Version erweitert die Syntax von f-Strings\, führt
+  eine neue Schnittstelle zur Laufzeitüberwachung ein und unterstützt iso
+ lierte Subinterpreter mit eigenen Global Interpreter Locks.\n\nOriginaldat
+ um: 2023-10-02\n\nQuellen:\nhttps://www.python.org/downloads/release/pytho
+ n-3120/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1955-10-03@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5780,6 +5815,24 @@ DESCRIPTION:W1XAV überträgt experimentell Bilder zu einem Radioprogramm e
  inschließlich eines Werbebeitrags.\n\nOriginaldatum: 1930-12-07\n\nQuelle
  n:\nhttps://en.wikipedia.org/wiki/December_7
 CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:thunderbird-1-release@nauen.github.io
+DTSTAMP:20261207T074346Z
+LAST-MODIFIED:20261207T074346Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20041207
+DTEND;VALUE=DATE:20041208
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Mozilla Thunderbird 1.0 erscheint (2004)
+DESCRIPTION:Mozilla veröffentlicht den freien E-Mail-Client für Windows\,
+  Mac OS X und Linux. Lernfähige Spamfilter\, RSS-Unterstützung und Erwei
+ terungen gehören zu seinen Funktionen.\n\nOriginaldatum: 2004-12-07\n\nQu
+ ellen:\nhttps://blog.mozilla.org/press/2004/12/mozilla-thunderbird-1-0-ema
+ il-client-has-landed/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
