@@ -1,0 +1,44 @@
+[
+  {
+    "id": "raspberry-pi-original-launch",
+    "date": "2012-02-29",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Model B erscheint",
+    "description": "Der erste Raspberry Pi Model B mit 256 MB Arbeitsspeicher kommt auf den Markt. Der preiswerte Einplatinencomputer erleichtert den Einstieg in Programmierung und Hardwareprojekte.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-3-on-sale/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-07T07:43:46Z",
+    "sequence": 0
+  },
+  {
+    "id": "python-312-release",
+    "date": "2023-10-02",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Python 3.12 erscheint",
+    "description": "Die stabile Version erweitert die Syntax von f-Strings, führt eine neue Schnittstelle zur Laufzeitüberwachung ein und unterstützt isolierte Subinterpreter mit eigenen Global Interpreter Locks.",
+    "sources": [
+      "https://www.python.org/downloads/release/python-3120/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-07T07:43:46Z",
+    "sequence": 0
+  },
+  {
+    "id": "thunderbird-1-release",
+    "date": "2004-12-07",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Mozilla Thunderbird 1.0 erscheint",
+    "description": "Mozilla veröffentlicht den freien E-Mail-Client für Windows, Mac OS X und Linux. Lernfähige Spamfilter, RSS-Unterstützung und Erweiterungen gehören zu seinen Funktionen.",
+    "sources": [
+      "https://blog.mozilla.org/press/2004/12/mozilla-thunderbird-1-0-email-client-has-landed/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-07T07:43:46Z",
+    "sequence": 0
+  }
+]
