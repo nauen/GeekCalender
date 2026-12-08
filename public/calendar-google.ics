@@ -8598,6 +8598,57 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-pico-w-launch-2026@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:🔌 Raspberry Pi Pico W erscheint (2022)
+DESCRIPTION:Das Mikrocontrollerboard ergänzt den RP2040 um WLAN nach IEEE 
+ 802.11n und bleibt pinkompatibel zum ursprünglichen Pico. Damit lassen si
+ ch vernetzte Sensoren und IoT-Projekte mit C oder MicroPython realisieren.
+ \n\nOriginaldatum: 2022-06-30\n\nQuellen:\nhttps://www.raspberrypi.com/new
+ s/raspberry-pi-pico-w-your-6-iot-platform/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-pico-w-launch-2027@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:🔌 Raspberry Pi Pico W erscheint (2022)
+DESCRIPTION:Das Mikrocontrollerboard ergänzt den RP2040 um WLAN nach IEEE 
+ 802.11n und bleibt pinkompatibel zum ursprünglichen Pico. Damit lassen si
+ ch vernetzte Sensoren und IoT-Projekte mit C oder MicroPython realisieren.
+ \n\nOriginaldatum: 2022-06-30\n\nQuellen:\nhttps://www.raspberrypi.com/new
+ s/raspberry-pi-pico-w-your-6-iot-platform/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-pico-w-launch-2028@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280630
+DTEND;VALUE=DATE:20280701
+SUMMARY:🔌 Raspberry Pi Pico W erscheint (2022)
+DESCRIPTION:Das Mikrocontrollerboard ergänzt den RP2040 um WLAN nach IEEE 
+ 802.11n und bleibt pinkompatibel zum ursprünglichen Pico. Damit lassen si
+ ch vernetzte Sensoren und IoT-Projekte mit C oder MicroPython realisieren.
+ \n\nOriginaldatum: 2022-06-30\n\nQuellen:\nhttps://www.raspberrypi.com/new
+ s/raspberry-pi-pico-w-your-6-iot-platform/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1819-07-01-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -13263,6 +13314,54 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:python-314-release-2026@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:💻 Python 3.14 erscheint (2025)
+DESCRIPTION:Die stabile Version unterstützt offiziell den Free-Threading-B
+ etrieb ohne globalen Interpreter-Lock und führt Template-Strings sowie da
+ s Standardbibliotheksmodul compression.zstd ein.\n\nOriginaldatum: 2025-10
+ -07\n\nQuellen:\nhttps://www.python.org/downloads/release/python-3140/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-314-release-2027@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:💻 Python 3.14 erscheint (2025)
+DESCRIPTION:Die stabile Version unterstützt offiziell den Free-Threading-B
+ etrieb ohne globalen Interpreter-Lock und führt Template-Strings sowie da
+ s Standardbibliotheksmodul compression.zstd ein.\n\nOriginaldatum: 2025-10
+ -07\n\nQuellen:\nhttps://www.python.org/downloads/release/python-3140/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-314-release-2028@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281007
+DTEND;VALUE=DATE:20281008
+SUMMARY:💻 Python 3.14 erscheint (2025)
+DESCRIPTION:Die stabile Version unterstützt offiziell den Free-Threading-B
+ etrieb ohne globalen Interpreter-Lock und führt Template-Strings sowie da
+ s Standardbibliotheksmodul compression.zstd ein.\n\nOriginaldatum: 2025-10
+ -07\n\nQuellen:\nhttps://www.python.org/downloads/release/python-3140/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1982-10-08-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -16391,6 +16490,57 @@ DESCRIPTION:SpaceX demonstriert Start\, Umlaufbahn und sichere Rückkehr ei
  nes privat entwickelten Raumfahrzeugs.\n\nOriginaldatum: 2010-12-08\n\nQue
  llen:\nhttps://en.wikipedia.org/wiki/December_8
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:grace-hopper-birth-2026@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:💻 Geburtstag von Grace Hopper (1906)
+DESCRIPTION:Die Informatikpionierin entwickelt das frühe Compilersystem A-
+ 0 und trägt zur Entwicklung von COBOL bei. Ihre Arbeit hilft\, Programmie
+ rung von maschinennahen Befehlen zu höheren Sprachen weiterzuentwickeln.\
+ n\nOriginaldatum: 1906-12-09\n\nQuellen:\nhttps://www.computerhistory.org/
+ tdih/December/9/
+CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:grace-hopper-birth-2027@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:💻 Geburtstag von Grace Hopper (1906)
+DESCRIPTION:Die Informatikpionierin entwickelt das frühe Compilersystem A-
+ 0 und trägt zur Entwicklung von COBOL bei. Ihre Arbeit hilft\, Programmie
+ rung von maschinennahen Befehlen zu höheren Sprachen weiterzuentwickeln.\
+ n\nOriginaldatum: 1906-12-09\n\nQuellen:\nhttps://www.computerhistory.org/
+ tdih/December/9/
+CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:grace-hopper-birth-2028@nauen.github.io
+DTSTAMP:20261208T071752Z
+LAST-MODIFIED:20261208T071752Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281209
+DTEND;VALUE=DATE:20281210
+SUMMARY:💻 Geburtstag von Grace Hopper (1906)
+DESCRIPTION:Die Informatikpionierin entwickelt das frühe Compilersystem A-
+ 0 und trägt zur Entwicklung von COBOL bei. Ihre Arbeit hilft\, Programmie
+ rung von maschinennahen Befehlen zu höheren Sprachen weiterzuentwickeln.\
+ n\nOriginaldatum: 1906-12-09\n\nQuellen:\nhttps://www.computerhistory.org/
+ tdih/December/9/
+CATEGORIES:informatik,geburtstag
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
