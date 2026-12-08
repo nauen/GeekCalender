@@ -1,0 +1,44 @@
+[
+  {
+    "id": "raspberry-pi-pico-w-launch",
+    "date": "2022-06-30",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Pico W erscheint",
+    "description": "Das Mikrocontrollerboard ergänzt den RP2040 um WLAN nach IEEE 802.11n und bleibt pinkompatibel zum ursprünglichen Pico. Damit lassen sich vernetzte Sensoren und IoT-Projekte mit C oder MicroPython realisieren.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-pico-w-your-6-iot-platform/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-08T07:17:52Z",
+    "sequence": 0
+  },
+  {
+    "id": "python-314-release",
+    "date": "2025-10-07",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Python 3.14 erscheint",
+    "description": "Die stabile Version unterstützt offiziell den Free-Threading-Betrieb ohne globalen Interpreter-Lock und führt Template-Strings sowie das Standardbibliotheksmodul compression.zstd ein.",
+    "sources": [
+      "https://www.python.org/downloads/release/python-3140/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-08T07:17:52Z",
+    "sequence": 0
+  },
+  {
+    "id": "grace-hopper-birth",
+    "date": "1906-12-09",
+    "category": "informatik",
+    "type": "geburtstag",
+    "title": "Geburtstag von Grace Hopper",
+    "description": "Die Informatikpionierin entwickelt das frühe Compilersystem A-0 und trägt zur Entwicklung von COBOL bei. Ihre Arbeit hilft, Programmierung von maschinennahen Befehlen zu höheren Sprachen weiterzuentwickeln.",
+    "sources": [
+      "https://www.computerhistory.org/tdih/December/9/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-08T07:17:52Z",
+    "sequence": 0
+  }
+]
