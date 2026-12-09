@@ -1263,6 +1263,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:go-1-18-generics@nauen.github.io
+DTSTAMP:20261209T075555Z
+LAST-MODIFIED:20261209T075555Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220315
+DTEND;VALUE=DATE:20220316
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Go 1.18 führt Generics ein (2022)
+DESCRIPTION:Die Programmiersprache Go erhält Typparameter für generischen
+  Code. Zudem integriert die Version Fuzzing in die Standardwerkzeuge und e
+ rleichtert mit Workspaces die Arbeit an mehreren Modulen.\n\nOriginaldatum
+ : 2022-03-15\n\nQuellen:\nhttps://go.dev/blog/go1.18
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1930-03-15@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1951,6 +1968,24 @@ DESCRIPTION:Me at the zoo markiert den Beginn der Videoplattform.\n\nOrigin
  aldatum: 2005-04-23\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Me_at_the_z
  oo
 CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hubble-launch-sts-31@nauen.github.io
+DTSTAMP:20261209T075555Z
+LAST-MODIFIED:20261209T075555Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000424
+DTEND;VALUE=DATE:20000425
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Hubble-Weltraumteleskop startet (1990)
+DESCRIPTION:Die Raumfähre Discovery bringt das Hubble-Weltraumteleskop auf
+  der Mission STS-31 ins All. Das Observatorium ermöglicht astronomische B
+ eobachtungen oberhalb der Erdatmosphäre und trägt wesentlich zur Erforsc
+ hung des Universums bei.\n\nOriginaldatum: 1990-04-24\n\nQuellen:\nhttps:/
+ /science.nasa.gov/mission/hubble/
+CATEGORIES:raumfahrt,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
