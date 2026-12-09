@@ -1,0 +1,30 @@
+[
+  {
+    "id": "go-1-18-generics",
+    "date": "2022-03-15",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Go 1.18 führt Generics ein",
+    "description": "Die Programmiersprache Go erhält Typparameter für generischen Code. Zudem integriert die Version Fuzzing in die Standardwerkzeuge und erleichtert mit Workspaces die Arbeit an mehreren Modulen.",
+    "sources": [
+      "https://go.dev/blog/go1.18"
+    ],
+    "recurring": true,
+    "updated": "2026-12-09T07:55:55Z",
+    "sequence": 0
+  },
+  {
+    "id": "hubble-launch-sts-31",
+    "date": "1990-04-24",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Hubble-Weltraumteleskop startet",
+    "description": "Die Raumfähre Discovery bringt das Hubble-Weltraumteleskop auf der Mission STS-31 ins All. Das Observatorium ermöglicht astronomische Beobachtungen oberhalb der Erdatmosphäre und trägt wesentlich zur Erforschung des Universums bei.",
+    "sources": [
+      "https://science.nasa.gov/mission/hubble/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-09T07:55:55Z",
+    "sequence": 0
+  }
+]
