@@ -132,6 +132,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:iphone-first-announcement@nauen.github.io
+DTSTAMP:20261210T071302Z
+LAST-MODIFIED:20261210T071302Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20070109
+DTEND;VALUE=DATE:20070110
+RRULE:FREQ=YEARLY
+SUMMARY:⚙️ Apple stellt das erste iPhone vor (2007)
+DESCRIPTION:Steve Jobs präsentiert ein Mobiltelefon\, das einen Musikplaye
+ r und einen Webbrowser mit einer fingerbedienbaren Multitouch-Oberfläche 
+ verbindet. Die Vorstellung geht dem Verkaufsstart im Juni voraus.\n\nOrigi
+ naldatum: 2007-01-09\n\nQuellen:\nhttps://www.apple.com/de/newsroom/2007/0
+ 1/09Apple-Reinvents-the-Phone-with-iPhone/
+CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1992-01-09@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -512,6 +530,23 @@ DESCRIPTION:Wenige Tage später gelingt der Sonde die erste weiche Landung
  auf dem Mond.\n\nOriginaldatum: 1966-01-31\n\nQuellen:\nhttps://en.wikiped
  ia.org/wiki/January_31
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-20-release@nauen.github.io
+DTSTAMP:20261210T071302Z
+LAST-MODIFIED:20261210T071302Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230201
+DTEND;VALUE=DATE:20230202
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Go 1.20 erscheint (2023)
+DESCRIPTION:Die Version bringt eine Vorschau auf profilgesteuerte Compilero
+ ptimierung (PGO) sowie die Möglichkeit\, die Testabdeckung ganzer Program
+ me zu erfassen.\n\nOriginaldatum: 2023-02-01\n\nQuellen:\nhttps://go.dev/b
+ log/go1.20
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4917,6 +4952,24 @@ SUMMARY:🚀 Apollo 7 sendet live aus dem Orbit (1968)
 DESCRIPTION:Die US-Astronauten übertragen bewegte Bilder aus ihrem Raumsch
  iff zur Erde.\n\nOriginaldatum: 1968-10-14\n\nQuellen:\nhttps://en.wikiped
  ia.org/wiki/October_14
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cassini-huygens-launch@nauen.github.io
+DTSTAMP:20261210T071302Z
+LAST-MODIFIED:20261210T071302Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001015
+DTEND;VALUE=DATE:20001016
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Cassini-Huygens startet zum Saturn (1997)
+DESCRIPTION:Die gemeinsame Mission von NASA\, ESA und der italienischen Rau
+ mfahrtagentur startet zur Erforschung des Saturnsystems. Der Orbiter errei
+ cht Saturn 2004 und transportiert die Landeeinheit Huygens zum Mond Titan.
+ \n\nOriginaldatum: 1997-10-15\n\nQuellen:\nhttps://www.jpl.nasa.gov/missio
+ ns/cassini-huygens/
 CATEGORIES:raumfahrt,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
