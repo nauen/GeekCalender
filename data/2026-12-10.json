@@ -1,0 +1,44 @@
+[
+  {
+    "id": "iphone-first-announcement",
+    "date": "2007-01-09",
+    "category": "technik",
+    "type": "meilenstein",
+    "title": "Apple stellt das erste iPhone vor",
+    "description": "Steve Jobs präsentiert ein Mobiltelefon, das einen Musikplayer und einen Webbrowser mit einer fingerbedienbaren Multitouch-Oberfläche verbindet. Die Vorstellung geht dem Verkaufsstart im Juni voraus.",
+    "sources": [
+      "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-10T07:13:02Z",
+    "sequence": 0
+  },
+  {
+    "id": "go-1-20-release",
+    "date": "2023-02-01",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Go 1.20 erscheint",
+    "description": "Die Version bringt eine Vorschau auf profilgesteuerte Compileroptimierung (PGO) sowie die Möglichkeit, die Testabdeckung ganzer Programme zu erfassen.",
+    "sources": [
+      "https://go.dev/blog/go1.20"
+    ],
+    "recurring": true,
+    "updated": "2026-12-10T07:13:02Z",
+    "sequence": 0
+  },
+  {
+    "id": "cassini-huygens-launch",
+    "date": "1997-10-15",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Cassini-Huygens startet zum Saturn",
+    "description": "Die gemeinsame Mission von NASA, ESA und der italienischen Raumfahrtagentur startet zur Erforschung des Saturnsystems. Der Orbiter erreicht Saturn 2004 und transportiert die Landeeinheit Huygens zum Mond Titan.",
+    "sources": [
+      "https://www.jpl.nasa.gov/missions/cassini-huygens/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-10T07:13:02Z",
+    "sequence": 0
+  }
+]
