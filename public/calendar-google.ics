@@ -2834,6 +2834,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-3-model-b-launch-2028@nauen.github.io
+DTSTAMP:20261212T072529Z
+LAST-MODIFIED:20261212T072529Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280229
+DTEND;VALUE=DATE:20280301
+SUMMARY:🔌 Raspberry Pi 3 Model B erscheint (2016)
+DESCRIPTION:Der Einplatinencomputer bringt einen 64-Bit-ARM-Prozessor mit v
+ ier Cortex-A53-Kernen und 1\,2 GHz sowie integriertes WLAN und Bluetooth 4
+ .1 mit. Der Einführungspreis beträgt 35 US-Dollar.\n\nOriginaldatum: 201
+ 6-02-29\n\nQuellen:\nhttps://www.raspberrypi.com/news/raspberry-pi-3-on-sa
+ le/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:raspberry-pi-original-launch-2028@nauen.github.io
 DTSTAMP:20261207T074346Z
 LAST-MODIFIED:20261207T074346Z
@@ -10556,6 +10573,54 @@ DESCRIPTION:Discovery transportiert unter anderem Instrumente zur Erforschu
  ng der Erdatmosphäre.\n\nOriginaldatum: 1997-08-07\n\nQuellen:\nhttps://e
  n.wikipedia.org/wiki/August_7
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-21-release-2026@nauen.github.io
+DTSTAMP:20261212T072529Z
+LAST-MODIFIED:20261212T072529Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:💻 Go 1.21 erscheint (2023)
+DESCRIPTION:Die Programmiersprache erhält strukturierte Protokollierung ü
+ ber log/slog\, neue Standardbibliotheken für Slices und Maps sowie regul
+ äre Unterstützung für profilgesteuerte Compileroptimierung (PGO).\n\nOr
+ iginaldatum: 2023-08-08\n\nQuellen:\nhttps://go.dev/blog/go1.21
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-21-release-2027@nauen.github.io
+DTSTAMP:20261212T072529Z
+LAST-MODIFIED:20261212T072529Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:💻 Go 1.21 erscheint (2023)
+DESCRIPTION:Die Programmiersprache erhält strukturierte Protokollierung ü
+ ber log/slog\, neue Standardbibliotheken für Slices und Maps sowie regul
+ äre Unterstützung für profilgesteuerte Compileroptimierung (PGO).\n\nOr
+ iginaldatum: 2023-08-08\n\nQuellen:\nhttps://go.dev/blog/go1.21
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-21-release-2028@nauen.github.io
+DTSTAMP:20261212T072529Z
+LAST-MODIFIED:20261212T072529Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280808
+DTEND;VALUE=DATE:20280809
+SUMMARY:💻 Go 1.21 erscheint (2023)
+DESCRIPTION:Die Programmiersprache erhält strukturierte Protokollierung ü
+ ber log/slog\, neue Standardbibliotheken für Slices und Maps sowie regul
+ äre Unterstützung für profilgesteuerte Compileroptimierung (PGO).\n\nOr
+ iginaldatum: 2023-08-08\n\nQuellen:\nhttps://go.dev/blog/go1.21
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
