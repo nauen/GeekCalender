@@ -1,0 +1,30 @@
+[
+  {
+    "id": "raspberry-pi-3-model-b-launch",
+    "date": "2016-02-29",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi 3 Model B erscheint",
+    "description": "Der Einplatinencomputer bringt einen 64-Bit-ARM-Prozessor mit vier Cortex-A53-Kernen und 1,2 GHz sowie integriertes WLAN und Bluetooth 4.1 mit. Der Einführungspreis beträgt 35 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-3-on-sale/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-12T07:25:29Z",
+    "sequence": 0
+  },
+  {
+    "id": "go-1-21-release",
+    "date": "2023-08-08",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Go 1.21 erscheint",
+    "description": "Die Programmiersprache erhält strukturierte Protokollierung über log/slog, neue Standardbibliotheken für Slices und Maps sowie reguläre Unterstützung für profilgesteuerte Compileroptimierung (PGO).",
+    "sources": [
+      "https://go.dev/blog/go1.21"
+    ],
+    "recurring": true,
+    "updated": "2026-12-12T07:25:29Z",
+    "sequence": 0
+  }
+]
