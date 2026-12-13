@@ -1,0 +1,44 @@
+[
+  {
+    "id": "go-1-22-release",
+    "date": "2024-02-06",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Go 1.22 ändert Schleifenvariablen",
+    "description": "Schleifenvariablen erhalten pro Iteration eine eigene Bindung, wodurch typische Fehler mit Closures vermieden werden. Zudem unterstützt range nun Ganzzahlen.",
+    "sources": [
+      "https://go.dev/blog/go1.22"
+    ],
+    "recurring": true,
+    "updated": "2026-12-13T07:32:10Z",
+    "sequence": 0
+  },
+  {
+    "id": "go-1-23-release",
+    "date": "2024-08-13",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Go 1.23 führt Iteratorfunktionen ein",
+    "description": "For-range-Schleifen können nun benutzerdefinierte Iteratorfunktionen durchlaufen. Die Standardbibliothek ergänzt dazu das Paket iter und neue Funktionen für slices und maps.",
+    "sources": [
+      "https://go.dev/blog/go1.23"
+    ],
+    "recurring": true,
+    "updated": "2026-12-13T07:32:10Z",
+    "sequence": 0
+  },
+  {
+    "id": "python-310-release",
+    "date": "2021-10-04",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Python 3.10 führt strukturelles Pattern Matching ein",
+    "description": "Mit match und case lassen sich Datenstrukturen anhand von Mustern untersuchen und zerlegen. Typannotationen unterstützen außerdem die Schreibweise X | Y für Union-Typen.",
+    "sources": [
+      "https://www.python.org/downloads/release/python-3100/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-13T07:32:10Z",
+    "sequence": 0
+  }
+]
