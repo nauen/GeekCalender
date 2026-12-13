@@ -632,6 +632,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:go-1-22-release@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Go 1.22 ändert Schleifenvariablen (2024)
+DESCRIPTION:Schleifenvariablen erhalten pro Iteration eine eigene Bindung\,
+  wodurch typische Fehler mit Closures vermieden werden. Zudem unterstützt
+  range nun Ganzzahlen.\n\nOriginaldatum: 2024-02-06\n\nQuellen:\nhttps://g
+ o.dev/blog/go1.22
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1959-02-06@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3912,6 +3929,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:go-1-23-release@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Go 1.23 führt Iteratorfunktionen ein (2024)
+DESCRIPTION:For-range-Schleifen können nun benutzerdefinierte Iteratorfunk
+ tionen durchlaufen. Die Standardbibliothek ergänzt dazu das Paket iter un
+ d neue Funktionen für slices und maps.\n\nOriginaldatum: 2024-08-13\n\nQu
+ ellen:\nhttps://go.dev/blog/go1.23
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1898-08-13@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4795,6 +4829,23 @@ DESCRIPTION:Disneys Fernsehformat verbindet Zeichentrick\, Musik und Geschi
  chten für ein junges Publikum.\n\nOriginaldatum: 1955-10-03\n\nQuellen:\n
  https://en.wikipedia.org/wiki/The_Mickey_Mouse_Club
 CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-310-release@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20211004
+DTEND;VALUE=DATE:20211005
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Python 3.10 führt strukturelles Pattern Matching ein (2021)
+DESCRIPTION:Mit match und case lassen sich Datenstrukturen anhand von Muste
+ rn untersuchen und zerlegen. Typannotationen unterstützen außerdem die S
+ chreibweise X | Y für Union-Typen.\n\nOriginaldatum: 2021-10-04\n\nQuelle
+ n:\nhttps://www.python.org/downloads/release/python-3100/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

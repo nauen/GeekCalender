@@ -1768,6 +1768,54 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:go-1-22-release-2026@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+SUMMARY:💻 Go 1.22 ändert Schleifenvariablen (2024)
+DESCRIPTION:Schleifenvariablen erhalten pro Iteration eine eigene Bindung\,
+  wodurch typische Fehler mit Closures vermieden werden. Zudem unterstützt
+  range nun Ganzzahlen.\n\nOriginaldatum: 2024-02-06\n\nQuellen:\nhttps://g
+ o.dev/blog/go1.22
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-22-release-2027@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:💻 Go 1.22 ändert Schleifenvariablen (2024)
+DESCRIPTION:Schleifenvariablen erhalten pro Iteration eine eigene Bindung\,
+  wodurch typische Fehler mit Closures vermieden werden. Zudem unterstützt
+  range nun Ganzzahlen.\n\nOriginaldatum: 2024-02-06\n\nQuellen:\nhttps://g
+ o.dev/blog/go1.22
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-22-release-2028@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280206
+DTEND;VALUE=DATE:20280207
+SUMMARY:💻 Go 1.22 ändert Schleifenvariablen (2024)
+DESCRIPTION:Schleifenvariablen erhalten pro Iteration eine eigene Bindung\,
+  wodurch typische Fehler mit Closures vermieden werden. Zudem unterstützt
+  range nun Ganzzahlen.\n\nOriginaldatum: 2024-02-06\n\nQuellen:\nhttps://g
+ o.dev/blog/go1.22
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1959-02-06-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -10901,6 +10949,54 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:go-1-23-release-2026@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:💻 Go 1.23 führt Iteratorfunktionen ein (2024)
+DESCRIPTION:For-range-Schleifen können nun benutzerdefinierte Iteratorfunk
+ tionen durchlaufen. Die Standardbibliothek ergänzt dazu das Paket iter un
+ d neue Funktionen für slices und maps.\n\nOriginaldatum: 2024-08-13\n\nQu
+ ellen:\nhttps://go.dev/blog/go1.23
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-23-release-2027@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:💻 Go 1.23 führt Iteratorfunktionen ein (2024)
+DESCRIPTION:For-range-Schleifen können nun benutzerdefinierte Iteratorfunk
+ tionen durchlaufen. Die Standardbibliothek ergänzt dazu das Paket iter un
+ d neue Funktionen für slices und maps.\n\nOriginaldatum: 2024-08-13\n\nQu
+ ellen:\nhttps://go.dev/blog/go1.23
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-23-release-2028@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:💻 Go 1.23 führt Iteratorfunktionen ein (2024)
+DESCRIPTION:For-range-Schleifen können nun benutzerdefinierte Iteratorfunk
+ tionen durchlaufen. Die Standardbibliothek ergänzt dazu das Paket iter un
+ d neue Funktionen für slices und maps.\n\nOriginaldatum: 2024-08-13\n\nQu
+ ellen:\nhttps://go.dev/blog/go1.23
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1898-08-13-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -13393,6 +13489,54 @@ DESCRIPTION:Disneys Fernsehformat verbindet Zeichentrick\, Musik und Geschi
  chten für ein junges Publikum.\n\nOriginaldatum: 1955-10-03\n\nQuellen:\n
  https://en.wikipedia.org/wiki/The_Mickey_Mouse_Club
 CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-310-release-2026@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:💻 Python 3.10 führt strukturelles Pattern Matching ein (2021)
+DESCRIPTION:Mit match und case lassen sich Datenstrukturen anhand von Muste
+ rn untersuchen und zerlegen. Typannotationen unterstützen außerdem die S
+ chreibweise X | Y für Union-Typen.\n\nOriginaldatum: 2021-10-04\n\nQuelle
+ n:\nhttps://www.python.org/downloads/release/python-3100/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-310-release-2027@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:💻 Python 3.10 führt strukturelles Pattern Matching ein (2021)
+DESCRIPTION:Mit match und case lassen sich Datenstrukturen anhand von Muste
+ rn untersuchen und zerlegen. Typannotationen unterstützen außerdem die S
+ chreibweise X | Y für Union-Typen.\n\nOriginaldatum: 2021-10-04\n\nQuelle
+ n:\nhttps://www.python.org/downloads/release/python-3100/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-310-release-2028@nauen.github.io
+DTSTAMP:20261213T073210Z
+LAST-MODIFIED:20261213T073210Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281004
+DTEND;VALUE=DATE:20281005
+SUMMARY:💻 Python 3.10 führt strukturelles Pattern Matching ein (2021)
+DESCRIPTION:Mit match und case lassen sich Datenstrukturen anhand von Muste
+ rn untersuchen und zerlegen. Typannotationen unterstützen außerdem die S
+ chreibweise X | Y für Union-Typen.\n\nOriginaldatum: 2021-10-04\n\nQuelle
+ n:\nhttps://www.python.org/downloads/release/python-3100/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
