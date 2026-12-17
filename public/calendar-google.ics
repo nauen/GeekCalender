@@ -2044,6 +2044,54 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:go-1-24-release-2026@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:💻 Go 1.24 erscheint (2025)
+DESCRIPTION:Go unterstützt generische Typaliase vollständig. Eine neue Ma
+ p-Implementierung auf Basis von Swiss Tables und weitere Laufzeitoptimieru
+ ngen reduzieren den Rechenaufwand in repräsentativen Benchmarks.\n\nOrigi
+ naldatum: 2025-02-11\n\nQuellen:\nhttps://go.dev/blog/go1.24
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-24-release-2027@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:💻 Go 1.24 erscheint (2025)
+DESCRIPTION:Go unterstützt generische Typaliase vollständig. Eine neue Ma
+ p-Implementierung auf Basis von Swiss Tables und weitere Laufzeitoptimieru
+ ngen reduzieren den Rechenaufwand in repräsentativen Benchmarks.\n\nOrigi
+ naldatum: 2025-02-11\n\nQuellen:\nhttps://go.dev/blog/go1.24
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-24-release-2028@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280211
+DTEND;VALUE=DATE:20280212
+SUMMARY:💻 Go 1.24 erscheint (2025)
+DESCRIPTION:Go unterstützt generische Typaliase vollständig. Eine neue Ma
+ p-Implementierung auf Basis von Swiss Tables und weitere Laufzeitoptimieru
+ ngen reduzieren den Rechenaufwand in repräsentativen Benchmarks.\n\nOrigi
+ naldatum: 2025-02-11\n\nQuellen:\nhttps://go.dev/blog/go1.24
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1938-02-11-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4145,6 +4193,54 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:zelda-wind-waker-us-release-2026@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:🎮 The Legend of Zelda: The Wind Waker erscheint in den USA (2003
+ )
+DESCRIPTION:Nintendo veröffentlicht das Abenteuer für GameCube\, in dem L
+ ink eine von Inseln geprägte Welt erkundet.\n\nOriginaldatum: 2003-03-24\
+ n\nQuellen:\nhttps://www.nintendo.com/us/explore/characters/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-wind-waker-us-release-2027@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:🎮 The Legend of Zelda: The Wind Waker erscheint in den USA (2003
+ )
+DESCRIPTION:Nintendo veröffentlicht das Abenteuer für GameCube\, in dem L
+ ink eine von Inseln geprägte Welt erkundet.\n\nOriginaldatum: 2003-03-24\
+ n\nQuellen:\nhttps://www.nintendo.com/us/explore/characters/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-wind-waker-us-release-2028@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280324
+DTEND;VALUE=DATE:20280325
+SUMMARY:🎮 The Legend of Zelda: The Wind Waker erscheint in den USA (2003
+ )
+DESCRIPTION:Nintendo veröffentlicht das Abenteuer für GameCube\, in dem L
+ ink eine von Inseln geprägte Welt erkundet.\n\nOriginaldatum: 2003-03-24\
+ n\nQuellen:\nhttps://www.nintendo.com/us/explore/characters/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1979-03-25-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5188,6 +5284,57 @@ DESCRIPTION:Das Transit-Programm erprobt die Positionsbestimmung mithilfe v
  on Satellitensignalen.\n\nOriginaldatum: 1960-04-13\n\nQuellen:\nhttps://e
  n.wikipedia.org/wiki/April_13
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-link-to-the-past-us-release-2026@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:🎮 The Legend of Zelda: A Link to the Past erscheint in den USA (
+ 1992)
+DESCRIPTION:Das Fantasy-Abenteuer für das Super Nintendo Entertainment Sys
+ tem führt Link durch Hyrule und eine parallele Schattenwelt.\n\nOriginald
+ atum: 1992-04-13\n\nQuellen:\nhttps://www.nintendo.com/us/explore/characte
+ rs/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-link-to-the-past-us-release-2027@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:🎮 The Legend of Zelda: A Link to the Past erscheint in den USA (
+ 1992)
+DESCRIPTION:Das Fantasy-Abenteuer für das Super Nintendo Entertainment Sys
+ tem führt Link durch Hyrule und eine parallele Schattenwelt.\n\nOriginald
+ atum: 1992-04-13\n\nQuellen:\nhttps://www.nintendo.com/us/explore/characte
+ rs/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-link-to-the-past-us-release-2028@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:🎮 The Legend of Zelda: A Link to the Past erscheint in den USA (
+ 1992)
+DESCRIPTION:Das Fantasy-Abenteuer für das Super Nintendo Entertainment Sys
+ tem führt Link durch Hyrule und eine parallele Schattenwelt.\n\nOriginald
+ atum: 1992-04-13\n\nQuellen:\nhttps://www.nintendo.com/us/explore/characte
+ rs/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -10580,6 +10727,57 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:zelda-links-awakening-us-release-2026@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:🎮 The Legend of Zelda: Link’s Awakening erscheint in den USA (
+ 1993)
+DESCRIPTION:Nintendo veröffentlicht das Abenteuer für den Game Boy. Link 
+ erlebt eine eigenständige Geschichte auf der Insel Cocolint.\n\nOriginald
+ atum: 1993-08-06\n\nQuellen:\nhttps://www.nintendo.com/us/explore/characte
+ rs/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-links-awakening-us-release-2027@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:🎮 The Legend of Zelda: Link’s Awakening erscheint in den USA (
+ 1993)
+DESCRIPTION:Nintendo veröffentlicht das Abenteuer für den Game Boy. Link 
+ erlebt eine eigenständige Geschichte auf der Insel Cocolint.\n\nOriginald
+ atum: 1993-08-06\n\nQuellen:\nhttps://www.nintendo.com/us/explore/characte
+ rs/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-links-awakening-us-release-2028@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280806
+DTEND;VALUE=DATE:20280807
+SUMMARY:🎮 The Legend of Zelda: Link’s Awakening erscheint in den USA (
+ 1993)
+DESCRIPTION:Nintendo veröffentlicht das Abenteuer für den Game Boy. Link 
+ erlebt eine eigenständige Geschichte auf der Insel Cocolint.\n\nOriginald
+ atum: 1993-08-06\n\nQuellen:\nhttps://www.nintendo.com/us/explore/characte
+ rs/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1997-08-07-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -15089,6 +15287,57 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-400-release-2026@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:🔌 Raspberry Pi 400 erscheint (2020)
+DESCRIPTION:Raspberry Pi integriert einen Rechner mit 4 GB Arbeitsspeicher 
+ in eine kompakte Tastatur. Das an Heimcomputer der 1980er-Jahre angelehnte
+  Gerät kostet zur Einführung 70 US-Dollar.\n\nOriginaldatum: 2020-11-02\
+ n\nQuellen:\nhttps://www.raspberrypi.com/news/raspberry-pi-400-the-70-desk
+ top-pc/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-400-release-2027@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:🔌 Raspberry Pi 400 erscheint (2020)
+DESCRIPTION:Raspberry Pi integriert einen Rechner mit 4 GB Arbeitsspeicher 
+ in eine kompakte Tastatur. Das an Heimcomputer der 1980er-Jahre angelehnte
+  Gerät kostet zur Einführung 70 US-Dollar.\n\nOriginaldatum: 2020-11-02\
+ n\nQuellen:\nhttps://www.raspberrypi.com/news/raspberry-pi-400-the-70-desk
+ top-pc/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-400-release-2028@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+SUMMARY:🔌 Raspberry Pi 400 erscheint (2020)
+DESCRIPTION:Raspberry Pi integriert einen Rechner mit 4 GB Arbeitsspeicher 
+ in eine kompakte Tastatur. Das an Heimcomputer der 1980er-Jahre angelehnte
+  Gerät kostet zur Einführung 70 US-Dollar.\n\nOriginaldatum: 2020-11-02\
+ n\nQuellen:\nhttps://www.raspberrypi.com/news/raspberry-pi-400-the-70-desk
+ top-pc/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1957-11-03-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -16126,6 +16375,57 @@ DESCRIPTION:Die Folge An Unearthly Child eröffnet die Abenteuer des zeitre
  isenden Doctors.\n\nOriginaldatum: 1963-11-23\n\nQuellen:\nhttps://en.wiki
  pedia.org/wiki/November_23
 CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-ocarina-of-time-us-release-2026@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:🎮 The Legend of Zelda: Ocarina of Time erscheint in den USA (199
+ 8)
+DESCRIPTION:Nintendo veröffentlicht das Fantasy-Abenteuer für Nintendo 64
+  in den USA. Link erkundet Hyrule in einer dreidimensionalen Spielwelt.\n\
+ nOriginaldatum: 1998-11-23\n\nQuellen:\nhttps://www.nintendo.com/us/explor
+ e/characters/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-ocarina-of-time-us-release-2027@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:🎮 The Legend of Zelda: Ocarina of Time erscheint in den USA (199
+ 8)
+DESCRIPTION:Nintendo veröffentlicht das Fantasy-Abenteuer für Nintendo 64
+  in den USA. Link erkundet Hyrule in einer dreidimensionalen Spielwelt.\n\
+ nOriginaldatum: 1998-11-23\n\nQuellen:\nhttps://www.nintendo.com/us/explor
+ e/characters/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-ocarina-of-time-us-release-2028@nauen.github.io
+DTSTAMP:20261217T072219Z
+LAST-MODIFIED:20261217T072219Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281123
+DTEND;VALUE=DATE:20281124
+SUMMARY:🎮 The Legend of Zelda: Ocarina of Time erscheint in den USA (199
+ 8)
+DESCRIPTION:Nintendo veröffentlicht das Fantasy-Abenteuer für Nintendo 64
+  in den USA. Link erkundet Hyrule in einer dreidimensionalen Spielwelt.\n\
+ nOriginaldatum: 1998-11-23\n\nQuellen:\nhttps://www.nintendo.com/us/explor
+ e/characters/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
