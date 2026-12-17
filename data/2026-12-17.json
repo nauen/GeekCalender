@@ -1,0 +1,86 @@
+[
+  {
+    "id": "go-1-24-release",
+    "date": "2025-02-11",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Go 1.24 erscheint",
+    "description": "Go unterstützt generische Typaliase vollständig. Eine neue Map-Implementierung auf Basis von Swiss Tables und weitere Laufzeitoptimierungen reduzieren den Rechenaufwand in repräsentativen Benchmarks.",
+    "sources": [
+      "https://go.dev/blog/go1.24"
+    ],
+    "recurring": true,
+    "updated": "2026-12-17T07:22:19Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-400-release",
+    "date": "2020-11-02",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi 400 erscheint",
+    "description": "Raspberry Pi integriert einen Rechner mit 4 GB Arbeitsspeicher in eine kompakte Tastatur. Das an Heimcomputer der 1980er-Jahre angelehnte Gerät kostet zur Einführung 70 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-400-the-70-desktop-pc/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-17T07:22:19Z",
+    "sequence": 0
+  },
+  {
+    "id": "zelda-ocarina-of-time-us-release",
+    "date": "1998-11-23",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Legend of Zelda: Ocarina of Time erscheint in den USA",
+    "description": "Nintendo veröffentlicht das Fantasy-Abenteuer für Nintendo 64 in den USA. Link erkundet Hyrule in einer dreidimensionalen Spielwelt.",
+    "sources": [
+      "https://www.nintendo.com/us/explore/characters/zelda/history/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-17T07:22:19Z",
+    "sequence": 0
+  },
+  {
+    "id": "zelda-link-to-the-past-us-release",
+    "date": "1992-04-13",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Legend of Zelda: A Link to the Past erscheint in den USA",
+    "description": "Das Fantasy-Abenteuer für das Super Nintendo Entertainment System führt Link durch Hyrule und eine parallele Schattenwelt.",
+    "sources": [
+      "https://www.nintendo.com/us/explore/characters/zelda/history/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-17T07:22:19Z",
+    "sequence": 0
+  },
+  {
+    "id": "zelda-wind-waker-us-release",
+    "date": "2003-03-24",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Legend of Zelda: The Wind Waker erscheint in den USA",
+    "description": "Nintendo veröffentlicht das Abenteuer für GameCube, in dem Link eine von Inseln geprägte Welt erkundet.",
+    "sources": [
+      "https://www.nintendo.com/us/explore/characters/zelda/history/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-17T07:22:19Z",
+    "sequence": 0
+  },
+  {
+    "id": "zelda-links-awakening-us-release",
+    "date": "1993-08-06",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Legend of Zelda: Link’s Awakening erscheint in den USA",
+    "description": "Nintendo veröffentlicht das Abenteuer für den Game Boy. Link erlebt eine eigenständige Geschichte auf der Insel Cocolint.",
+    "sources": [
+      "https://www.nintendo.com/us/explore/characters/zelda/history/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-17T07:22:19Z",
+    "sequence": 0
+  }
+]
