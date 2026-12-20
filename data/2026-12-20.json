@@ -1,0 +1,30 @@
+[
+  {
+    "id": "go-1-25-release",
+    "date": "2025-08-12",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Go 1.25 erscheint",
+    "description": "Go 1.25 verbessert Compiler, Laufzeit und Standardbibliothek. Ein neuer Garbage Collector und das Paket encoding/json/v2 sind experimentell verfügbar und müssen ausdrücklich aktiviert werden.",
+    "sources": [
+      "https://go.dev/blog/go1.25"
+    ],
+    "recurring": true,
+    "updated": "2026-12-20T07:27:24Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-500-release",
+    "date": "2024-12-09",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi 500 erscheint",
+    "description": "Der Tastaturcomputer verbindet die Plattform des Raspberry Pi 5 mit einem Quad-Core-Arm-Cortex-A76-Prozessor, 8 GB Arbeitsspeicher und einem 40-poligen GPIO-Anschluss. Gleichzeitig erscheint der offizielle Raspberry Pi Monitor.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-500-and-raspberry-pi-monitor-on-sale-now/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-20T07:27:24Z",
+    "sequence": 0
+  }
+]
