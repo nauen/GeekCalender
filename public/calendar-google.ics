@@ -11102,6 +11102,54 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:go-1-25-release-2026@nauen.github.io
+DTSTAMP:20261220T072724Z
+LAST-MODIFIED:20261220T072724Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:💻 Go 1.25 erscheint (2025)
+DESCRIPTION:Go 1.25 verbessert Compiler\, Laufzeit und Standardbibliothek. 
+ Ein neuer Garbage Collector und das Paket encoding/json/v2 sind experiment
+ ell verfügbar und müssen ausdrücklich aktiviert werden.\n\nOriginaldatu
+ m: 2025-08-12\n\nQuellen:\nhttps://go.dev/blog/go1.25
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-25-release-2027@nauen.github.io
+DTSTAMP:20261220T072724Z
+LAST-MODIFIED:20261220T072724Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:💻 Go 1.25 erscheint (2025)
+DESCRIPTION:Go 1.25 verbessert Compiler\, Laufzeit und Standardbibliothek. 
+ Ein neuer Garbage Collector und das Paket encoding/json/v2 sind experiment
+ ell verfügbar und müssen ausdrücklich aktiviert werden.\n\nOriginaldatu
+ m: 2025-08-12\n\nQuellen:\nhttps://go.dev/blog/go1.25
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:go-1-25-release-2028@nauen.github.io
+DTSTAMP:20261220T072724Z
+LAST-MODIFIED:20261220T072724Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280812
+DTEND;VALUE=DATE:20280813
+SUMMARY:💻 Go 1.25 erscheint (2025)
+DESCRIPTION:Go 1.25 verbessert Compiler\, Laufzeit und Standardbibliothek. 
+ Ein neuer Garbage Collector und das Paket encoding/json/v2 sind experiment
+ ell verfügbar und müssen ausdrücklich aktiviert werden.\n\nOriginaldatu
+ m: 2025-08-12\n\nQuellen:\nhttps://go.dev/blog/go1.25
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1981-08-12-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -17344,6 +17392,57 @@ DESCRIPTION:Douglas Engelbart demonstriert wegweisende Konzepte der interak
  tiven Computerbedienung.\n\nOriginaldatum: 1968-12-09\n\nQuellen:\nhttps:/
  /computerhistory.org/sri-mouse-mn052024/
 CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-500-release-2026@nauen.github.io
+DTSTAMP:20261220T072724Z
+LAST-MODIFIED:20261220T072724Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:🔌 Raspberry Pi 500 erscheint (2024)
+DESCRIPTION:Der Tastaturcomputer verbindet die Plattform des Raspberry Pi 5
+  mit einem Quad-Core-Arm-Cortex-A76-Prozessor\, 8 GB Arbeitsspeicher und e
+ inem 40-poligen GPIO-Anschluss. Gleichzeitig erscheint der offizielle Rasp
+ berry Pi Monitor.\n\nOriginaldatum: 2024-12-09\n\nQuellen:\nhttps://www.ra
+ spberrypi.com/news/raspberry-pi-500-and-raspberry-pi-monitor-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-500-release-2027@nauen.github.io
+DTSTAMP:20261220T072724Z
+LAST-MODIFIED:20261220T072724Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:🔌 Raspberry Pi 500 erscheint (2024)
+DESCRIPTION:Der Tastaturcomputer verbindet die Plattform des Raspberry Pi 5
+  mit einem Quad-Core-Arm-Cortex-A76-Prozessor\, 8 GB Arbeitsspeicher und e
+ inem 40-poligen GPIO-Anschluss. Gleichzeitig erscheint der offizielle Rasp
+ berry Pi Monitor.\n\nOriginaldatum: 2024-12-09\n\nQuellen:\nhttps://www.ra
+ spberrypi.com/news/raspberry-pi-500-and-raspberry-pi-monitor-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-500-release-2028@nauen.github.io
+DTSTAMP:20261220T072724Z
+LAST-MODIFIED:20261220T072724Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281209
+DTEND;VALUE=DATE:20281210
+SUMMARY:🔌 Raspberry Pi 500 erscheint (2024)
+DESCRIPTION:Der Tastaturcomputer verbindet die Plattform des Raspberry Pi 5
+  mit einem Quad-Core-Arm-Cortex-A76-Prozessor\, 8 GB Arbeitsspeicher und e
+ inem 40-poligen GPIO-Anschluss. Gleichzeitig erscheint der offizielle Rasp
+ berry Pi Monitor.\n\nOriginaldatum: 2024-12-09\n\nQuellen:\nhttps://www.ra
+ spberrypi.com/news/raspberry-pi-500-and-raspberry-pi-monitor-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
