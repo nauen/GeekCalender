@@ -52,6 +52,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:tolkien-birth@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000103
+DTEND;VALUE=DATE:20000104
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von J. R. R. Tolkien (1892)
+DESCRIPTION:John Ronald Reuel Tolkien wird in Bloemfontein geboren. Der sp
+ ätere Philologe und Schriftsteller entwickelt mit Mittelerde\, seinen erf
+ undenen Sprachen und Werken wie dem Hobbit und dem Herrn der Ringe eine ei
+ nflussreiche Fantasy-Welt.\n\nOriginaldatum: 1892-01-03\n\nQuellen:\nhttps
+ ://www.tolkienestate.com/life/biography/
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1959-01-04@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1039,6 +1057,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-zero-w-launch@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170228
+DTEND;VALUE=DATE:20170301
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Zero W erscheint (2017)
+DESCRIPTION:Zum fünften Geburtstag des ursprünglichen Raspberry Pi ersche
+ int der Zero W. Der kompakte Einplatinencomputer ergänzt den Pi Zero um W
+ LAN und Bluetooth und kostet zur Einführung 10 US-Dollar.\n\nOriginaldatu
+ m: 2017-02-28\n\nQuellen:\nhttps://www.raspberrypi.com/news/raspberry-pi-z
+ ero-w-joins-family/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1860-02-29@nauen.github.io
 DTSTAMP:20261203T110000Z
 LAST-MODIFIED:20261203T110000Z
@@ -1491,6 +1527,24 @@ DESCRIPTION:Das Patent beschreibt Grundlagen der Erzeugung kohärenten Lich
  ts.\n\nOriginaldatum: 1960-03-22\n\nQuellen:\nhttps://en.wikipedia.org/wik
  i/March_22
 CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:half-life-alyx-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200323
+DTEND;VALUE=DATE:20200324
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Half-Life: Alyx erscheint (2020)
+DESCRIPTION:Valve veröffentlicht ein eigens für Virtual Reality entwickel
+ tes Spiel auf Basis der Source-2-Engine. Die Handlung liegt zwischen Half-
+ Life und Half-Life 2\; im Mittelpunkt steht Alyx Vance\, die Widerstand ge
+ gen die Combine leistet.\n\nOriginaldatum: 2020-03-23\n\nQuellen:\nhttps:/
+ /www.half-life.com/de/alyx
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2192,6 +2246,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:star-wars-jedi-survivor-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230428
+DTEND;VALUE=DATE:20230429
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Star Wars Jedi: Survivor erscheint (2023)
+DESCRIPTION:Das Action-Abenteuer setzt die Geschichte des Jedi Cal Kestis f
+ ünf Jahre nach Jedi: Fallen Order fort. Zum Start erscheint es für PC\, 
+ PlayStation 5 und Xbox Series X/S.\n\nOriginaldatum: 2023-04-28\n\nQuellen
+ :\nhttps://www.starwars.com/news/star-wars-jedi-survivor-is-here
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1953-04-29@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2417,6 +2488,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:zelda-tears-of-the-kingdom-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230512
+DTEND;VALUE=DATE:20230513
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 The Legend of Zelda: Tears of the Kingdom erscheint (2023)
+DESCRIPTION:Nintendo veröffentlicht das Abenteuer für die Nintendo Switch
+ . Neue Fähigkeiten erlauben Link unter anderem\, Gegenstände zu verbinde
+ n\, Fahrzeuge zu konstruieren und die Bewegung von Objekten zeitlich umzuk
+ ehren.\n\nOriginaldatum: 2023-05-12\n\nQuellen:\nhttps://www.nintendo.com/
+ us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1861-05-13@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2578,6 +2667,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:star-wars-empire-strikes-back-us-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000521
+DTEND;VALUE=DATE:20000522
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Das Imperium schlägt zurück kommt in die US-Kinos (1980)
+DESCRIPTION:Der zweite veröffentlichte Star-Wars-Kinofilm\, heute als Epis
+ ode V bekannt\, startet mit 70-mm-Vorführungen in 41 Kinos in 16 Städten
+ . Er erweitert die Geschichte um Yoda und Lukes Ausbildung auf Dagobah.\n\
+ nOriginaldatum: 1980-05-21\n\nQuellen:\nhttps://www.starwars.com/empire-40
+ th
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2012-05-22@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2734,6 +2841,23 @@ DESCRIPTION:Das Uhrwerk des Londoner Parlamentsgebäudes beginnt zu laufen\
  ; Big Ben bezeichnet eigentlich die große Glocke.\n\nOriginaldatum: 1859-
  05-31\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Big_Ben
 CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:half-life-2-episode-one-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20060601
+DTEND;VALUE=DATE:20060602
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Half-Life 2: Episode One erscheint (2006)
+DESCRIPTION:Valve setzt die Handlung von Half-Life 2 in einer eigenständig
+ en Episode mit der Source-Engine fort. Gordon Freeman und Alyx Vance versu
+ chen\, aus der vom Zusammenbruch bedrohten City 17 zu entkommen.\n\nOrigin
+ aldatum: 2006-06-01\n\nQuellen:\nhttps://www.half-life.com/de/episode1
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3593,6 +3717,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:pikmin-4-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Pikmin 4 erscheint (2023)
+DESCRIPTION:Nintendo veröffentlicht das Strategiespiel für die Nintendo S
+ witch. Kleine pflanzenartige Wesen helfen bei der Erkundung eines fremden 
+ Planeten\, beim Sammeln von Ressourcen und bei der Rettung gestrandeter Ra
+ umfahrer.\n\nOriginaldatum: 2023-07-21\n\nQuellen:\nhttps://www.nintendo.c
+ om/us/whatsnew/an-unbe-leaf-able-mission-awaits-in-pikmin-4-available-now/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2019-07-22@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4081,6 +4223,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:star-wars-clone-wars-film-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20080815
+DTEND;VALUE=DATE:20080816
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Wars: The Clone Wars kommt ins Kino (2008)
+DESCRIPTION:Der Animationsfilm begleitet Anakin Skywalker und seine neue Pa
+ dawan-Schülerin Ahsoka Tano bei einer Rettungsmission während der Klonkr
+ iege. Sie sollen den entführten Sohn von Jabba dem Hutten befreien.\n\nOr
+ iginaldatum: 2008-08-15\n\nQuellen:\nhttps://www.starwars.com/films/star-w
+ ars-the-clone-wars
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1960-08-16@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4365,6 +4525,24 @@ DESCRIPTION:Ein Automat in New York ermöglicht Bargeldabhebungen ohne Bank
  schalter.\n\nOriginaldatum: 1969-09-02\n\nQuellen:\nhttps://en.wikipedia.o
  rg/wiki/Automated_teller_machine
 CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tolkien-death@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000902
+DTEND;VALUE=DATE:20000903
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Todestag von J. R. R. Tolkien (1973)
+DESCRIPTION:Der Autor des Hobbit und des Herrn der Ringe stirbt im Alter vo
+ n 81 Jahren. Sein umfangreiches mythologisches Werk über Mittelerde bleib
+ t teilweise unvollendet\, darunter die endgültige Ausarbeitung des Silmar
+ illion.\n\nOriginaldatum: 1973-09-02\n\nQuellen:\nhttps://www.tolkienestat
+ e.com/life/biography/
+CATEGORIES:fantasy,todestag
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4768,6 +4946,24 @@ DESCRIPTION:Die Abhandlung Zur Elektrodynamik bewegter Körper verändert d
  as Verständnis von Raum und Zeit.\n\nOriginaldatum: 1905-09-26\n\nQuellen
  :\nhttps://en.wikipedia.org/wiki/September_26
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zelda-echoes-of-wisdom-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 The Legend of Zelda: Echoes of Wisdom erscheint (2024)
+DESCRIPTION:In diesem Nintendo-Switch-Abenteuer übernimmt Prinzessin Zelda
+  die Hauptrolle. Mit ihrem Begleiter Tri kann sie Abbilder von Gegenständ
+ en und Gegnern erschaffen und dadurch Rätsel auf unterschiedliche Weise l
+ ösen.\n\nOriginaldatum: 2024-09-26\n\nQuellen:\nhttps://www.nintendo.com/
+ us/store/products/the-legend-of-zelda-echoes-of-wisdom-switch/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5407,6 +5603,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-zero-2-w-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20211028
+DTEND;VALUE=DATE:20211029
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Zero 2 W erscheint (2021)
+DESCRIPTION:Raspberry Pi veröffentlicht den Nachfolger des Zero W mit vier
+  Arm Cortex-A53-Kernen bei 1 GHz und 512 MB Arbeitsspeicher. Der kompakte 
+ Rechner kombiniert den bisherigen Formfaktor mit höherer Rechenleistung u
+ nd kostet zur Einführung 15 US-Dollar.\n\nOriginaldatum: 2021-10-28\n\nQu
+ ellen:\nhttps://www.raspberrypi.com/news/new-raspberry-pi-zero-2-w-2/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1969-10-29@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5726,6 +5940,24 @@ DESCRIPTION:Eine Anzeige macht den frühen kommerziellen Mikroprozessor bek
  annt. Er verarbeitet Daten mit vier Bit.\n\nOriginaldatum: 1971-11-15\n\nQ
  uellen:\nhttps://www.computerhistory.org/tdih/november/15/
 CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:half-life-2-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20041116
+DTEND;VALUE=DATE:20041117
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Half-Life 2 erscheint (2004)
+DESCRIPTION:Valve veröffentlicht den Science-Fiction-Shooter mit der Sourc
+ e-Engine. Die physikalische Interaktion mit der Spielwelt wird zu einem ze
+ ntralen Bestandteil des Gameplays\, während Gordon Freeman und Alyx Vance
+  gegen die außerirdischen Combine kämpfen.\n\nOriginaldatum: 2004-11-16\
+ n\nQuellen:\nhttps://www.half-life.com/de/halflife2
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6379,6 +6611,24 @@ DESCRIPTION:Richard Walker entdeckt einen kleinen Saturnmond\, dessen ungew
  öhnliche gemeinsame Bahn mit Janus später geklärt wird.\n\nOriginaldatu
  m: 1966-12-18\n\nQuellen:\nhttps://en.wikipedia.org/wiki/December_18
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:star-wars-force-awakens-us-release@nauen.github.io
+DTSTAMP:20261224T073806Z
+LAST-MODIFIED:20261224T073806Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20151218
+DTEND;VALUE=DATE:20151219
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Wars: Das Erwachen der Macht startet in den USA (2015)
+DESCRIPTION:Episode VII eröffnet die dritte Star-Wars-Trilogie. Rund drei 
+ Jahrzehnte nach dem Untergang des zweiten Todessterns geraten Rey und Finn
+  in den Konflikt zwischen der Ersten Ordnung und dem Widerstand.\n\nOrigin
+ aldatum: 2015-12-18\n\nQuellen:\nhttps://www.starwars.com/films/star-wars-
+ episode-vii-the-force-awakens
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
