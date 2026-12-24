@@ -1,0 +1,198 @@
+[
+  {
+    "id": "tolkien-birth",
+    "date": "1892-01-03",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von J. R. R. Tolkien",
+    "description": "John Ronald Reuel Tolkien wird in Bloemfontein geboren. Der spätere Philologe und Schriftsteller entwickelt mit Mittelerde, seinen erfundenen Sprachen und Werken wie dem Hobbit und dem Herrn der Ringe eine einflussreiche Fantasy-Welt.",
+    "sources": [
+      "https://www.tolkienestate.com/life/biography/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-zero-w-launch",
+    "date": "2017-02-28",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Zero W erscheint",
+    "description": "Zum fünften Geburtstag des ursprünglichen Raspberry Pi erscheint der Zero W. Der kompakte Einplatinencomputer ergänzt den Pi Zero um WLAN und Bluetooth und kostet zur Einführung 10 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-zero-w-joins-family/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "half-life-alyx-release",
+    "date": "2020-03-23",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Half-Life: Alyx erscheint",
+    "description": "Valve veröffentlicht ein eigens für Virtual Reality entwickeltes Spiel auf Basis der Source-2-Engine. Die Handlung liegt zwischen Half-Life und Half-Life 2; im Mittelpunkt steht Alyx Vance, die Widerstand gegen die Combine leistet.",
+    "sources": [
+      "https://www.half-life.com/de/alyx"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-jedi-survivor-release",
+    "date": "2023-04-28",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Star Wars Jedi: Survivor erscheint",
+    "description": "Das Action-Abenteuer setzt die Geschichte des Jedi Cal Kestis fünf Jahre nach Jedi: Fallen Order fort. Zum Start erscheint es für PC, PlayStation 5 und Xbox Series X/S.",
+    "sources": [
+      "https://www.starwars.com/news/star-wars-jedi-survivor-is-here"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "zelda-tears-of-the-kingdom-release",
+    "date": "2023-05-12",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Legend of Zelda: Tears of the Kingdom erscheint",
+    "description": "Nintendo veröffentlicht das Abenteuer für die Nintendo Switch. Neue Fähigkeiten erlauben Link unter anderem, Gegenstände zu verbinden, Fahrzeuge zu konstruieren und die Bewegung von Objekten zeitlich umzukehren.",
+    "sources": [
+      "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-empire-strikes-back-us-release",
+    "date": "1980-05-21",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Das Imperium schlägt zurück kommt in die US-Kinos",
+    "description": "Der zweite veröffentlichte Star-Wars-Kinofilm, heute als Episode V bekannt, startet mit 70-mm-Vorführungen in 41 Kinos in 16 Städten. Er erweitert die Geschichte um Yoda und Lukes Ausbildung auf Dagobah.",
+    "sources": [
+      "https://www.starwars.com/empire-40th"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "half-life-2-episode-one-release",
+    "date": "2006-06-01",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Half-Life 2: Episode One erscheint",
+    "description": "Valve setzt die Handlung von Half-Life 2 in einer eigenständigen Episode mit der Source-Engine fort. Gordon Freeman und Alyx Vance versuchen, aus der vom Zusammenbruch bedrohten City 17 zu entkommen.",
+    "sources": [
+      "https://www.half-life.com/de/episode1"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "pikmin-4-release",
+    "date": "2023-07-21",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Pikmin 4 erscheint",
+    "description": "Nintendo veröffentlicht das Strategiespiel für die Nintendo Switch. Kleine pflanzenartige Wesen helfen bei der Erkundung eines fremden Planeten, beim Sammeln von Ressourcen und bei der Rettung gestrandeter Raumfahrer.",
+    "sources": [
+      "https://www.nintendo.com/us/whatsnew/an-unbe-leaf-able-mission-awaits-in-pikmin-4-available-now/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-clone-wars-film-release",
+    "date": "2008-08-15",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Wars: The Clone Wars kommt ins Kino",
+    "description": "Der Animationsfilm begleitet Anakin Skywalker und seine neue Padawan-Schülerin Ahsoka Tano bei einer Rettungsmission während der Klonkriege. Sie sollen den entführten Sohn von Jabba dem Hutten befreien.",
+    "sources": [
+      "https://www.starwars.com/films/star-wars-the-clone-wars"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "tolkien-death",
+    "date": "1973-09-02",
+    "category": "fantasy",
+    "type": "todestag",
+    "title": "Todestag von J. R. R. Tolkien",
+    "description": "Der Autor des Hobbit und des Herrn der Ringe stirbt im Alter von 81 Jahren. Sein umfangreiches mythologisches Werk über Mittelerde bleibt teilweise unvollendet, darunter die endgültige Ausarbeitung des Silmarillion.",
+    "sources": [
+      "https://www.tolkienestate.com/life/biography/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "zelda-echoes-of-wisdom-release",
+    "date": "2024-09-26",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Legend of Zelda: Echoes of Wisdom erscheint",
+    "description": "In diesem Nintendo-Switch-Abenteuer übernimmt Prinzessin Zelda die Hauptrolle. Mit ihrem Begleiter Tri kann sie Abbilder von Gegenständen und Gegnern erschaffen und dadurch Rätsel auf unterschiedliche Weise lösen.",
+    "sources": [
+      "https://www.nintendo.com/us/store/products/the-legend-of-zelda-echoes-of-wisdom-switch/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-zero-2-w-release",
+    "date": "2021-10-28",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Zero 2 W erscheint",
+    "description": "Raspberry Pi veröffentlicht den Nachfolger des Zero W mit vier Arm Cortex-A53-Kernen bei 1 GHz und 512 MB Arbeitsspeicher. Der kompakte Rechner kombiniert den bisherigen Formfaktor mit höherer Rechenleistung und kostet zur Einführung 15 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/new-raspberry-pi-zero-2-w-2/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "half-life-2-release",
+    "date": "2004-11-16",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Half-Life 2 erscheint",
+    "description": "Valve veröffentlicht den Science-Fiction-Shooter mit der Source-Engine. Die physikalische Interaktion mit der Spielwelt wird zu einem zentralen Bestandteil des Gameplays, während Gordon Freeman und Alyx Vance gegen die außerirdischen Combine kämpfen.",
+    "sources": [
+      "https://www.half-life.com/de/halflife2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-force-awakens-us-release",
+    "date": "2015-12-18",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Wars: Das Erwachen der Macht startet in den USA",
+    "description": "Episode VII eröffnet die dritte Star-Wars-Trilogie. Rund drei Jahrzehnte nach dem Untergang des zweiten Todessterns geraten Rey und Finn in den Konflikt zwischen der Ersten Ordnung und dem Widerstand.",
+    "sources": [
+      "https://www.starwars.com/films/star-wars-episode-vii-the-force-awakens"
+    ],
+    "recurring": true,
+    "updated": "2026-12-24T07:38:06Z",
+    "sequence": 0
+  }
+]
