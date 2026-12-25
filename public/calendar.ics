@@ -440,6 +440,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:celeste-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20180125
+DTEND;VALUE=DATE:20180126
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Celeste erscheint (2018)
+DESCRIPTION:Das Indie-Jump-and-Run begleitet Madeline beim Aufstieg auf den
+  Berg Celeste. Präzise Sprungpassagen und handgestaltete Herausforderunge
+ n verbinden sich mit einer Geschichte über innere Konflikte.\n\nOriginald
+ atum: 2018-01-25\n\nQuellen:\nhttps://store.steampowered.com/app/504230/Ce
+ leste/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1947-01-25@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1022,6 +1040,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:stardew-valley-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20160226
+DTEND;VALUE=DATE:20160227
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Stardew Valley erscheint (2016)
+DESCRIPTION:ConcernedApe veröffentlicht die Bauernhof- und Lebenssimulatio
+ n. Spieler übernehmen einen verwilderten Hof und können Landwirtschaft b
+ etreiben\, ihre Umgebung erkunden und Beziehungen zu den Dorfbewohnern auf
+ bauen.\n\nOriginaldatum: 2016-02-26\n\nQuellen:\nhttps://store.steampowere
+ d.com/app/413150/Stardew_Valley/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1996-02-27@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1123,6 +1159,24 @@ DESCRIPTION:Der erste Raspberry Pi Model B mit 256 MB Arbeitsspeicher kommt
  g in Programmierung und Hardwareprojekte.\n\nOriginaldatum: 2012-02-29\n\n
  Quellen:\nhttps://www.raspberrypi.com/news/raspberry-pi-3-on-sale/
 CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:godot-4-0-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Godot 4.0 erscheint (2023)
+DESCRIPTION:Die freie Spiele-Engine erhält eine umfassend überarbeitete A
+ rchitektur mit neuen Vulkan-Renderern\, einem OpenGL-Kompatibilitätsrende
+ rer und verbesserten Werkzeugen für 2D- und 3D-Spiele.\n\nOriginaldatum: 
+ 2023-03-01\n\nQuellen:\nhttps://godotengine.org/article/godot-4-0-sets-sai
+ l/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1354,6 +1408,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:terry-pratchett-death@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150312
+DTEND;VALUE=DATE:20150313
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Todestag von Terry Pratchett (2015)
+DESCRIPTION:Der britische Schriftsteller und Schöpfer der Scheibenwelt sti
+ rbt. Seine humoristischen Fantasy-Romane verbinden fantastische Welten mit
+  Satire auf Gesellschaft\, Wissenschaft und menschliches Verhalten.\n\nOri
+ ginaldatum: 2015-03-12\n\nQuellen:\nhttps://terrypratchett.com/terry-pratc
+ hett/
+CATEGORIES:fantasy,todestag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1781-03-13@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1382,6 +1454,24 @@ DESCRIPTION:Relativitätstheorie und Arbeiten zum photoelektrischen Effekt
  prägen die moderne Physik.\n\nOriginaldatum: 1879-03-14\n\nQuellen:\nhttp
  s://en.wikipedia.org/wiki/Albert_Einstein
 CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-3-model-b-plus-launch@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20180314
+DTEND;VALUE=DATE:20180315
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi 3 Model B+ erscheint (2018)
+DESCRIPTION:Der Einplatinencomputer erhält einen Cortex-A53-Vierkernprozes
+ sor mit 1\,4 GHz\, Dualband-WLAN\, Bluetooth 4.2 und schnelleres Ethernet 
+ über USB 2.0. Der Einführungspreis bleibt bei 35 US-Dollar.\n\nOriginald
+ atum: 2018-03-14\n\nQuellen:\nhttps://www.raspberrypi.com/news/raspberry-p
+ i-3-model-bplus-sale-now-35/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2263,6 +2353,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:terry-pratchett-birth@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000428
+DTEND;VALUE=DATE:20000429
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Geburtstag von Terry Pratchett (1948)
+DESCRIPTION:Der britische Fantasy-Autor wird geboren. Mit The Colour of Mag
+ ic beginnt er 1983 die Scheibenwelt-Reihe\, in der er fantastische Abenteu
+ er mit gesellschaftlicher Satire verbindet.\n\nOriginaldatum: 1948-04-28\n
+ \nQuellen:\nhttps://terrypratchett.com/terry-pratchett/
+CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1953-04-29@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2587,6 +2694,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:terraria-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20110516
+DTEND;VALUE=DATE:20110517
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Terraria erscheint (2011)
+DESCRIPTION:Re-Logic veröffentlicht das zweidimensionale Sandbox-Abenteuer
+ \, in dem Spieler Rohstoffe sammeln\, Gegenstände herstellen\, Bauwerke e
+ rrichten und eine Welt voller Höhlen und Gegner erkunden.\n\nOriginaldatu
+ m: 2011-05-16\n\nQuellen:\nhttps://store.steampowered.com/app/105600/Terra
+ ria/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1902-05-17@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2631,6 +2756,24 @@ DESCRIPTION:Die sowjetische Sonde erreicht einen anderen Planeten\, kann ab
  er keine Daten mehr übertragen.\n\nOriginaldatum: 1961-05-19\n\nQuellen:\
  nhttps://en.wikipedia.org/wiki/May_19
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:star-wars-revenge-of-the-sith-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20050519
+DTEND;VALUE=DATE:20050520
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Wars: Die Rache der Sith erscheint (2005)
+DESCRIPTION:Episode III der Star-Wars-Saga kommt in die Kinos. Der Film erz
+ ählt vom Untergang der Republik\, der Entstehung des Galaktischen Imperiu
+ ms und Anakin Skywalkers Wandel zu Darth Vader.\n\nOriginaldatum: 2005-05-
+ 19\n\nQuellen:\nhttps://www.starwars.com/films/star-wars-episode-iii-reven
+ ge-of-the-sith
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3162,6 +3305,23 @@ DESCRIPTION:Der Mathematiker entwickelt eine frühe mechanische Rechenmasch
  ine und prägt die Wahrscheinlichkeitstheorie.\n\nOriginaldatum: 1623-06-1
  9\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Blaise_Pascal
 CATEGORIES:informatik,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-long-mars-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20140619
+DTEND;VALUE=DATE:20140620
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 The Long Mars erscheint (2014)
+DESCRIPTION:Terry Pratchett und Stephen Baxter veröffentlichen ihren gemei
+ nsam verfassten Science-Fiction-Roman The Long Mars als Teil ihrer Romanre
+ ihe The Long Earth.\n\nOriginaldatum: 2014-06-19\n\nQuellen:\nhttps://terr
+ ypratchett.com/terry-pratchett/
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3800,6 +3960,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:pyre-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170725
+DTEND;VALUE=DATE:20170726
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Pyre erscheint (2017)
+DESCRIPTION:Supergiant Games veröffentlicht ein gruppenbasiertes Fantasy-R
+ ollenspiel\, in dem Verbannte durch magische Wettkämpfe ihre Freiheit erl
+ angen können. Neben der Kampagne gibt es einen lokalen Wettkampfmodus.\n\
+ nOriginaldatum: 2017-07-25\n\nQuellen:\nhttps://store.steampowered.com/app
+ /462770/Pyre/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1989-07-26@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3908,6 +4086,23 @@ DESCRIPTION:Experimente mit Quecksilberoxid liefern ein Gas\, dessen Rolle
  bei Verbrennung später neu erklärt wird.\n\nOriginaldatum: 1774-08-01\n\
  nQuellen:\nhttps://en.wikipedia.org/wiki/Joseph_Priestley
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:esp32-h2-announcement@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210802
+DTEND;VALUE=DATE:20210803
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Espressif kündigt den ESP32-H2 an (2021)
+DESCRIPTION:Der angekündigte RISC-V-Mikrocontroller verbindet IEEE 802.15.
+ 4 im 2\,4-GHz-Band mit Bluetooth Low Energy. Die Funktechnik ermöglicht e
+ nergiearme Mesh-Netze mit Thread und Zigbee.\n\nOriginaldatum: 2021-08-02\
+ n\nQuellen:\nhttps://www.espressif.com/en/news/ESP32_H2
+CATEGORIES:elektronik,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4187,6 +4382,24 @@ DESCRIPTION:Carl Gustav Witt beobachtet den später von NEAR Shoemaker besu
  chten Himmelskörper.\n\nOriginaldatum: 1898-08-13\n\nQuellen:\nhttps://en
  .wikipedia.org/wiki/August_13
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:factorio-1-0-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200814
+DTEND;VALUE=DATE:20200815
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Factorio erscheint in Version 1.0 (2020)
+DESCRIPTION:Wube Software veröffentlicht das Fabrikbau- und Automatisierun
+ gsspiel. Spieler konstruieren Produktionsketten\, organisieren Ressourcen 
+ und entwickeln immer komplexere automatisierte Anlagen.\n\nOriginaldatum: 
+ 2020-08-14\n\nQuellen:\nhttps://store.steampowered.com/app/427520/Factorio
+ /
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4789,6 +5002,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:hades-1-0-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200917
+DTEND;VALUE=DATE:20200918
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Hades erscheint in Version 1.0 (2020)
+DESCRIPTION:Supergiant Games beendet den Early Access seines Roguelike-Spie
+ ls. Zagreus versucht\, der griechischen Unterwelt zu entkommen. Die Vollve
+ rsion ergänzt unter anderem das Ende der Geschichte.\n\nOriginaldatum: 20
+ 20-09-17\n\nQuellen:\nhttps://www.supergiantgames.com/blog/hades-now-out-o
+ f-early-access/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1991-09-17@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5014,6 +5245,23 @@ DESCRIPTION:Raspberry Pi kündigt die fünfte Generation seines Einplatinen
  8\n\nQuellen:\nhttps://www.raspberrypi.com/news/introducing-raspberry-pi-5
  /?ids=1594104
 CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cuphead-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170929
+DTEND;VALUE=DATE:20170930
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Cuphead erscheint (2017)
+DESCRIPTION:Studio MDHR veröffentlicht ein Actionspiel mit aufwendiger han
+ dgezeichneter Animation im Stil der Trickfilme der 1930er-Jahre\, Aquarell
+ hintergründen und eigens eingespielter Jazzmusik.\n\nOriginaldatum: 2017-
+ 09-29\n\nQuellen:\nhttps://store.steampowered.com/app/268910/Cuphead/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5405,6 +5653,24 @@ DESCRIPTION:Das britische Kernkraftwerk speist Strom in das öffentliche Ne
  tz ein und dient zugleich der Plutoniumproduktion.\n\nOriginaldatum: 1956-
  10-17\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Sellafield
 CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:rimworld-1-0-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20181017
+DTEND;VALUE=DATE:20181018
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 RimWorld erscheint in Version 1.0 (2018)
+DESCRIPTION:Ludeon Studios veröffentlicht die Science-Fiction-Koloniesimul
+ ation. Ein dynamischer Erzähler steuert Ereignisse\, während das Spiel d
+ as Zusammenleben\, die Umwelt und die Versorgung der Kolonisten simuliert.
+ \n\nOriginaldatum: 2018-10-17\n\nQuellen:\nhttps://store.steampowered.com/
+ app/294100/RimWorld/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6190,6 +6456,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:esp32-c3-announcement@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201127
+DTEND;VALUE=DATE:20201128
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Espressif stellt den ESP32-C3 vor (2020)
+DESCRIPTION:Espressif kündigt einen kostengünstigen Mikrocontroller mit R
+ ISC-V-Prozessor\, WLAN und Bluetooth Low Energy 5 für vernetzte Geräte a
+ n. Damit erweitert das Unternehmen seine ESP32-Familie um eine neue Prozes
+ sorarchitektur.\n\nOriginaldatum: 2020-11-27\n\nQuellen:\nhttps://www.espr
+ essif.com/en/news/ESP32_C3
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2001-11-27@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -6582,6 +6866,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:star-wars-rogue-one-release@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20161216
+DTEND;VALUE=DATE:20161217
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Rogue One: A Star Wars Story erscheint (2016)
+DESCRIPTION:Der Star-Wars-Ableger erzählt die Vorgeschichte von Episode IV
+ . Eine Gruppe von Rebellen versucht\, die Konstruktionspläne des Todesste
+ rns zu beschaffen.\n\nOriginaldatum: 2016-12-16\n\nQuellen:\nhttps://www.s
+ tarwars.com/films/rogue-one/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1938-12-17@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -6823,6 +7124,23 @@ DESCRIPTION:Der Autor verbindet in Das Dschungelbuch Abenteuer\, sprechende
   Tiere und Fabeltraditionen.\n\nOriginaldatum: 1865-12-30\n\nQuellen:\nhtt
  ps://en.wikipedia.org/wiki/Rudyard_Kipling
 CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:esp32-s3-announcement@nauen.github.io
+DTSTAMP:20261225T070845Z
+LAST-MODIFIED:20261225T070845Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201231
+DTEND;VALUE=DATE:20210101
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Espressif kündigt den ESP32-S3 an (2020)
+DESCRIPTION:Der Mikrocontroller für vernetzte Geräte und maschinelles Ler
+ nen verfügt über zwei Xtensa-LX7-Kerne mit bis zu 240 MHz\, 512 KB inter
+ nes SRAM\, WLAN und Bluetooth Low Energy 5.\n\nOriginaldatum: 2020-12-31\n
+ \nQuellen:\nhttps://www.espressif.com/news/ESP32_S3
+CATEGORIES:elektronik,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
