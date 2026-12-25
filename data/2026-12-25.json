@@ -1,0 +1,254 @@
+[
+  {
+    "id": "celeste-release",
+    "date": "2018-01-25",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Celeste erscheint",
+    "description": "Das Indie-Jump-and-Run begleitet Madeline beim Aufstieg auf den Berg Celeste. Präzise Sprungpassagen und handgestaltete Herausforderungen verbinden sich mit einer Geschichte über innere Konflikte.",
+    "sources": [
+      "https://store.steampowered.com/app/504230/Celeste/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "stardew-valley-release",
+    "date": "2016-02-26",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Stardew Valley erscheint",
+    "description": "ConcernedApe veröffentlicht die Bauernhof- und Lebenssimulation. Spieler übernehmen einen verwilderten Hof und können Landwirtschaft betreiben, ihre Umgebung erkunden und Beziehungen zu den Dorfbewohnern aufbauen.",
+    "sources": [
+      "https://store.steampowered.com/app/413150/Stardew_Valley/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "godot-4-0-release",
+    "date": "2023-03-01",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Godot 4.0 erscheint",
+    "description": "Die freie Spiele-Engine erhält eine umfassend überarbeitete Architektur mit neuen Vulkan-Renderern, einem OpenGL-Kompatibilitätsrenderer und verbesserten Werkzeugen für 2D- und 3D-Spiele.",
+    "sources": [
+      "https://godotengine.org/article/godot-4-0-sets-sail/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "terry-pratchett-death",
+    "date": "2015-03-12",
+    "category": "fantasy",
+    "type": "todestag",
+    "title": "Todestag von Terry Pratchett",
+    "description": "Der britische Schriftsteller und Schöpfer der Scheibenwelt stirbt. Seine humoristischen Fantasy-Romane verbinden fantastische Welten mit Satire auf Gesellschaft, Wissenschaft und menschliches Verhalten.",
+    "sources": [
+      "https://terrypratchett.com/terry-pratchett/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-3-model-b-plus-launch",
+    "date": "2018-03-14",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi 3 Model B+ erscheint",
+    "description": "Der Einplatinencomputer erhält einen Cortex-A53-Vierkernprozessor mit 1,4 GHz, Dualband-WLAN, Bluetooth 4.2 und schnelleres Ethernet über USB 2.0. Der Einführungspreis bleibt bei 35 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-3-model-bplus-sale-now-35/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "terry-pratchett-birth",
+    "date": "1948-04-28",
+    "category": "fantasy",
+    "type": "geburtstag",
+    "title": "Geburtstag von Terry Pratchett",
+    "description": "Der britische Fantasy-Autor wird geboren. Mit The Colour of Magic beginnt er 1983 die Scheibenwelt-Reihe, in der er fantastische Abenteuer mit gesellschaftlicher Satire verbindet.",
+    "sources": [
+      "https://terrypratchett.com/terry-pratchett/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "terraria-release",
+    "date": "2011-05-16",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Terraria erscheint",
+    "description": "Re-Logic veröffentlicht das zweidimensionale Sandbox-Abenteuer, in dem Spieler Rohstoffe sammeln, Gegenstände herstellen, Bauwerke errichten und eine Welt voller Höhlen und Gegner erkunden.",
+    "sources": [
+      "https://store.steampowered.com/app/105600/Terraria/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-revenge-of-the-sith-release",
+    "date": "2005-05-19",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Wars: Die Rache der Sith erscheint",
+    "description": "Episode III der Star-Wars-Saga kommt in die Kinos. Der Film erzählt vom Untergang der Republik, der Entstehung des Galaktischen Imperiums und Anakin Skywalkers Wandel zu Darth Vader.",
+    "sources": [
+      "https://www.starwars.com/films/star-wars-episode-iii-revenge-of-the-sith"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-long-mars-release",
+    "date": "2014-06-19",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "The Long Mars erscheint",
+    "description": "Terry Pratchett und Stephen Baxter veröffentlichen ihren gemeinsam verfassten Science-Fiction-Roman The Long Mars als Teil ihrer Romanreihe The Long Earth.",
+    "sources": [
+      "https://terrypratchett.com/terry-pratchett/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "pyre-release",
+    "date": "2017-07-25",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Pyre erscheint",
+    "description": "Supergiant Games veröffentlicht ein gruppenbasiertes Fantasy-Rollenspiel, in dem Verbannte durch magische Wettkämpfe ihre Freiheit erlangen können. Neben der Kampagne gibt es einen lokalen Wettkampfmodus.",
+    "sources": [
+      "https://store.steampowered.com/app/462770/Pyre/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "esp32-h2-announcement",
+    "date": "2021-08-02",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Espressif kündigt den ESP32-H2 an",
+    "description": "Der angekündigte RISC-V-Mikrocontroller verbindet IEEE 802.15.4 im 2,4-GHz-Band mit Bluetooth Low Energy. Die Funktechnik ermöglicht energiearme Mesh-Netze mit Thread und Zigbee.",
+    "sources": [
+      "https://www.espressif.com/en/news/ESP32_H2"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "factorio-1-0-release",
+    "date": "2020-08-14",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Factorio erscheint in Version 1.0",
+    "description": "Wube Software veröffentlicht das Fabrikbau- und Automatisierungsspiel. Spieler konstruieren Produktionsketten, organisieren Ressourcen und entwickeln immer komplexere automatisierte Anlagen.",
+    "sources": [
+      "https://store.steampowered.com/app/427520/Factorio/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "hades-1-0-release",
+    "date": "2020-09-17",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Hades erscheint in Version 1.0",
+    "description": "Supergiant Games beendet den Early Access seines Roguelike-Spiels. Zagreus versucht, der griechischen Unterwelt zu entkommen. Die Vollversion ergänzt unter anderem das Ende der Geschichte.",
+    "sources": [
+      "https://www.supergiantgames.com/blog/hades-now-out-of-early-access/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "cuphead-release",
+    "date": "2017-09-29",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Cuphead erscheint",
+    "description": "Studio MDHR veröffentlicht ein Actionspiel mit aufwendiger handgezeichneter Animation im Stil der Trickfilme der 1930er-Jahre, Aquarellhintergründen und eigens eingespielter Jazzmusik.",
+    "sources": [
+      "https://store.steampowered.com/app/268910/Cuphead/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "rimworld-1-0-release",
+    "date": "2018-10-17",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "RimWorld erscheint in Version 1.0",
+    "description": "Ludeon Studios veröffentlicht die Science-Fiction-Koloniesimulation. Ein dynamischer Erzähler steuert Ereignisse, während das Spiel das Zusammenleben, die Umwelt und die Versorgung der Kolonisten simuliert.",
+    "sources": [
+      "https://store.steampowered.com/app/294100/RimWorld/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "esp32-c3-announcement",
+    "date": "2020-11-27",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Espressif stellt den ESP32-C3 vor",
+    "description": "Espressif kündigt einen kostengünstigen Mikrocontroller mit RISC-V-Prozessor, WLAN und Bluetooth Low Energy 5 für vernetzte Geräte an. Damit erweitert das Unternehmen seine ESP32-Familie um eine neue Prozessorarchitektur.",
+    "sources": [
+      "https://www.espressif.com/en/news/ESP32_C3"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-rogue-one-release",
+    "date": "2016-12-16",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Rogue One: A Star Wars Story erscheint",
+    "description": "Der Star-Wars-Ableger erzählt die Vorgeschichte von Episode IV. Eine Gruppe von Rebellen versucht, die Konstruktionspläne des Todessterns zu beschaffen.",
+    "sources": [
+      "https://www.starwars.com/films/rogue-one/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  },
+  {
+    "id": "esp32-s3-announcement",
+    "date": "2020-12-31",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Espressif kündigt den ESP32-S3 an",
+    "description": "Der Mikrocontroller für vernetzte Geräte und maschinelles Lernen verfügt über zwei Xtensa-LX7-Kerne mit bis zu 240 MHz, 512 KB internes SRAM, WLAN und Bluetooth Low Energy 5.",
+    "sources": [
+      "https://www.espressif.com/news/ESP32_S3"
+    ],
+    "recurring": true,
+    "updated": "2026-12-25T07:08:45Z",
+    "sequence": 0
+  }
+]
