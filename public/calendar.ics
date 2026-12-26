@@ -424,6 +424,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:subnautica-1-0-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20180123
+DTEND;VALUE=DATE:20180124
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Subnautica erscheint (2018)
+DESCRIPTION:Unknown Worlds veröffentlicht sein Unterwasser-Survivalspiel. 
+ Auf einem fremden Planeten erkunden Spieler Korallenriffe und Höhlen\, fe
+ rtigen Ausrüstung und bauen Unterwasserfahrzeuge\, um in der lebensfeindl
+ ichen Umgebung zu überleben.\n\nOriginaldatum: 2018-01-23\n\nQuellen:\nht
+ tps://store.steampowered.com/app/264710/Subnautica/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:macintosh-debut@nauen.github.io
 DTSTAMP:20261203T000000Z
 LAST-MODIFIED:20261203T000000Z
@@ -799,6 +817,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-martian-us-publisher-edition@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20140211
+DTEND;VALUE=DATE:20140212
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Der Marsianer erscheint im US-Verlag (2014)
+DESCRIPTION:Andy Weirs Roman The Martian erscheint nach seiner früheren Se
+ lbstveröffentlichung als Verlagsausgabe. Der auf dem Mars zurückgelassen
+ e Astronaut Mark Watney nutzt naturwissenschaftliche Kenntnisse und Improv
+ isation\, um zu überleben.\n\nOriginaldatum: 2014-02-11\n\nQuellen:\nhttp
+ s://www.penguinrandomhouse.com/books/234102/the-martian-by-andy-weir/97808
+ 04139021/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2001-02-12@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -987,6 +1024,24 @@ DESCRIPTION:Der experimentelle Satellit dient der Erforschung schneller Int
  ernetverbindungen aus dem Orbit.\n\nOriginaldatum: 2008-02-23\n\nQuellen:\
  nhttps://en.wikipedia.org/wiki/February_23
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:hollow-knight-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170224
+DTEND;VALUE=DATE:20170225
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Hollow Knight erscheint (2017)
+DESCRIPTION:Team Cherry veröffentlicht das handgezeichnete 2D-Abenteuer um
+  ein verfallenes Insektenreich. Erkundung miteinander verbundener Höhlen\
+ , anspruchsvolle Kämpfe und nach und nach erschlossene Fähigkeiten präg
+ en das Metroidvania.\n\nOriginaldatum: 2017-02-24\n\nQuellen:\nhttps://sto
+ re.steampowered.com/app/367520
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1280,6 +1335,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:words-of-radiance-publication@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20140304
+DTEND;VALUE=DATE:20140305
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Words of Radiance erscheint (2014)
+DESCRIPTION:Der zweite englischsprachige Band von Brandon Sandersons Sturml
+ icht-Chroniken erscheint bei Tor Books. Auf Roshar setzt sich die Geschich
+ te von Kaladin und Shallan in einer von Stürmen\, politischen Konflikten 
+ und alter Magie geprägten Welt fort.\n\nOriginaldatum: 2014-03-04\n\nQuel
+ len:\nhttps://us.macmillan.com/books/9780765326362/wordsofradiance/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1981-03-05@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1422,6 +1495,24 @@ DESCRIPTION:Der britische Schriftsteller und Schöpfer der Scheibenwelt sti
  ginaldatum: 2015-03-12\n\nQuellen:\nhttps://terrypratchett.com/terry-pratc
  hett/
 CATEGORIES:fantasy,todestag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:baba-is-you-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Baba Is You erscheint (2019)
+DESCRIPTION:Hempuli veröffentlicht ein Logikspiel\, in dem die Spielregeln
+  selbst als verschiebbare Textblöcke auf dem Spielfeld liegen. Durch Umst
+ ellen der Wörter verändern Spieler beispielsweise\, welche Objekte steue
+ rbar sind oder welches Ziel zum Sieg führt.\n\nOriginaldatum: 2019-03-13\
+ n\nQuellen:\nhttps://store.steampowered.com/app/736260/Baba_Is_You
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2158,6 +2249,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:portal-2-steam-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20110418
+DTEND;VALUE=DATE:20110419
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Portal 2 erscheint auf Steam (2011)
+DESCRIPTION:Valve veröffentlicht laut dem Datumsfeld seines Steam-Angebots
+  am 18. April das Rätselspiel Portal 2. Die Spielfigur löst mithilfe mit
+ einander verbundener Portale räumliche Aufgaben in Aperture Science. Hinz
+ u kommt eine eigene kooperative Kampagne. Je nach Region und Zeitzone wird
+  auch der 19. April als Veröffentlichungstag geführt.\n\nOriginaldatum: 
+ 2011-04-18\n\nQuellen:\nhttps://store.steampowered.com/app/620/Portal_2/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2021-04-19@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2463,6 +2573,25 @@ DESCRIPTION:Der jährliche Fantag beruht auf dem englischen Wortspiel May t
  he Fourth be with you.\n\nOriginaldatum: 05-04\n\nQuellen:\nhttps://en.wik
  ipedia.org/wiki/Star_Wars_Day
 CATEGORIES:scifi,aktionstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:project-hail-mary-publication@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210504
+DTEND;VALUE=DATE:20210505
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Project Hail Mary erscheint (2021)
+DESCRIPTION:Andy Weirs Science-Fiction-Roman\, auf Deutsch als Der Astronau
+ t bekannt\, erscheint auf Englisch. Ryland Grace erwacht ohne Erinnerung a
+ n Bord eines Raumschiffs und muss ein wissenschaftliches Rätsel lösen\, 
+ von dessen Lösung das Überleben der Menschheit abhängt.\n\nOriginaldatu
+ m: 2021-05-04\n\nQuellen:\nhttps://www.penguinrandomhouse.com/books/611060
+ /project-hail-mary-movie-tie-in-by-andy-weir/9780593135204/
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3293,6 +3422,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:outer-wilds-steam-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200618
+DTEND;VALUE=DATE:20200619
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Outer Wilds erscheint auf Steam (2020)
+DESCRIPTION:Das bereits 2019 auf anderen Plattformen veröffentlichte Erkun
+ dungsspiel von Mobius Digital kommt auf Steam heraus. Spieler untersuchen 
+ ein Sonnensystem\, das in einer Zeitschleife gefangen ist\, und erschließ
+ en dessen Geheimnisse durch Beobachtung und Entdeckungen.\n\nOriginaldatum
+ : 2020-06-18\n\nQuellen:\nhttps://store.steampowered.com/app/753640/Outer_
+ Wilds/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1623-06-19@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3956,6 +4104,24 @@ DESCRIPTION:Die Vorführung in London ebnet den Weg für praktische Telegra
  fie im Eisenbahnverkehr.\n\nOriginaldatum: 1837-07-25\n\nQuellen:\nhttps:/
  /en.wikipedia.org/wiki/July_25
 CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mistborn-final-empire-publication@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20060725
+DTEND;VALUE=DATE:20060726
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Mistborn: The Final Empire erscheint (2006)
+DESCRIPTION:Brandon Sandersons erster Mistborn-Roman erscheint in englische
+ r Sprache. In einer von Asche und Nebel geprägten Welt plant eine Gruppe 
+ von Rebellen den Sturz eines unsterblichen Herrschers. Das Magiesystem ver
+ knüpft übernatürliche Fähigkeiten mit Metallen.\n\nOriginaldatum: 2006
+ -07-25\n\nQuellen:\nhttps://us.macmillan.com/books/9780765311788/mistborn/
+CATEGORIES:fantasy,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4710,6 +4876,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-way-of-kings-publication@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20100831
+DTEND;VALUE=DATE:20100901
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Way of Kings erscheint (2010)
+DESCRIPTION:Brandon Sanderson beginnt mit diesem englischsprachigen Roman d
+ ie Sturmlicht-Chroniken. Gewaltige Stürme prägen auf dem Planeten Roshar
+  nicht nur die Landschaft und Ökologie\, sondern auch Architektur und Ges
+ ellschaft.\n\nOriginaldatum: 2010-08-31\n\nQuellen:\nhttps://us.macmillan.
+ com/books/9780765326355/thewayofkings/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1804-09-01@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4906,6 +5090,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:satisfactory-1-0-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240910
+DTEND;VALUE=DATE:20240911
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Satisfactory erscheint in Version 1.0 (2024)
+DESCRIPTION:Coffee Stain Studios veröffentlicht die Vollversion seines Fab
+ rikaufbauspiels. Auf einem fremden Planeten verbinden Spieler Produktionsm
+ aschinen\, Förderbänder und Energieversorgung zu immer komplexeren autom
+ atisierten Anlagen\, allein oder gemeinsam.\n\nOriginaldatum: 2024-09-10\n
+ \nQuellen:\nhttps://store.steampowered.com/app/526870/Satisfactory/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1877-09-11@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5096,6 +5298,24 @@ DESCRIPTION:Tolkiens Roman führt Leser in die Welt Mittelerdes ein und ber
  eitet den Weg für Der Herr der Ringe.\n\nOriginaldatum: 1937-09-21\n\nQue
  llen:\nhttps://en.wikipedia.org/wiki/September_21
 CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:star-wars-andor-series-premiere@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220921
+DTEND;VALUE=DATE:20220922
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Wars: Andor startet (2022)
+DESCRIPTION:Die von Tony Gilroy entwickelte Serie startet mit drei Folgen a
+ uf Disney+. Fünf Jahre vor Rogue One setzt die Geschichte um Cassian Ando
+ r ein und zeigt\, wie sich Widerstand gegen das Imperium entwickelt.\n\nOr
+ iginaldatum: 2022-09-21\n\nQuellen:\nhttps://www.starwars.com/news/andor-i
+ s-here
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5703,6 +5923,25 @@ DESCRIPTION:Die Entdeckung des Antibiotikums ermöglicht später neue Behan
  dlungsmöglichkeiten gegen Tuberkulose.\n\nOriginaldatum: 1943-10-19\n\nQu
  ellen:\nhttps://en.wikipedia.org/wiki/October_19
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-compute-module-4-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201019
+DTEND;VALUE=DATE:20201020
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Compute Module 4 erscheint (2020)
+DESCRIPTION:Raspberry Pi bringt die modulare Variante des Raspberry Pi 4 au
+ f den Markt. Das kompakte System-on-Module lässt sich mit eigenen Träger
+ platinen und optional integriertem eMMC-Speicher in industrielle und einge
+ bettete Systeme integrieren. Der Einstiegspreis beträgt 25 US-Dollar.\n\n
+ Originaldatum: 2020-10-19\n\nQuellen:\nhttps://www.raspberrypi.com/news/ra
+ spberry-pi-compute-module-4/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6490,6 +6729,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-compute-module-5-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241127
+DTEND;VALUE=DATE:20241128
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Compute Module 5 erscheint (2024)
+DESCRIPTION:Raspberry Pi veröffentlicht die modulare Ausführung des Raspb
+ erry Pi 5. Sie richtet sich insbesondere an Entwickler eigener Trägerplat
+ inen für Industrie- und Embedded-Anwendungen. Der Einführungspreis begin
+ nt bei 45 US-Dollar.\n\nOriginaldatum: 2024-11-27\n\nQuellen:\nhttps://www
+ .raspberrypi.com/news/compute-module-5-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1967-11-28@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -6781,6 +7038,24 @@ DESCRIPTION:Die FDA erteilt dem mRNA-Impfstoff von BioNTech und Pfizer eine
   Emergency Use Authorization.\n\nOriginaldatum: 2020-12-11\n\nQuellen:\nht
  tps://en.wikipedia.org/wiki/December_11
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-talos-principle-release@nauen.github.io
+DTSTAMP:20261226T074459Z
+LAST-MODIFIED:20261226T074459Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 The Talos Principle erscheint (2014)
+DESCRIPTION:Croteam veröffentlicht auf Steam ein Rätselspiel aus der Egop
+ erspektive\, das technische Denkaufgaben mit philosophischer Science-Ficti
+ on verbindet. Die Geschichte regt dazu an\, über künstliche Intelligenz\
+ , Bewusstsein und menschliche Identität nachzudenken.\n\nOriginaldatum: 2
+ 014-12-11\n\nQuellen:\nhttps://store.steampowered.com/oldnews/15242
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
