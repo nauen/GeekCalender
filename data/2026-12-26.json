@@ -1,0 +1,212 @@
+[
+  {
+    "id": "subnautica-1-0-release",
+    "date": "2018-01-23",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Subnautica erscheint",
+    "description": "Unknown Worlds veröffentlicht sein Unterwasser-Survivalspiel. Auf einem fremden Planeten erkunden Spieler Korallenriffe und Höhlen, fertigen Ausrüstung und bauen Unterwasserfahrzeuge, um in der lebensfeindlichen Umgebung zu überleben.",
+    "sources": [
+      "https://store.steampowered.com/app/264710/Subnautica/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-martian-us-publisher-edition",
+    "date": "2014-02-11",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Der Marsianer erscheint im US-Verlag",
+    "description": "Andy Weirs Roman The Martian erscheint nach seiner früheren Selbstveröffentlichung als Verlagsausgabe. Der auf dem Mars zurückgelassene Astronaut Mark Watney nutzt naturwissenschaftliche Kenntnisse und Improvisation, um zu überleben.",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/234102/the-martian-by-andy-weir/9780804139021/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "hollow-knight-release",
+    "date": "2017-02-24",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Hollow Knight erscheint",
+    "description": "Team Cherry veröffentlicht das handgezeichnete 2D-Abenteuer um ein verfallenes Insektenreich. Erkundung miteinander verbundener Höhlen, anspruchsvolle Kämpfe und nach und nach erschlossene Fähigkeiten prägen das Metroidvania.",
+    "sources": [
+      "https://store.steampowered.com/app/367520"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "words-of-radiance-publication",
+    "date": "2014-03-04",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Words of Radiance erscheint",
+    "description": "Der zweite englischsprachige Band von Brandon Sandersons Sturmlicht-Chroniken erscheint bei Tor Books. Auf Roshar setzt sich die Geschichte von Kaladin und Shallan in einer von Stürmen, politischen Konflikten und alter Magie geprägten Welt fort.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765326362/wordsofradiance/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "baba-is-you-release",
+    "date": "2019-03-13",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Baba Is You erscheint",
+    "description": "Hempuli veröffentlicht ein Logikspiel, in dem die Spielregeln selbst als verschiebbare Textblöcke auf dem Spielfeld liegen. Durch Umstellen der Wörter verändern Spieler beispielsweise, welche Objekte steuerbar sind oder welches Ziel zum Sieg führt.",
+    "sources": [
+      "https://store.steampowered.com/app/736260/Baba_Is_You"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "portal-2-steam-release",
+    "date": "2011-04-18",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Portal 2 erscheint auf Steam",
+    "description": "Valve veröffentlicht laut dem Datumsfeld seines Steam-Angebots am 18. April das Rätselspiel Portal 2. Die Spielfigur löst mithilfe miteinander verbundener Portale räumliche Aufgaben in Aperture Science. Hinzu kommt eine eigene kooperative Kampagne. Je nach Region und Zeitzone wird auch der 19. April als Veröffentlichungstag geführt.",
+    "sources": [
+      "https://store.steampowered.com/app/620/Portal_2/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "project-hail-mary-publication",
+    "date": "2021-05-04",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Project Hail Mary erscheint",
+    "description": "Andy Weirs Science-Fiction-Roman, auf Deutsch als Der Astronaut bekannt, erscheint auf Englisch. Ryland Grace erwacht ohne Erinnerung an Bord eines Raumschiffs und muss ein wissenschaftliches Rätsel lösen, von dessen Lösung das Überleben der Menschheit abhängt.",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/611060/project-hail-mary-movie-tie-in-by-andy-weir/9780593135204/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "outer-wilds-steam-release",
+    "date": "2020-06-18",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Outer Wilds erscheint auf Steam",
+    "description": "Das bereits 2019 auf anderen Plattformen veröffentlichte Erkundungsspiel von Mobius Digital kommt auf Steam heraus. Spieler untersuchen ein Sonnensystem, das in einer Zeitschleife gefangen ist, und erschließen dessen Geheimnisse durch Beobachtung und Entdeckungen.",
+    "sources": [
+      "https://store.steampowered.com/app/753640/Outer_Wilds/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "mistborn-final-empire-publication",
+    "date": "2006-07-25",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Mistborn: The Final Empire erscheint",
+    "description": "Brandon Sandersons erster Mistborn-Roman erscheint in englischer Sprache. In einer von Asche und Nebel geprägten Welt plant eine Gruppe von Rebellen den Sturz eines unsterblichen Herrschers. Das Magiesystem verknüpft übernatürliche Fähigkeiten mit Metallen.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765311788/mistborn/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-way-of-kings-publication",
+    "date": "2010-08-31",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Way of Kings erscheint",
+    "description": "Brandon Sanderson beginnt mit diesem englischsprachigen Roman die Sturmlicht-Chroniken. Gewaltige Stürme prägen auf dem Planeten Roshar nicht nur die Landschaft und Ökologie, sondern auch Architektur und Gesellschaft.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765326355/thewayofkings/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "satisfactory-1-0-release",
+    "date": "2024-09-10",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Satisfactory erscheint in Version 1.0",
+    "description": "Coffee Stain Studios veröffentlicht die Vollversion seines Fabrikaufbauspiels. Auf einem fremden Planeten verbinden Spieler Produktionsmaschinen, Förderbänder und Energieversorgung zu immer komplexeren automatisierten Anlagen, allein oder gemeinsam.",
+    "sources": [
+      "https://store.steampowered.com/app/526870/Satisfactory/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-andor-series-premiere",
+    "date": "2022-09-21",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Wars: Andor startet",
+    "description": "Die von Tony Gilroy entwickelte Serie startet mit drei Folgen auf Disney+. Fünf Jahre vor Rogue One setzt die Geschichte um Cassian Andor ein und zeigt, wie sich Widerstand gegen das Imperium entwickelt.",
+    "sources": [
+      "https://www.starwars.com/news/andor-is-here"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-compute-module-4-release",
+    "date": "2020-10-19",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Compute Module 4 erscheint",
+    "description": "Raspberry Pi bringt die modulare Variante des Raspberry Pi 4 auf den Markt. Das kompakte System-on-Module lässt sich mit eigenen Trägerplatinen und optional integriertem eMMC-Speicher in industrielle und eingebettete Systeme integrieren. Der Einstiegspreis beträgt 25 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-compute-module-4/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-compute-module-5-release",
+    "date": "2024-11-27",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Compute Module 5 erscheint",
+    "description": "Raspberry Pi veröffentlicht die modulare Ausführung des Raspberry Pi 5. Sie richtet sich insbesondere an Entwickler eigener Trägerplatinen für Industrie- und Embedded-Anwendungen. Der Einführungspreis beginnt bei 45 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/compute-module-5-on-sale-now/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-talos-principle-release",
+    "date": "2014-12-11",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Talos Principle erscheint",
+    "description": "Croteam veröffentlicht auf Steam ein Rätselspiel aus der Egoperspektive, das technische Denkaufgaben mit philosophischer Science-Fiction verbindet. Die Geschichte regt dazu an, über künstliche Intelligenz, Bewusstsein und menschliche Identität nachzudenken.",
+    "sources": [
+      "https://store.steampowered.com/oldnews/15242"
+    ],
+    "recurring": true,
+    "updated": "2026-12-26T07:44:59Z",
+    "sequence": 0
+  }
+]
