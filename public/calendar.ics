@@ -296,6 +296,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:star-trek-voyager-premiere@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000116
+DTEND;VALUE=DATE:20000117
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Trek: Voyager startet (1995)
+DESCRIPTION:Mit der Doppelfolge Caretaker beginnt die Serie um Captain Kath
+ ryn Janeway. Die USS Voyager wird in den Delta-Quadranten versetzt und mus
+ s einen Weg zurück in die Heimat finden.\n\nOriginaldatum: 1995-01-16\n\n
+ Quellen:\nhttps://www.startrek.com/en-un/news/20-years-ago-today-voyager-d
+ ebuted-with-caretaker
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1706-01-17@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -504,6 +522,23 @@ DESCRIPTION:Die unbemannte NASA-Mission soll den Mond erkunden\, verfehlt i
  hn aber.\n\nOriginaldatum: 1962-01-26\n\nQuellen:\nhttps://en.wikipedia.or
  g/wiki/January_26
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-witness-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20160126
+DTEND;VALUE=DATE:20160127
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 The Witness erscheint (2016)
+DESCRIPTION:Thekla veröffentlicht ein Erkundungs- und Rätselspiel\, in de
+ m Spieler auf einer Insel die Regeln zahlreicher Labyrinthaufgaben durch B
+ eobachtung und Experimentieren selbst erschließen.\n\nOriginaldatum: 2016
+ -01-26\n\nQuellen:\nhttps://store.steampowered.com/app/210970/The_Witness/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1108,6 +1143,24 @@ DESCRIPTION:ConcernedApe veröffentlicht die Bauernhof- und Lebenssimulatio
  etreiben\, ihre Umgebung erkunden und Beziehungen zu den Dorfbewohnern auf
  bauen.\n\nOriginaldatum: 2016-02-26\n\nQuellen:\nhttps://store.steampowere
  d.com/app/413150/Stardew_Valley/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:into-the-breach-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20180227
+DTEND;VALUE=DATE:20180228
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Into the Breach erscheint (2018)
+DESCRIPTION:Subset Games veröffentlicht sein rundenbasiertes Strategiespie
+ l für Windows. Mit Kampfrobotern müssen Spieler Städte vor außerirdisc
+ hen Kreaturen schützen\; die angekündigten gegnerischen Aktionen ermögl
+ ichen vorausschauende taktische Entscheidungen.\n\nOriginaldatum: 2018-02-
+ 27\n\nQuellen:\nhttps://store.steampowered.com/app/590380/Into_the_Breach/
 CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1796,6 +1849,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a-memory-called-empire-publication@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20190326
+DTEND;VALUE=DATE:20190327
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 A Memory Called Empire erscheint (2019)
+DESCRIPTION:Arkady Martines Debütroman eröffnet die Teixcalaan-Reihe. Ein
+ e Botschafterin gerät in die politischen Konflikte eines interstellaren I
+ mperiums\; der Roman erhält 2020 den Hugo Award als bester Roman.\n\nOrig
+ inaldatum: 2019-03-26\n\nQuellen:\nhttps://us.macmillan.com/books/97812501
+ 86430/amemorycalledempire/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1953-03-26@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1824,6 +1895,25 @@ DESCRIPTION:Der erste Mensch im Weltraum stirbt bei einem Trainingsflug.\n\
  nOriginaldatum: 1968-03-27\n\nQuellen:\nhttps://en.wikipedia.org/wiki/Yuri
  _Gagarin
 CATEGORIES:raumfahrt,todestag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-name-of-the-wind-publication@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20070327
+DTEND;VALUE=DATE:20070328
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Name of the Wind erscheint (2007)
+DESCRIPTION:Patrick Rothfuss veröffentlicht den Auftakt der Königsmörder
+ -Chronik. Der Musiker und Magier Kvothe erzählt seine eigene Lebensgeschi
+ chte\, in der sich erlebte Wirklichkeit und die Entstehung einer Legende b
+ egegnen.\n\nOriginaldatum: 2007-03-27\n\nQuellen:\nhttps://www.penguinrand
+ omhouse.com/books/297978/the-name-of-the-wind-10th-anniversary-deluxe-edit
+ ion-by-patrick-rothfuss/9781101147160/
+CATEGORIES:fantasy,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2430,6 +2520,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:kerbal-space-program-1-0-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150427
+DTEND;VALUE=DATE:20150428
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Kerbal Space Program 1.0 erscheint (2015)
+DESCRIPTION:Nach der Early-Access-Phase veröffentlicht Squad die Version 1
+ .0 seiner Raumfahrtsimulation. Spieler konstruieren Raketen\, planen Manö
+ ver und lernen spielerisch die Grundlagen der Orbitalmechanik kennen.\n\nO
+ riginaldatum: 2015-04-27\n\nQuellen:\nhttps://store.steampowered.com/app/2
+ 20200/kerbal-space-program/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1906-04-28@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2525,6 +2633,25 @@ DESCRIPTION:Am Dartmouth College beginnt die Geschichte einer besonders zug
  änglichen Programmiersprache.\n\nOriginaldatum: 1964-05-01\n\nQuellen:\nh
  ttps://en.wikipedia.org/wiki/BASIC
 CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:all-systems-red-publication@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 All Systems Red erscheint (2017)
+DESCRIPTION:Martha Wells eröffnet die Murderbot Diaries mit einer Novelle 
+ über eine autonome Sicherheitseinheit\, die ihre eigene Kontrollsoftware 
+ überwunden hat. Das Werk thematisiert künstliches Bewusstsein\, Selbstbe
+ stimmung und Konzernmacht und erhält unter anderem den Hugo und den Nebul
+ a Award.\n\nOriginaldatum: 2017-05-02\n\nQuellen:\nhttps://us.macmillan.co
+ m/books/9780765397539/allsystemsred/
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3166,6 +3293,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:leviathan-wakes-uk-publication@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20110602
+DTEND;VALUE=DATE:20110603
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Leviathan Wakes erscheint als britisches E-Book (2011)
+DESCRIPTION:Orbit veröffentlicht in Großbritannien die elektronische Ausg
+ abe des ersten Expanse-Romans von James S. A. Corey. Die Handlung verbinde
+ t eine Verschwörung im besiedelten Sonnensystem mit politischen Konflikte
+ n zwischen Erde\, Mars und Asteroidengürtel. Das US-Verlagsdatum weicht a
+ b.\n\nOriginaldatum: 2011-06-02\n\nQuellen:\nhttps://www.littlebrown.co.uk
+ /titles/james-s-a-corey/leviathan-wakes/9780748122967/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1965-06-03@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3591,6 +3737,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:arduino-uno-r4-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230626
+DTEND;VALUE=DATE:20230627
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Arduino UNO R4 erscheint (2023)
+DESCRIPTION:Arduino bringt UNO R4 Minima und UNO R4 WiFi auf den Markt. Bei
+ de nutzen den 32-Bit-Mikrocontroller Renesas RA4M1 mit Arm Cortex-M4 und b
+ ehalten den vertrauten UNO-Formfaktor sowie die Betriebsspannung von 5 Vol
+ t bei.\n\nOriginaldatum: 2023-06-26\n\nQuellen:\nhttps://blog.arduino.cc/2
+ 023/06/26/uno-r4-the-new-dimension-of-making/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1948-06-26@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3941,6 +4105,24 @@ DESCRIPTION:Die Saturn V bringt Armstrong\, Aldrin und Collins auf den Weg
  zum Mond.\n\nOriginaldatum: 1969-07-16\n\nQuellen:\nhttps://en.wikipedia.o
  rg/wiki/July_16
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:arduino-nano-esp32-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230717
+DTEND;VALUE=DATE:20230718
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Arduino Nano ESP32 wird vorgestellt (2023)
+DESCRIPTION:Arduino erweitert die Nano-Familie um ein kompaktes Board mit E
+ SP32-S3. Es verbindet den gewohnten Nano-Formfaktor mit WLAN\, Bluetooth u
+ nd MicroPython-Unterstützung für vernetzte Mikrocontroller-Projekte.\n\n
+ Originaldatum: 2023-07-17\n\nQuellen:\nhttps://blog.arduino.cc/2023/07/17/
+ introducing-the-nano-esp32-thats-iot/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4317,6 +4499,25 @@ DESCRIPTION:Der romantische Dichter schreibt unter anderem das mythologisch
   inspirierte Prometheus Unbound.\n\nOriginaldatum: 1792-08-04\n\nQuellen:\
  nhttps://en.wikipedia.org/wiki/Percy_Bysshe_Shelley
 CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-fifth-season-publication@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150804
+DTEND;VALUE=DATE:20150805
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Fifth Season erscheint (2015)
+DESCRIPTION:N. K. Jemisin beginnt mit diesem Roman die Broken-Earth-Trilogi
+ e. In einer von geologischen Katastrophen geprägten Welt spielen Menschen
+  mit der Fähigkeit zur Beeinflussung seismischer Kräfte eine zentrale Ro
+ lle. Der Roman gewinnt den Hugo Award.\n\nOriginaldatum: 2015-08-04\n\nQue
+ llen:\nhttps://www.hachettebookgroup.com/titles/n-k-jemisin/the-fifth-seas
+ on/9780316229296/
+CATEGORIES:fantasy,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5156,6 +5357,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ftl-faster-than-light-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20120914
+DTEND;VALUE=DATE:20120915
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 FTL: Faster Than Light erscheint (2012)
+DESCRIPTION:Subset Games veröffentlicht eine Raumschiffsimulation mit zuf
+ ällig erzeugten Sektoren. Spieler verwalten Besatzung\, Energieversorgung
+  und Schiffssysteme\, während sie auf ihrer Reise schwierige Entscheidung
+ en treffen müssen.\n\nOriginaldatum: 2012-09-14\n\nQuellen:\nhttps://stor
+ e.steampowered.com/app/212680/FTL_Faster_Than_Light/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2015-09-14@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5184,6 +5403,24 @@ DESCRIPTION:Die Sonde umrundet mit biologischen Proben den Mond und kehrt z
  ur Erde zurück.\n\nOriginaldatum: 1968-09-15\n\nQuellen:\nhttps://en.wiki
  pedia.org/wiki/September_15
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:undertale-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150915
+DTEND;VALUE=DATE:20150916
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Undertale erscheint (2015)
+DESCRIPTION:Toby Fox veröffentlicht ein Rollenspiel\, in dem Begegnungen m
+ it Monstern auch ohne deren Vernichtung gelöst werden können. Die Entsch
+ eidungen der Spieler beeinflussen den Verlauf der Geschichte.\n\nOriginald
+ atum: 2015-09-15\n\nQuellen:\nhttps://store.steampowered.com/app/391540/Un
+ dertale/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5514,6 +5751,25 @@ DESCRIPTION:Die Zeichentrickserie verlegt moderne Alltagssituationen in ein
  e fantasievolle Steinzeit.\n\nOriginaldatum: 1960-09-30\n\nQuellen:\nhttps
  ://en.wikipedia.org/wiki/September_30
 CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ancillary-justice-publication@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20131001
+DTEND;VALUE=DATE:20131002
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Ancillary Justice erscheint (2013)
+DESCRIPTION:Ann Leckies Science-Fiction-Roman erzählt von Breq\, dem verbl
+ iebenen menschlichen Körper einer einst über ein Raumschiff und zahlreic
+ he Körper verteilten künstlichen Intelligenz. Das Werk gewinnt den Hugo\
+ , Nebula und Arthur C. Clarke Award.\n\nOriginaldatum: 2013-10-01\n\nQuell
+ en:\nhttps://www.hachettebookgroup.com/titles/ann-leckie/ancillary-justice
+ /9780316246637/
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5907,6 +6163,24 @@ DESCRIPTION:Das frühe kommerzielle Transistorradio zeigt das Potenzial kle
  iner batteriebetriebener Elektronik.\n\nOriginaldatum: 1954-10-18\n\nQuell
  en:\nhttps://en.wikipedia.org/wiki/October_18
 CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:return-of-the-obra-dinn-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20181018
+DTEND;VALUE=DATE:20181019
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Return of the Obra Dinn erscheint (2018)
+DESCRIPTION:Lucas Pope veröffentlicht ein Detektivspiel über ein verschwu
+ ndenes Handelsschiff. Als Versicherungsprüfer rekonstruiert man anhand vo
+ n Indizien das Schicksal der Menschen an Bord. Die monochrome Darstellung 
+ erinnert an frühe Computergrafik.\n\nOriginaldatum: 2018-10-18\n\nQuellen
+ :\nhttps://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6596,6 +6870,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:star-trek-first-contact-film-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001122
+DTEND;VALUE=DATE:20001123
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Trek: Der erste Kontakt kommt ins Kino (1996)
+DESCRIPTION:Jonathan Frakes inszeniert den zweiten Kinofilm mit der Besatzu
+ ng aus The Next Generation. Zeitreisen und die Borg stehen im Mittelpunkt 
+ der Handlung\, die mit der Vorgeschichte des ersten Kontakts zwischen Mens
+ chen und Vulkaniern verbunden ist. Dieses Datum bezeichnet den Kinostart\,
+  nicht das fiktive Ereignis.\n\nOriginaldatum: 1996-11-22\n\nQuellen:\nhtt
+ ps://www.startrek.com/en-un/news/first-contact-19-years-later
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1963-11-23@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -6658,6 +6951,24 @@ DESCRIPTION:Die allgemeine Relativitätstheorie beschreibt Gravitation durc
  h die Geometrie der Raumzeit.\n\nOriginaldatum: 1915-11-25\n\nQuellen:\nht
  tps://en.wikipedia.org/wiki/Einstein_field_equations
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-pico-2-w-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241125
+DTEND;VALUE=DATE:20241126
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Pico 2 W erscheint (2024)
+DESCRIPTION:Raspberry Pi bringt die drahtlos vernetzte Variante des Pico 2 
+ mit RP2350-Mikrocontroller auf den Markt. Sie kombiniert den neuen Chip mi
+ t dem Funkmodul des ursprünglichen Pico W und kostet zur Einführung 7 US
+ -Dollar.\n\nOriginaldatum: 2024-11-25\n\nQuellen:\nhttps://www.raspberrypi
+ .com/news/raspberry-pi-pico-2-w-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7238,6 +7549,25 @@ DESCRIPTION:Das Strahlflugzeug trägt später zur Verbreitung des Langstrec
  kenjetverkehrs bei.\n\nOriginaldatum: 1957-12-20\n\nQuellen:\nhttps://en.w
  ikipedia.org/wiki/December_20
 CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:star-wars-rise-of-skywalker-release@nauen.github.io
+DTSTAMP:20261227T074517Z
+LAST-MODIFIED:20261227T074517Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20191220
+DTEND;VALUE=DATE:20191221
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Wars: Der Aufstieg Skywalkers kommt in die US-Kinos (2019
+ )
+DESCRIPTION:Der von J. J. Abrams inszenierte neunte Hauptfilm beendet die S
+ kywalker-Saga. Rey stellt sich ihrem Schicksal\, während der Konflikt um 
+ die Zukunft der Galaxis seinen Abschluss findet.\n\nOriginaldatum: 2019-12
+ -20\n\nQuellen:\nhttps://www.starwars.com/news/star-wars-the-rise-of-skywa
+ lker-is-here
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
