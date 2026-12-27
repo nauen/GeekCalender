@@ -1,0 +1,254 @@
+[
+  {
+    "id": "star-trek-voyager-premiere",
+    "date": "1995-01-16",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Trek: Voyager startet",
+    "description": "Mit der Doppelfolge Caretaker beginnt die Serie um Captain Kathryn Janeway. Die USS Voyager wird in den Delta-Quadranten versetzt und muss einen Weg zurück in die Heimat finden.",
+    "sources": [
+      "https://www.startrek.com/en-un/news/20-years-ago-today-voyager-debuted-with-caretaker"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-witness-release",
+    "date": "2016-01-26",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Witness erscheint",
+    "description": "Thekla veröffentlicht ein Erkundungs- und Rätselspiel, in dem Spieler auf einer Insel die Regeln zahlreicher Labyrinthaufgaben durch Beobachtung und Experimentieren selbst erschließen.",
+    "sources": [
+      "https://store.steampowered.com/app/210970/The_Witness/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "into-the-breach-release",
+    "date": "2018-02-27",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Into the Breach erscheint",
+    "description": "Subset Games veröffentlicht sein rundenbasiertes Strategiespiel für Windows. Mit Kampfrobotern müssen Spieler Städte vor außerirdischen Kreaturen schützen; die angekündigten gegnerischen Aktionen ermöglichen vorausschauende taktische Entscheidungen.",
+    "sources": [
+      "https://store.steampowered.com/app/590380/Into_the_Breach/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "a-memory-called-empire-publication",
+    "date": "2019-03-26",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "A Memory Called Empire erscheint",
+    "description": "Arkady Martines Debütroman eröffnet die Teixcalaan-Reihe. Eine Botschafterin gerät in die politischen Konflikte eines interstellaren Imperiums; der Roman erhält 2020 den Hugo Award als bester Roman.",
+    "sources": [
+      "https://us.macmillan.com/books/9781250186430/amemorycalledempire/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-name-of-the-wind-publication",
+    "date": "2007-03-27",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Name of the Wind erscheint",
+    "description": "Patrick Rothfuss veröffentlicht den Auftakt der Königsmörder-Chronik. Der Musiker und Magier Kvothe erzählt seine eigene Lebensgeschichte, in der sich erlebte Wirklichkeit und die Entstehung einer Legende begegnen.",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/297978/the-name-of-the-wind-10th-anniversary-deluxe-edition-by-patrick-rothfuss/9781101147160/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "kerbal-space-program-1-0-release",
+    "date": "2015-04-27",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Kerbal Space Program 1.0 erscheint",
+    "description": "Nach der Early-Access-Phase veröffentlicht Squad die Version 1.0 seiner Raumfahrtsimulation. Spieler konstruieren Raketen, planen Manöver und lernen spielerisch die Grundlagen der Orbitalmechanik kennen.",
+    "sources": [
+      "https://store.steampowered.com/app/220200/kerbal-space-program/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "all-systems-red-publication",
+    "date": "2017-05-02",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "All Systems Red erscheint",
+    "description": "Martha Wells eröffnet die Murderbot Diaries mit einer Novelle über eine autonome Sicherheitseinheit, die ihre eigene Kontrollsoftware überwunden hat. Das Werk thematisiert künstliches Bewusstsein, Selbstbestimmung und Konzernmacht und erhält unter anderem den Hugo und den Nebula Award.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765397539/allsystemsred/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "leviathan-wakes-uk-publication",
+    "date": "2011-06-02",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Leviathan Wakes erscheint als britisches E-Book",
+    "description": "Orbit veröffentlicht in Großbritannien die elektronische Ausgabe des ersten Expanse-Romans von James S. A. Corey. Die Handlung verbindet eine Verschwörung im besiedelten Sonnensystem mit politischen Konflikten zwischen Erde, Mars und Asteroidengürtel. Das US-Verlagsdatum weicht ab.",
+    "sources": [
+      "https://www.littlebrown.co.uk/titles/james-s-a-corey/leviathan-wakes/9780748122967/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "arduino-uno-r4-release",
+    "date": "2023-06-26",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Arduino UNO R4 erscheint",
+    "description": "Arduino bringt UNO R4 Minima und UNO R4 WiFi auf den Markt. Beide nutzen den 32-Bit-Mikrocontroller Renesas RA4M1 mit Arm Cortex-M4 und behalten den vertrauten UNO-Formfaktor sowie die Betriebsspannung von 5 Volt bei.",
+    "sources": [
+      "https://blog.arduino.cc/2023/06/26/uno-r4-the-new-dimension-of-making/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "arduino-nano-esp32-release",
+    "date": "2023-07-17",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Arduino Nano ESP32 wird vorgestellt",
+    "description": "Arduino erweitert die Nano-Familie um ein kompaktes Board mit ESP32-S3. Es verbindet den gewohnten Nano-Formfaktor mit WLAN, Bluetooth und MicroPython-Unterstützung für vernetzte Mikrocontroller-Projekte.",
+    "sources": [
+      "https://blog.arduino.cc/2023/07/17/introducing-the-nano-esp32-thats-iot/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-fifth-season-publication",
+    "date": "2015-08-04",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Fifth Season erscheint",
+    "description": "N. K. Jemisin beginnt mit diesem Roman die Broken-Earth-Trilogie. In einer von geologischen Katastrophen geprägten Welt spielen Menschen mit der Fähigkeit zur Beeinflussung seismischer Kräfte eine zentrale Rolle. Der Roman gewinnt den Hugo Award.",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/n-k-jemisin/the-fifth-season/9780316229296/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "ftl-faster-than-light-release",
+    "date": "2012-09-14",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "FTL: Faster Than Light erscheint",
+    "description": "Subset Games veröffentlicht eine Raumschiffsimulation mit zufällig erzeugten Sektoren. Spieler verwalten Besatzung, Energieversorgung und Schiffssysteme, während sie auf ihrer Reise schwierige Entscheidungen treffen müssen.",
+    "sources": [
+      "https://store.steampowered.com/app/212680/FTL_Faster_Than_Light/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "undertale-release",
+    "date": "2015-09-15",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Undertale erscheint",
+    "description": "Toby Fox veröffentlicht ein Rollenspiel, in dem Begegnungen mit Monstern auch ohne deren Vernichtung gelöst werden können. Die Entscheidungen der Spieler beeinflussen den Verlauf der Geschichte.",
+    "sources": [
+      "https://store.steampowered.com/app/391540/Undertale/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "ancillary-justice-publication",
+    "date": "2013-10-01",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Ancillary Justice erscheint",
+    "description": "Ann Leckies Science-Fiction-Roman erzählt von Breq, dem verbliebenen menschlichen Körper einer einst über ein Raumschiff und zahlreiche Körper verteilten künstlichen Intelligenz. Das Werk gewinnt den Hugo, Nebula und Arthur C. Clarke Award.",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/ann-leckie/ancillary-justice/9780316246637/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "return-of-the-obra-dinn-release",
+    "date": "2018-10-18",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Return of the Obra Dinn erscheint",
+    "description": "Lucas Pope veröffentlicht ein Detektivspiel über ein verschwundenes Handelsschiff. Als Versicherungsprüfer rekonstruiert man anhand von Indizien das Schicksal der Menschen an Bord. Die monochrome Darstellung erinnert an frühe Computergrafik.",
+    "sources": [
+      "https://store.steampowered.com/app/653530/Return_of_the_Obra_Dinn/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-trek-first-contact-film-release",
+    "date": "1996-11-22",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Trek: Der erste Kontakt kommt ins Kino",
+    "description": "Jonathan Frakes inszeniert den zweiten Kinofilm mit der Besatzung aus The Next Generation. Zeitreisen und die Borg stehen im Mittelpunkt der Handlung, die mit der Vorgeschichte des ersten Kontakts zwischen Menschen und Vulkaniern verbunden ist. Dieses Datum bezeichnet den Kinostart, nicht das fiktive Ereignis.",
+    "sources": [
+      "https://www.startrek.com/en-un/news/first-contact-19-years-later"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-pico-2-w-release",
+    "date": "2024-11-25",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Pico 2 W erscheint",
+    "description": "Raspberry Pi bringt die drahtlos vernetzte Variante des Pico 2 mit RP2350-Mikrocontroller auf den Markt. Sie kombiniert den neuen Chip mit dem Funkmodul des ursprünglichen Pico W und kostet zur Einführung 7 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-rise-of-skywalker-release",
+    "date": "2019-12-20",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Wars: Der Aufstieg Skywalkers kommt in die US-Kinos",
+    "description": "Der von J. J. Abrams inszenierte neunte Hauptfilm beendet die Skywalker-Saga. Rey stellt sich ihrem Schicksal, während der Konflikt um die Zukunft der Galaxis seinen Abschluss findet.",
+    "sources": [
+      "https://www.starwars.com/news/star-wars-the-rise-of-skywalker-is-here"
+    ],
+    "recurring": true,
+    "updated": "2026-12-27T07:45:17Z",
+    "sequence": 0
+  }
+]
