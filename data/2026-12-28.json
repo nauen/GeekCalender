@@ -1,0 +1,198 @@
+[
+  {
+    "id": "esp32-p4-announcement",
+    "date": "2023-01-05",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Espressif kündigt den ESP32-P4 an",
+    "description": "Espressif stellt einen Mikrocontroller für anspruchsvolle eingebettete Anwendungen in Aussicht. Der ESP32-P4 besitzt zwei leistungsfähige RISC-V-Kerne mit bis zu 400 MHz, KI-Befehlserweiterungen und schnelle Peripherieschnittstellen für Mensch-Maschine-Interaktion und Edge-Computing.",
+    "sources": [
+      "https://www.espressif.com/en/node/6425"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "godot-3-0-release",
+    "date": "2018-01-29",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Godot 3.0 erscheint",
+    "description": "Die freie Spiele-Engine erhält einen neuen 3D-Renderer mit physikalisch basierter Darstellung (PBR), C#-Unterstützung, GDNative für native Erweiterungen und die Bullet-Physikengine. Das Update bringt weitreichende Änderungen gegenüber Godot 2.",
+    "sources": [
+      "https://godotengine.org/article/godot-3-0-released/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "firewatch-release",
+    "date": "2016-02-09",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Firewatch erscheint",
+    "description": "Campo Santo veröffentlicht ein erzählerisches Abenteuer aus der Ich-Perspektive. In der Wildnis von Wyoming erkundet der Spieler als Feuerwächter eine geheimnisvolle Umgebung und kommuniziert über ein Funkgerät. Das Spiel rückt Dialoge und Erkundung statt klassischer Kämpfe in den Vordergrund.",
+    "sources": [
+      "https://store.steampowered.com/app/383870/Firewatch/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "ori-blind-forest-release",
+    "date": "2015-03-11",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Ori and the Blind Forest erscheint",
+    "description": "Moon Studios und Microsoft veröffentlichen ein atmosphärisches Action-Plattformspiel. Die Geschichte eines kleinen verwaisten Waldgeistes verbindet Erkundung, Geschicklichkeitsaufgaben und eine märchenhafte Welt mit handgezeichnet wirkenden Landschaften.",
+    "sources": [
+      "https://store.steampowered.com/app/261570/Ori_and_the_Blind_Forest/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-hq-camera-release",
+    "date": "2020-04-30",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi High Quality Camera erscheint",
+    "description": "Raspberry Pi stellt ein Kameramodul mit 12,3-Megapixel-Sony-IMX477-Sensor und wechselbaren C- und CS-Mount-Objektiven vor. Es eröffnet neue Möglichkeiten für Mikroskopie, Astronomie und selbst gebaute Kameras; der Einführungspreis beträgt 50 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/new-product-raspberry-pi-high-quality-camera-on-sale-now-at-50/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-swapper-release",
+    "date": "2013-05-30",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Swapper erscheint",
+    "description": "Facepalm Games veröffentlicht ein Science-Fiction-Rätselspiel, das auf einer abgelegenen Raumstation spielt. Durch das Erzeugen von Doppelgängern und den Wechsel zwischen ihnen löst man räumliche Aufgaben. Die Geschichte beschäftigt sich mit Bewusstsein und Identität.",
+    "sources": [
+      "https://store.steampowered.com/app/231160/The_Swapper/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-radio-module-2-release",
+    "date": "2025-06-30",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Radio Module 2 erscheint",
+    "description": "Raspberry Pi veröffentlicht sein erstes eigenständiges WLAN- und Bluetooth-Funkmodul. Es nutzt den Infineon CYW43439 wie Pico W und Pico 2 W und erleichtert die Integration drahtloser Kommunikation in eigene RP2040- und RP2350-Platinen. Der Einführungspreis beträgt vier US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-radio-module-2-available-now-at-4/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "inside-steam-release",
+    "date": "2016-07-07",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "INSIDE erscheint auf Steam",
+    "description": "Playdead veröffentlicht die PC-Fassung seines düsteren Rätsel-Plattformspiels auf Steam. Ein Junge gerät in eine bedrohliche, von geheimnisvollen Experimenten geprägte Welt. Die Geschichte wird vorwiegend über Umgebung, Bewegung und Klang vermittelt.",
+    "sources": [
+      "https://store.steampowered.com/app/304430/Inside/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "star-wars-ahsoka-series-premiere",
+    "date": "2023-08-23",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Star Wars: Ahsoka startet",
+    "description": "Lucasfilm meldet die Premiere der ersten beiden Episoden auf Disney+. Rosario Dawson spielt die ehemalige Jedi Ahsoka Tano, die nach dem Sturz des Imperiums einer neuen Bedrohung nachgeht. Das Datum entspricht der offiziellen Meldung vom 23. August; in amerikanischen Zeitzonen begann die Ausstrahlung bereits am Vorabend.",
+    "sources": [
+      "https://www.starwars.com/news/ahsoka-is-here"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "spelunky-2-steam-release",
+    "date": "2020-09-29",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Spelunky 2 erscheint auf Steam",
+    "description": "Die PC-Version des Roguelike-Plattformspiels von Mossmouth und BlitWorks erscheint. Eine neue Generation von Abenteurern erkundet auf dem Mond prozedural erzeugte Höhlen voller Fallen und Schätze. Jeder Durchlauf bietet neue Kombinationen von Herausforderungen.",
+    "sources": [
+      "https://store.steampowered.com/app/418530/Spelunky_2/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "python-3-9-release",
+    "date": "2020-10-05",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Python 3.9 erscheint",
+    "description": "Python 3.9 führt einen neuen PEG-Parser, Vereinigungsoperatoren für Dictionaries und generische Typannotationen für Standardkollektionen ein. Das Modul zoneinfo ermöglicht die Nutzung der IANA-Zeitzonendatenbank.",
+    "sources": [
+      "https://www.python.org/downloads/release/python-390/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "python-3-8-release",
+    "date": "2019-10-14",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Python 3.8 führt den Walross-Operator ein",
+    "description": "Python 3.8 ermöglicht mit dem Walross-Operator := Zuweisungen innerhalb von Ausdrücken. Weitere Neuerungen sind rein positionale Funktionsparameter, Audit-Hooks und das Vectorcall-Aufrufprotokoll zur Beschleunigung von Funktionsaufrufen in CPython.",
+    "sources": [
+      "https://www.python.org/downloads/release/python-380/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-touch-display-2-release",
+    "date": "2024-11-04",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Touch Display 2 erscheint",
+    "description": "Raspberry Pi veröffentlicht ein schlankeres Sieben-Zoll-Touchdisplay mit 720 × 1280 Pixeln und kapazitiver Erkennung von bis zu fünf Fingern. Es wird über die DSI-Schnittstelle angeschlossen und von Raspberry Pi OS unterstützt.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-touch-display-2-on-sale-now-at-60/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  },
+  {
+    "id": "gris-release",
+    "date": "2018-12-13",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "GRIS erscheint",
+    "description": "Nomada Studio und Devolver Digital veröffentlichen ein künstlerisches Plattformabenteuer. Die Reise der Hauptfigur durch eine zunächst farbarme Welt verarbeitet Trauer und verbindet neue Fähigkeiten mit Rätseln, handgezeichneten Bildern und Musik.",
+    "sources": [
+      "https://store.steampowered.com/app/683320/GRIS/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-28T07:54:50Z",
+    "sequence": 0
+  }
+]
