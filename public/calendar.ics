@@ -86,6 +86,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:esp32-p4-announcement@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230105
+DTEND;VALUE=DATE:20230106
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Espressif kündigt den ESP32-P4 an (2023)
+DESCRIPTION:Espressif stellt einen Mikrocontroller für anspruchsvolle eing
+ ebettete Anwendungen in Aussicht. Der ESP32-P4 besitzt zwei leistungsfähi
+ ge RISC-V-Kerne mit bis zu 400 MHz\, KI-Befehlserweiterungen und schnelle 
+ Peripherieschnittstellen für Mensch-Maschine-Interaktion und Edge-Computi
+ ng.\n\nOriginaldatum: 2023-01-05\n\nQuellen:\nhttps://www.espressif.com/en
+ /node/6425
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2014-01-05@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -575,6 +594,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:godot-3-0-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20180129
+DTEND;VALUE=DATE:20180130
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Godot 3.0 erscheint (2018)
+DESCRIPTION:Die freie Spiele-Engine erhält einen neuen 3D-Renderer mit phy
+ sikalisch basierter Darstellung (PBR)\, C#-Unterstützung\, GDNative für 
+ native Erweiterungen und die Bullet-Physikengine. Das Update bringt weitre
+ ichende Änderungen gegenüber Godot 2.\n\nOriginaldatum: 2018-01-29\n\nQu
+ ellen:\nhttps://godotengine.org/article/godot-3-0-released/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1926-01-29@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -783,6 +820,25 @@ DESCRIPTION:Die letzte Skylab-Besatzung beendet ihren rund 84 Tage dauernde
  n Aufenthalt.\n\nOriginaldatum: 1974-02-08\n\nQuellen:\nhttps://en.wikiped
  ia.org/wiki/February_8
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:firewatch-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20160209
+DTEND;VALUE=DATE:20160210
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Firewatch erscheint (2016)
+DESCRIPTION:Campo Santo veröffentlicht ein erzählerisches Abenteuer aus d
+ er Ich-Perspektive. In der Wildnis von Wyoming erkundet der Spieler als Fe
+ uerwächter eine geheimnisvolle Umgebung und kommuniziert über ein Funkge
+ rät. Das Spiel rückt Dialoge und Erkundung statt klassischer Kämpfe in 
+ den Vordergrund.\n\nOriginaldatum: 2016-02-09\n\nQuellen:\nhttps://store.s
+ teampowered.com/app/383870/Firewatch/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1514,6 +1570,25 @@ DESCRIPTION:Endeavour bringt das erste Bauteil des japanischen Forschungsla
  bors ins All.\n\nOriginaldatum: 2008-03-11\n\nQuellen:\nhttps://en.wikiped
  ia.org/wiki/March_11
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ori-blind-forest-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150311
+DTEND;VALUE=DATE:20150312
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Ori and the Blind Forest erscheint (2015)
+DESCRIPTION:Moon Studios und Microsoft veröffentlichen ein atmosphärische
+ s Action-Plattformspiel. Die Geschichte eines kleinen verwaisten Waldgeist
+ es verbindet Erkundung\, Geschicklichkeitsaufgaben und eine märchenhafte 
+ Welt mit handgezeichnet wirkenden Landschaften.\n\nOriginaldatum: 2015-03-
+ 11\n\nQuellen:\nhttps://store.steampowered.com/app/261570/Ori_and_the_Blin
+ d_Forest/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2604,6 +2679,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-hq-camera-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200430
+DTEND;VALUE=DATE:20200501
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi High Quality Camera erscheint (2020)
+DESCRIPTION:Raspberry Pi stellt ein Kameramodul mit 12\,3-Megapixel-Sony-IM
+ X477-Sensor und wechselbaren C- und CS-Mount-Objektiven vor. Es eröffnet 
+ neue Möglichkeiten für Mikroskopie\, Astronomie und selbst gebaute Kamer
+ as\; der Einführungspreis beträgt 50 US-Dollar.\n\nOriginaldatum: 2020-0
+ 4-30\n\nQuellen:\nhttps://www.raspberrypi.com/news/new-product-raspberry-p
+ i-high-quality-camera-on-sale-now-at-50/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:www-public-domain@nauen.github.io
 DTSTAMP:20261203T000000Z
 LAST-MODIFIED:20261203T000000Z
@@ -3224,6 +3318,25 @@ DESCRIPTION:Demo-2 eröffnet eine neue Phase kommerziell entwickelter beman
  nter Orbitalflüge.\n\nOriginaldatum: 2020-05-30\n\nQuellen:\nhttps://en.w
  ikipedia.org/wiki/May_30
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-swapper-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20130530
+DTEND;VALUE=DATE:20130531
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 The Swapper erscheint (2013)
+DESCRIPTION:Facepalm Games veröffentlicht ein Science-Fiction-Rätselspiel
+ \, das auf einer abgelegenen Raumstation spielt. Durch das Erzeugen von Do
+ ppelgängern und den Wechsel zwischen ihnen löst man räumliche Aufgaben.
+  Die Geschichte beschäftigt sich mit Bewusstsein und Identität.\n\nOrigi
+ naldatum: 2013-05-30\n\nQuellen:\nhttps://store.steampowered.com/app/23116
+ 0/The_Swapper/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3853,6 +3966,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-radio-module-2-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20250701
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Radio Module 2 erscheint (2025)
+DESCRIPTION:Raspberry Pi veröffentlicht sein erstes eigenständiges WLAN- 
+ und Bluetooth-Funkmodul. Es nutzt den Infineon CYW43439 wie Pico W und Pic
+ o 2 W und erleichtert die Integration drahtloser Kommunikation in eigene R
+ P2040- und RP2350-Platinen. Der Einführungspreis beträgt vier US-Dollar.
+ \n\nOriginaldatum: 2025-06-30\n\nQuellen:\nhttps://www.raspberrypi.com/new
+ s/raspberry-pi-radio-module-2-available-now-at-4/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1819-07-01@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3945,6 +4077,24 @@ DESCRIPTION:Joseph Meister erhält eine experimentelle Impfung und überleb
  t die drohende Erkrankung.\n\nOriginaldatum: 1885-07-06\n\nQuellen:\nhttps
  ://en.wikipedia.org/wiki/July_6
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:inside-steam-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20160707
+DTEND;VALUE=DATE:20160708
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 INSIDE erscheint auf Steam (2016)
+DESCRIPTION:Playdead veröffentlicht die PC-Fassung seines düsteren Rätse
+ l-Plattformspiels auf Steam. Ein Junge gerät in eine bedrohliche\, von ge
+ heimnisvollen Experimenten geprägte Welt. Die Geschichte wird vorwiegend 
+ über Umgebung\, Bewegung und Klang vermittelt.\n\nOriginaldatum: 2016-07-
+ 07\n\nQuellen:\nhttps://store.steampowered.com/app/304430/Inside/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4949,6 +5099,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:star-wars-ahsoka-series-premiere@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230823
+DTEND;VALUE=DATE:20230824
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Star Wars: Ahsoka startet (2023)
+DESCRIPTION:Lucasfilm meldet die Premiere der ersten beiden Episoden auf Di
+ sney+. Rosario Dawson spielt die ehemalige Jedi Ahsoka Tano\, die nach dem
+  Sturz des Imperiums einer neuen Bedrohung nachgeht. Das Datum entspricht 
+ der offiziellen Meldung vom 23. August\; in amerikanischen Zeitzonen began
+ n die Ausstrahlung bereits am Vorabend.\n\nOriginaldatum: 2023-08-23\n\nQu
+ ellen:\nhttps://www.starwars.com/news/ahsoka-is-here
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2016-08-24@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5739,6 +5908,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:spelunky-2-steam-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200929
+DTEND;VALUE=DATE:20200930
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Spelunky 2 erscheint auf Steam (2020)
+DESCRIPTION:Die PC-Version des Roguelike-Plattformspiels von Mossmouth und 
+ BlitWorks erscheint. Eine neue Generation von Abenteurern erkundet auf dem
+  Mond prozedural erzeugte Höhlen voller Fallen und Schätze. Jeder Durchl
+ auf bietet neue Kombinationen von Herausforderungen.\n\nOriginaldatum: 202
+ 0-09-29\n\nQuellen:\nhttps://store.steampowered.com/app/418530/Spelunky_2/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1960-09-30@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5885,6 +6072,24 @@ DESCRIPTION:Der erste Film der Eon-Bondreihe etabliert die Mischung aus Spi
  onage und fantastischer Technik.\n\nOriginaldatum: 1962-10-05\n\nQuellen:\
  nhttps://en.wikipedia.org/wiki/October_5
 CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-3-9-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201005
+DTEND;VALUE=DATE:20201006
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Python 3.9 erscheint (2020)
+DESCRIPTION:Python 3.9 führt einen neuen PEG-Parser\, Vereinigungsoperator
+ en für Dictionaries und generische Typannotationen für Standardkollektio
+ nen ein. Das Modul zoneinfo ermöglicht die Nutzung der IANA-Zeitzonendate
+ nbank.\n\nOriginaldatum: 2020-10-05\n\nQuellen:\nhttps://www.python.org/do
+ wnloads/release/python-390/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6046,6 +6251,24 @@ DESCRIPTION:Die US-Astronauten übertragen bewegte Bilder aus ihrem Raumsch
  iff zur Erde.\n\nOriginaldatum: 1968-10-14\n\nQuellen:\nhttps://en.wikiped
  ia.org/wiki/October_14
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:python-3-8-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20191014
+DTEND;VALUE=DATE:20191015
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Python 3.8 führt den Walross-Operator ein (2019)
+DESCRIPTION:Python 3.8 ermöglicht mit dem Walross-Operator := Zuweisungen 
+ innerhalb von Ausdrücken. Weitere Neuerungen sind rein positionale Funkti
+ onsparameter\, Audit-Hooks und das Vectorcall-Aufrufprotokoll zur Beschleu
+ nigung von Funktionsaufrufen in CPython.\n\nOriginaldatum: 2019-10-14\n\nQ
+ uellen:\nhttps://www.python.org/downloads/release/python-380/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6526,6 +6749,24 @@ DESCRIPTION:James Young Simpson erkennt die anästhetischen Eigenschaften d
  er Substanz.\n\nOriginaldatum: 1847-11-04\n\nQuellen:\nhttps://en.wikipedi
  a.org/wiki/November_4
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-touch-display-2-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241104
+DTEND;VALUE=DATE:20241105
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Touch Display 2 erscheint (2024)
+DESCRIPTION:Raspberry Pi veröffentlicht ein schlankeres Sieben-Zoll-Touchd
+ isplay mit 720 × 1280 Pixeln und kapazitiver Erkennung von bis zu fünf F
+ ingern. Es wird über die DSI-Schnittstelle angeschlossen und von Raspberr
+ y Pi OS unterstützt.\n\nOriginaldatum: 2024-11-04\n\nQuellen:\nhttps://ww
+ w.raspberrypi.com/news/raspberry-pi-touch-display-2-on-sale-now-at-60/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7383,6 +7624,24 @@ DESCRIPTION:Sein Experiment in Neufundland demonstriert nach eigener Darste
  llung Funkübertragung über den Atlantik.\n\nOriginaldatum: 1901-12-12\n\
  nQuellen:\nhttps://en.wikipedia.org/wiki/Guglielmo_Marconi
 CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gris-release@nauen.github.io
+DTSTAMP:20261228T075450Z
+LAST-MODIFIED:20261228T075450Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20181213
+DTEND;VALUE=DATE:20181214
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 GRIS erscheint (2018)
+DESCRIPTION:Nomada Studio und Devolver Digital veröffentlichen ein künstl
+ erisches Plattformabenteuer. Die Reise der Hauptfigur durch eine zunächst
+  farbarme Welt verarbeitet Trauer und verbindet neue Fähigkeiten mit Rät
+ seln\, handgezeichneten Bildern und Musik.\n\nOriginaldatum: 2018-12-13\n\
+ nQuellen:\nhttps://store.steampowered.com/app/683320/GRIS/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
