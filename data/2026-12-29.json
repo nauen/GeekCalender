@@ -1,0 +1,198 @@
+[
+  {
+    "id": "raspberry-pi-camera-module-3-release",
+    "date": "2023-01-09",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Camera Module 3 erscheint",
+    "description": "Raspberry Pi stellt vier Varianten seines Kameramoduls mit dem Sony-IMX708-Sensor (12 Megapixel) vor. Gegenüber den Vorgängern kommen motorischer Autofokus und HDR-Unterstützung hinzu; erhältlich sind Varianten mit normalem oder weitem Sichtfeld sowie infrarotempfindliche Ausführungen.",
+    "sources": [
+      "https://www.raspberrypi.com/news/new-autofocus-camera-modules/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "godot-2-0-release",
+    "date": "2016-02-23",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Godot 2.0 erscheint",
+    "description": "Die freie Spiele-Engine veröffentlicht Version 2.0 mit einem grundlegend überarbeiteten Editor. Verbesserungen am Skripteditor, am Debugger und die Möglichkeit, Szenen während des laufenden Spiels zu bearbeiten, erleichtern die Entwicklung von 2D- und 3D-Spielen.",
+    "sources": [
+      "https://godotengine.org/article/godot-engine-reaches-2-0-stable/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "nier-automata-steam-release",
+    "date": "2017-03-17",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "NieR:Automata erscheint auf Steam",
+    "description": "Das Action-Rollenspiel von PlatinumGames und Square Enix erreicht den PC über Steam. Im Mittelpunkt stehen die Androiden 2B, 9S und A2 in einer von Maschinen beherrschten Zukunft. Das Datum bezeichnet die Steam-Veröffentlichung, nicht den früheren Konsolenstart.",
+    "sources": [
+      "https://store.steampowered.com/app/524220/NieAutomata/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-goblin-emperor-publication",
+    "date": "2014-04-01",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Goblin Emperor erscheint",
+    "description": "Katherine Addisons Fantasyroman erzählt von einem jungen Halb-Goblin, der unerwartet den Kaiserthron erbt und sich in einer fremden höfischen Gesellschaft behaupten muss. Der Roman wurde für den Hugo und den Nebula Award nominiert und gewann einen Locus Award. Das Datum entspricht der US-E-Book-Ausgabe bei Macmillan.",
+    "sources": [
+      "https://us.macmillan.com/books/9781429946407/thegoblinemperor/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-city-and-the-city-us-publication",
+    "date": "2009-05-26",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The City & The City erscheint in den USA",
+    "description": "China Miéville verbindet einen Kriminalfall mit spekulativer Stadtfantasy: Ein Ermittler untersucht einen Mord in einer ungewöhnlich geteilten Stadtwelt. Der Roman gewann unter anderem den Hugo und den Arthur C. Clarke Award. Das Datum bezeichnet die US-E-Book-Ausgabe bei Del Rey.",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/114263/the-city-and-the-city-by-china-mieville/9780345515667/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "mass-effect-pc-release",
+    "date": "2008-05-28",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Mass Effect erscheint für den PC",
+    "description": "BioWares Science-Fiction-Rollenspiel führt Commander Shepard und seine Crew durch eine Galaxis voller außerirdischer Zivilisationen. Dialogentscheidungen, Erkundung und taktische Kämpfe prägen das Spiel. Das Datum entspricht der auf Steam angegebenen PC-Veröffentlichung, nicht dem Konsolenstart von 2007.",
+    "sources": [
+      "https://store.steampowered.com/app/17460/Mass_Effect_2007/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-lies-of-locke-lamora-publication",
+    "date": "2006-06-27",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Lies of Locke Lamora erscheint",
+    "description": "Scott Lynchs Debüt eröffnet die Gentleman-Bastard-Reihe. In der Hafenstadt Camorr führt Locke Lamora eine Gruppe raffinierter Betrüger an, deren Pläne durch einen Machtkampf in der Unterwelt bedroht werden. Der US-Verlag Spectra datiert die E-Book-Ausgabe auf diesen Tag.",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/104782/the-lies-of-locke-lamora-by-scott-lynch/9780553902716/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "godot-4-1-release",
+    "date": "2023-07-06",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Godot 4.1 erscheint",
+    "description": "Das erste große Folgeupdate der Godot-4-Reihe legt den Schwerpunkt auf Stabilität und Leistung. Es verbessert die Kollisionsvermeidung bei der Navigation, ermöglicht das Auslagern des Skripteditors auf einen zweiten Bildschirm und behebt über 900 gemeldete Probleme.",
+    "sources": [
+      "https://godotengine.org/article/godot-4-1-is-here/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "horizon-zero-dawn-pc-release",
+    "date": "2020-08-07",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Horizon Zero Dawn erscheint für den PC",
+    "description": "Guerrillas Action-Rollenspiel wird in der Complete Edition auf Steam veröffentlicht. Die Spielerin oder der Spieler erkundet als Aloy eine ferne Zukunft, in der Maschinen die Erde beherrschen. Das Datum bezeichnet den PC-Start dieser Ausgabe.",
+    "sources": [
+      "https://store.steampowered.com/app/1151640/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-500-plus-release",
+    "date": "2025-09-25",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi 500+ erscheint",
+    "description": "Der Tastaturcomputer auf Basis des Raspberry Pi 5 erhält 16 GB Arbeitsspeicher, eine vorinstallierte 256-GB-SSD am M.2-Anschluss sowie eine mechanische Tastatur mit einzeln adressierbaren RGB-LEDs. Der Einführungspreis beträgt 200 US-Dollar.",
+    "sources": [
+      "https://www.raspberrypi.com/news/the-ultimate-all-in-one-pc-raspberry-pi-500-plus-on-sale-now-at-200/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-ai-camera-release",
+    "date": "2024-09-30",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi AI Camera erscheint",
+    "description": "Das gemeinsam mit Sony entwickelte Kameramodul nutzt den 12-Megapixel-Sensor IMX500 mit integriertem KI-Beschleuniger. Neuronale Netze können Bilddaten direkt im Sensor verarbeiten und damit den Hauptprozessor entlasten. Ein RP2040 übernimmt die Verwaltung der Netzmodelle und Firmware.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-ai-camera-on-sale-now/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "disco-elysium-release",
+    "date": "2019-10-15",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Disco Elysium erscheint",
+    "description": "ZA/UM veröffentlicht ein erzählerisches Rollenspiel, in dem ein Ermittler einen Mordfall in einer fiktiven Stadt untersucht. Ein ungewöhnliches Fertigkeitensystem und weitreichende Dialogentscheidungen stehen im Zentrum. Das Datum bezeichnet die ursprüngliche Veröffentlichung, nicht das spätere Final-Cut-Update.",
+    "sources": [
+      "https://store.steampowered.com/app/632470/DiscoElysium/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-three-body-problem-english-publication",
+    "date": "2014-11-11",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "The Three-Body Problem erscheint auf Englisch",
+    "description": "Tor veröffentlicht Cixin Lius Science-Fiction-Roman in der englischen Übersetzung von Ken Liu. Die Geschichte verbindet die chinesische Kulturrevolution mit dem Kontakt zu einer außerirdischen Zivilisation. Die Übersetzung gewinnt 2015 den Hugo Award für den besten Roman.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765377067/thethreebodyproblem/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  },
+  {
+    "id": "babylons-ashes-us-publication",
+    "date": "2016-12-06",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Babylon’s Ashes erscheint",
+    "description": "Der sechste Roman der Expanse-Reihe von James S. A. Corey schildert den Konflikt um die außerirdischen Ringportale und die politischen Umbrüche im Sonnensystem. Die Besatzung der Rocinante übernimmt darin eine entscheidende Mission. Das Datum bezeichnet die gebundene US-Ausgabe bei Orbit.",
+    "sources": [
+      "https://www.hbglibrary.com/titles/james-s-a-corey/babylons-ashes/9780316334747/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-29T07:36:06Z",
+    "sequence": 0
+  }
+]
