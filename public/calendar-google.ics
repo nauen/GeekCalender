@@ -562,6 +562,60 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-camera-module-3-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:🔌 Raspberry Pi Camera Module 3 erscheint (2023)
+DESCRIPTION:Raspberry Pi stellt vier Varianten seines Kameramoduls mit dem 
+ Sony-IMX708-Sensor (12 Megapixel) vor. Gegenüber den Vorgängern kommen m
+ otorischer Autofokus und HDR-Unterstützung hinzu\; erhältlich sind Varia
+ nten mit normalem oder weitem Sichtfeld sowie infrarotempfindliche Ausfüh
+ rungen.\n\nOriginaldatum: 2023-01-09\n\nQuellen:\nhttps://www.raspberrypi.
+ com/news/new-autofocus-camera-modules/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-camera-module-3-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🔌 Raspberry Pi Camera Module 3 erscheint (2023)
+DESCRIPTION:Raspberry Pi stellt vier Varianten seines Kameramoduls mit dem 
+ Sony-IMX708-Sensor (12 Megapixel) vor. Gegenüber den Vorgängern kommen m
+ otorischer Autofokus und HDR-Unterstützung hinzu\; erhältlich sind Varia
+ nten mit normalem oder weitem Sichtfeld sowie infrarotempfindliche Ausfüh
+ rungen.\n\nOriginaldatum: 2023-01-09\n\nQuellen:\nhttps://www.raspberrypi.
+ com/news/new-autofocus-camera-modules/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-camera-module-3-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280109
+DTEND;VALUE=DATE:20280110
+SUMMARY:🔌 Raspberry Pi Camera Module 3 erscheint (2023)
+DESCRIPTION:Raspberry Pi stellt vier Varianten seines Kameramoduls mit dem 
+ Sony-IMX708-Sensor (12 Megapixel) vor. Gegenüber den Vorgängern kommen m
+ otorischer Autofokus und HDR-Unterstützung hinzu\; erhältlich sind Varia
+ nten mit normalem oder weitem Sichtfeld sowie infrarotempfindliche Ausfüh
+ rungen.\n\nOriginaldatum: 2023-01-09\n\nQuellen:\nhttps://www.raspberrypi.
+ com/news/new-autofocus-camera-modules/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1863-01-10-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3097,6 +3151,60 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:godot-2-0-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:💻 Godot 2.0 erscheint (2016)
+DESCRIPTION:Die freie Spiele-Engine veröffentlicht Version 2.0 mit einem g
+ rundlegend überarbeiteten Editor. Verbesserungen am Skripteditor\, am Deb
+ ugger und die Möglichkeit\, Szenen während des laufenden Spiels zu bearb
+ eiten\, erleichtern die Entwicklung von 2D- und 3D-Spielen.\n\nOriginaldat
+ um: 2016-02-23\n\nQuellen:\nhttps://godotengine.org/article/godot-engine-r
+ eaches-2-0-stable/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:godot-2-0-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:💻 Godot 2.0 erscheint (2016)
+DESCRIPTION:Die freie Spiele-Engine veröffentlicht Version 2.0 mit einem g
+ rundlegend überarbeiteten Editor. Verbesserungen am Skripteditor\, am Deb
+ ugger und die Möglichkeit\, Szenen während des laufenden Spiels zu bearb
+ eiten\, erleichtern die Entwicklung von 2D- und 3D-Spielen.\n\nOriginaldat
+ um: 2016-02-23\n\nQuellen:\nhttps://godotengine.org/article/godot-engine-r
+ eaches-2-0-stable/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:godot-2-0-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:💻 Godot 2.0 erscheint (2016)
+DESCRIPTION:Die freie Spiele-Engine veröffentlicht Version 2.0 mit einem g
+ rundlegend überarbeiteten Editor. Verbesserungen am Skripteditor\, am Deb
+ ugger und die Möglichkeit\, Szenen während des laufenden Spiels zu bearb
+ eiten\, erleichtern die Entwicklung von 2D- und 3D-Spielen.\n\nOriginaldat
+ um: 2016-02-23\n\nQuellen:\nhttps://godotengine.org/article/godot-engine-r
+ eaches-2-0-stable/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2008-02-23-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4853,6 +4961,60 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:nier-automata-steam-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:🎮 NieR:Automata erscheint auf Steam (2017)
+DESCRIPTION:Das Action-Rollenspiel von PlatinumGames und Square Enix erreic
+ ht den PC über Steam. Im Mittelpunkt stehen die Androiden 2B\, 9S und A2 
+ in einer von Maschinen beherrschten Zukunft. Das Datum bezeichnet die Stea
+ m-Veröffentlichung\, nicht den früheren Konsolenstart.\n\nOriginaldatum:
+  2017-03-17\n\nQuellen:\nhttps://store.steampowered.com/app/524220/NieAuto
+ mata/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:nier-automata-steam-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:🎮 NieR:Automata erscheint auf Steam (2017)
+DESCRIPTION:Das Action-Rollenspiel von PlatinumGames und Square Enix erreic
+ ht den PC über Steam. Im Mittelpunkt stehen die Androiden 2B\, 9S und A2 
+ in einer von Maschinen beherrschten Zukunft. Das Datum bezeichnet die Stea
+ m-Veröffentlichung\, nicht den früheren Konsolenstart.\n\nOriginaldatum:
+  2017-03-17\n\nQuellen:\nhttps://store.steampowered.com/app/524220/NieAuto
+ mata/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:nier-automata-steam-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280317
+DTEND;VALUE=DATE:20280318
+SUMMARY:🎮 NieR:Automata erscheint auf Steam (2017)
+DESCRIPTION:Das Action-Rollenspiel von PlatinumGames und Square Enix erreic
+ ht den PC über Steam. Im Mittelpunkt stehen die Androiden 2B\, 9S und A2 
+ in einer von Maschinen beherrschten Zukunft. Das Datum bezeichnet die Stea
+ m-Veröffentlichung\, nicht den früheren Konsolenstart.\n\nOriginaldatum:
+  2017-03-17\n\nQuellen:\nhttps://store.steampowered.com/app/524220/NieAuto
+ mata/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1899-03-18-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -5779,6 +5941,60 @@ DESCRIPTION:Der erste erfolgreiche Wettersatellit ermöglicht die Beobachtu
  ng großräumiger Wolkensysteme.\n\nOriginaldatum: 1960-04-01\n\nQuellen:\
  nhttps://en.wikipedia.org/wiki/April_1
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-goblin-emperor-publication-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:🧙 The Goblin Emperor erscheint (2014)
+DESCRIPTION:Katherine Addisons Fantasyroman erzählt von einem jungen Halb-
+ Goblin\, der unerwartet den Kaiserthron erbt und sich in einer fremden hö
+ fischen Gesellschaft behaupten muss. Der Roman wurde für den Hugo und den
+  Nebula Award nominiert und gewann einen Locus Award. Das Datum entspricht
+  der US-E-Book-Ausgabe bei Macmillan.\n\nOriginaldatum: 2014-04-01\n\nQuel
+ len:\nhttps://us.macmillan.com/books/9781429946407/thegoblinemperor/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-goblin-emperor-publication-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:🧙 The Goblin Emperor erscheint (2014)
+DESCRIPTION:Katherine Addisons Fantasyroman erzählt von einem jungen Halb-
+ Goblin\, der unerwartet den Kaiserthron erbt und sich in einer fremden hö
+ fischen Gesellschaft behaupten muss. Der Roman wurde für den Hugo und den
+  Nebula Award nominiert und gewann einen Locus Award. Das Datum entspricht
+  der US-E-Book-Ausgabe bei Macmillan.\n\nOriginaldatum: 2014-04-01\n\nQuel
+ len:\nhttps://us.macmillan.com/books/9781429946407/thegoblinemperor/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-goblin-emperor-publication-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:🧙 The Goblin Emperor erscheint (2014)
+DESCRIPTION:Katherine Addisons Fantasyroman erzählt von einem jungen Halb-
+ Goblin\, der unerwartet den Kaiserthron erbt und sich in einer fremden hö
+ fischen Gesellschaft behaupten muss. Der Roman wurde für den Hugo und den
+  Nebula Award nominiert und gewann einen Locus Award. Das Datum entspricht
+  der US-E-Book-Ausgabe bei Macmillan.\n\nOriginaldatum: 2014-04-01\n\nQuel
+ len:\nhttps://us.macmillan.com/books/9781429946407/thegoblinemperor/
+CATEGORIES:fantasy,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -9074,6 +9290,60 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-city-and-the-city-us-publication-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:🧙 The City & The City erscheint in den USA (2009)
+DESCRIPTION:China Miéville verbindet einen Kriminalfall mit spekulativer S
+ tadtfantasy: Ein Ermittler untersucht einen Mord in einer ungewöhnlich ge
+ teilten Stadtwelt. Der Roman gewann unter anderem den Hugo und den Arthur 
+ C. Clarke Award. Das Datum bezeichnet die US-E-Book-Ausgabe bei Del Rey.\n
+ \nOriginaldatum: 2009-05-26\n\nQuellen:\nhttps://www.penguinrandomhouse.co
+ m/books/114263/the-city-and-the-city-by-china-mieville/9780345515667/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-city-and-the-city-us-publication-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:🧙 The City & The City erscheint in den USA (2009)
+DESCRIPTION:China Miéville verbindet einen Kriminalfall mit spekulativer S
+ tadtfantasy: Ein Ermittler untersucht einen Mord in einer ungewöhnlich ge
+ teilten Stadtwelt. Der Roman gewann unter anderem den Hugo und den Arthur 
+ C. Clarke Award. Das Datum bezeichnet die US-E-Book-Ausgabe bei Del Rey.\n
+ \nOriginaldatum: 2009-05-26\n\nQuellen:\nhttps://www.penguinrandomhouse.co
+ m/books/114263/the-city-and-the-city-by-china-mieville/9780345515667/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-city-and-the-city-us-publication-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280526
+DTEND;VALUE=DATE:20280527
+SUMMARY:🧙 The City & The City erscheint in den USA (2009)
+DESCRIPTION:China Miéville verbindet einen Kriminalfall mit spekulativer S
+ tadtfantasy: Ein Ermittler untersucht einen Mord in einer ungewöhnlich ge
+ teilten Stadtwelt. Der Roman gewann unter anderem den Hugo und den Arthur 
+ C. Clarke Award. Das Datum bezeichnet die US-E-Book-Ausgabe bei Del Rey.\n
+ \nOriginaldatum: 2009-05-26\n\nQuellen:\nhttps://www.penguinrandomhouse.co
+ m/books/114263/the-city-and-the-city-by-china-mieville/9780345515667/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1999-05-27-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -9160,6 +9430,60 @@ DESCRIPTION:Die beiden Affen werden nach einem suborbitalen Forschungsflug
  lebend geborgen.\n\nOriginaldatum: 1959-05-28\n\nQuellen:\nhttps://en.wiki
  pedia.org/wiki/Miss_Baker
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mass-effect-pc-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:🎮 Mass Effect erscheint für den PC (2008)
+DESCRIPTION:BioWares Science-Fiction-Rollenspiel führt Commander Shepard u
+ nd seine Crew durch eine Galaxis voller außerirdischer Zivilisationen. Di
+ alogentscheidungen\, Erkundung und taktische Kämpfe prägen das Spiel. Da
+ s Datum entspricht der auf Steam angegebenen PC-Veröffentlichung\, nicht 
+ dem Konsolenstart von 2007.\n\nOriginaldatum: 2008-05-28\n\nQuellen:\nhttp
+ s://store.steampowered.com/app/17460/Mass_Effect_2007/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mass-effect-pc-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:🎮 Mass Effect erscheint für den PC (2008)
+DESCRIPTION:BioWares Science-Fiction-Rollenspiel führt Commander Shepard u
+ nd seine Crew durch eine Galaxis voller außerirdischer Zivilisationen. Di
+ alogentscheidungen\, Erkundung und taktische Kämpfe prägen das Spiel. Da
+ s Datum entspricht der auf Steam angegebenen PC-Veröffentlichung\, nicht 
+ dem Konsolenstart von 2007.\n\nOriginaldatum: 2008-05-28\n\nQuellen:\nhttp
+ s://store.steampowered.com/app/17460/Mass_Effect_2007/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mass-effect-pc-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:🎮 Mass Effect erscheint für den PC (2008)
+DESCRIPTION:BioWares Science-Fiction-Rollenspiel führt Commander Shepard u
+ nd seine Crew durch eine Galaxis voller außerirdischer Zivilisationen. Di
+ alogentscheidungen\, Erkundung und taktische Kämpfe prägen das Spiel. Da
+ s Datum entspricht der auf Steam angegebenen PC-Veröffentlichung\, nicht 
+ dem Konsolenstart von 2007.\n\nOriginaldatum: 2008-05-28\n\nQuellen:\nhttp
+ s://store.steampowered.com/app/17460/Mass_Effect_2007/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -10883,6 +11207,60 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-lies-of-locke-lamora-publication-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:🧙 The Lies of Locke Lamora erscheint (2006)
+DESCRIPTION:Scott Lynchs Debüt eröffnet die Gentleman-Bastard-Reihe. In d
+ er Hafenstadt Camorr führt Locke Lamora eine Gruppe raffinierter Betrüge
+ r an\, deren Pläne durch einen Machtkampf in der Unterwelt bedroht werden
+ . Der US-Verlag Spectra datiert die E-Book-Ausgabe auf diesen Tag.\n\nOrig
+ inaldatum: 2006-06-27\n\nQuellen:\nhttps://www.penguinrandomhouse.com/book
+ s/104782/the-lies-of-locke-lamora-by-scott-lynch/9780553902716/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-lies-of-locke-lamora-publication-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:🧙 The Lies of Locke Lamora erscheint (2006)
+DESCRIPTION:Scott Lynchs Debüt eröffnet die Gentleman-Bastard-Reihe. In d
+ er Hafenstadt Camorr führt Locke Lamora eine Gruppe raffinierter Betrüge
+ r an\, deren Pläne durch einen Machtkampf in der Unterwelt bedroht werden
+ . Der US-Verlag Spectra datiert die E-Book-Ausgabe auf diesen Tag.\n\nOrig
+ inaldatum: 2006-06-27\n\nQuellen:\nhttps://www.penguinrandomhouse.com/book
+ s/104782/the-lies-of-locke-lamora-by-scott-lynch/9780553902716/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-lies-of-locke-lamora-publication-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280627
+DTEND;VALUE=DATE:20280628
+SUMMARY:🧙 The Lies of Locke Lamora erscheint (2006)
+DESCRIPTION:Scott Lynchs Debüt eröffnet die Gentleman-Bastard-Reihe. In d
+ er Hafenstadt Camorr führt Locke Lamora eine Gruppe raffinierter Betrüge
+ r an\, deren Pläne durch einen Machtkampf in der Unterwelt bedroht werden
+ . Der US-Verlag Spectra datiert die E-Book-Ausgabe auf diesen Tag.\n\nOrig
+ inaldatum: 2006-06-27\n\nQuellen:\nhttps://www.penguinrandomhouse.com/book
+ s/104782/the-lies-of-locke-lamora-by-scott-lynch/9780553902716/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1912-06-28-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -11344,6 +11722,60 @@ DESCRIPTION:Das Fernsehen entwickelt sich zu einem regelmäßigen Informati
  onsmedium.\n\nOriginaldatum: 1954-07-05\n\nQuellen:\nhttps://en.wikipedia.
  org/wiki/July_5
 CATEGORIES:technik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:godot-4-1-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:💻 Godot 4.1 erscheint (2023)
+DESCRIPTION:Das erste große Folgeupdate der Godot-4-Reihe legt den Schwerp
+ unkt auf Stabilität und Leistung. Es verbessert die Kollisionsvermeidung 
+ bei der Navigation\, ermöglicht das Auslagern des Skripteditors auf einen
+  zweiten Bildschirm und behebt über 900 gemeldete Probleme.\n\nOriginalda
+ tum: 2023-07-06\n\nQuellen:\nhttps://godotengine.org/article/godot-4-1-is-
+ here/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:godot-4-1-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:💻 Godot 4.1 erscheint (2023)
+DESCRIPTION:Das erste große Folgeupdate der Godot-4-Reihe legt den Schwerp
+ unkt auf Stabilität und Leistung. Es verbessert die Kollisionsvermeidung 
+ bei der Navigation\, ermöglicht das Auslagern des Skripteditors auf einen
+  zweiten Bildschirm und behebt über 900 gemeldete Probleme.\n\nOriginalda
+ tum: 2023-07-06\n\nQuellen:\nhttps://godotengine.org/article/godot-4-1-is-
+ here/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:godot-4-1-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:💻 Godot 4.1 erscheint (2023)
+DESCRIPTION:Das erste große Folgeupdate der Godot-4-Reihe legt den Schwerp
+ unkt auf Stabilität und Leistung. Es verbessert die Kollisionsvermeidung 
+ bei der Navigation\, ermöglicht das Auslagern des Skripteditors auf einen
+  zweiten Bildschirm und behebt über 900 gemeldete Probleme.\n\nOriginalda
+ tum: 2023-07-06\n\nQuellen:\nhttps://godotengine.org/article/godot-4-1-is-
+ here/
+CATEGORIES:informatik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -13194,6 +13626,57 @@ DESCRIPTION:Nintendo veröffentlicht das Abenteuer für den Game Boy. Link
  erlebt eine eigenständige Geschichte auf der Insel Cocolint.\n\nOriginald
  atum: 1993-08-06\n\nQuellen:\nhttps://www.nintendo.com/us/explore/characte
  rs/zelda/history/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:horizon-zero-dawn-pc-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:🎮 Horizon Zero Dawn erscheint für den PC (2020)
+DESCRIPTION:Guerrillas Action-Rollenspiel wird in der Complete Edition auf 
+ Steam veröffentlicht. Die Spielerin oder der Spieler erkundet als Aloy ei
+ ne ferne Zukunft\, in der Maschinen die Erde beherrschen. Das Datum bezeic
+ hnet den PC-Start dieser Ausgabe.\n\nOriginaldatum: 2020-08-07\n\nQuellen:
+ \nhttps://store.steampowered.com/app/1151640/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:horizon-zero-dawn-pc-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:🎮 Horizon Zero Dawn erscheint für den PC (2020)
+DESCRIPTION:Guerrillas Action-Rollenspiel wird in der Complete Edition auf 
+ Steam veröffentlicht. Die Spielerin oder der Spieler erkundet als Aloy ei
+ ne ferne Zukunft\, in der Maschinen die Erde beherrschen. Das Datum bezeic
+ hnet den PC-Start dieser Ausgabe.\n\nOriginaldatum: 2020-08-07\n\nQuellen:
+ \nhttps://store.steampowered.com/app/1151640/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:horizon-zero-dawn-pc-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:🎮 Horizon Zero Dawn erscheint für den PC (2020)
+DESCRIPTION:Guerrillas Action-Rollenspiel wird in der Complete Edition auf 
+ Steam veröffentlicht. Die Spielerin oder der Spieler erkundet als Aloy ei
+ ne ferne Zukunft\, in der Maschinen die Erde beherrschen. Das Datum bezeic
+ hnet den PC-Start dieser Ausgabe.\n\nOriginaldatum: 2020-08-07\n\nQuellen:
+ \nhttps://store.steampowered.com/app/1151640/
 CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -16211,6 +16694,60 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-500-plus-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:🔌 Raspberry Pi 500+ erscheint (2025)
+DESCRIPTION:Der Tastaturcomputer auf Basis des Raspberry Pi 5 erhält 16 GB
+  Arbeitsspeicher\, eine vorinstallierte 256-GB-SSD am M.2-Anschluss sowie 
+ eine mechanische Tastatur mit einzeln adressierbaren RGB-LEDs. Der Einfüh
+ rungspreis beträgt 200 US-Dollar.\n\nOriginaldatum: 2025-09-25\n\nQuellen
+ :\nhttps://www.raspberrypi.com/news/the-ultimate-all-in-one-pc-raspberry-p
+ i-500-plus-on-sale-now-at-200/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-500-plus-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:🔌 Raspberry Pi 500+ erscheint (2025)
+DESCRIPTION:Der Tastaturcomputer auf Basis des Raspberry Pi 5 erhält 16 GB
+  Arbeitsspeicher\, eine vorinstallierte 256-GB-SSD am M.2-Anschluss sowie 
+ eine mechanische Tastatur mit einzeln adressierbaren RGB-LEDs. Der Einfüh
+ rungspreis beträgt 200 US-Dollar.\n\nOriginaldatum: 2025-09-25\n\nQuellen
+ :\nhttps://www.raspberrypi.com/news/the-ultimate-all-in-one-pc-raspberry-p
+ i-500-plus-on-sale-now-at-200/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-500-plus-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280925
+DTEND;VALUE=DATE:20280926
+SUMMARY:🔌 Raspberry Pi 500+ erscheint (2025)
+DESCRIPTION:Der Tastaturcomputer auf Basis des Raspberry Pi 5 erhält 16 GB
+  Arbeitsspeicher\, eine vorinstallierte 256-GB-SSD am M.2-Anschluss sowie 
+ eine mechanische Tastatur mit einzeln adressierbaren RGB-LEDs. Der Einfüh
+ rungspreis beträgt 200 US-Dollar.\n\nOriginaldatum: 2025-09-25\n\nQuellen
+ :\nhttps://www.raspberrypi.com/news/the-ultimate-all-in-one-pc-raspberry-p
+ i-500-plus-on-sale-now-at-200/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1905-09-26-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -16633,6 +17170,60 @@ DESCRIPTION:Die Zeichentrickserie verlegt moderne Alltagssituationen in ein
  e fantasievolle Steinzeit.\n\nOriginaldatum: 1960-09-30\n\nQuellen:\nhttps
  ://en.wikipedia.org/wiki/September_30
 CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-ai-camera-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:🔌 Raspberry Pi AI Camera erscheint (2024)
+DESCRIPTION:Das gemeinsam mit Sony entwickelte Kameramodul nutzt den 12-Meg
+ apixel-Sensor IMX500 mit integriertem KI-Beschleuniger. Neuronale Netze k
+ önnen Bilddaten direkt im Sensor verarbeiten und damit den Hauptprozessor
+  entlasten. Ein RP2040 übernimmt die Verwaltung der Netzmodelle und Firmw
+ are.\n\nOriginaldatum: 2024-09-30\n\nQuellen:\nhttps://www.raspberrypi.com
+ /news/raspberry-pi-ai-camera-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-ai-camera-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:🔌 Raspberry Pi AI Camera erscheint (2024)
+DESCRIPTION:Das gemeinsam mit Sony entwickelte Kameramodul nutzt den 12-Meg
+ apixel-Sensor IMX500 mit integriertem KI-Beschleuniger. Neuronale Netze k
+ önnen Bilddaten direkt im Sensor verarbeiten und damit den Hauptprozessor
+  entlasten. Ein RP2040 übernimmt die Verwaltung der Netzmodelle und Firmw
+ are.\n\nOriginaldatum: 2024-09-30\n\nQuellen:\nhttps://www.raspberrypi.com
+ /news/raspberry-pi-ai-camera-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-ai-camera-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280930
+DTEND;VALUE=DATE:20281001
+SUMMARY:🔌 Raspberry Pi AI Camera erscheint (2024)
+DESCRIPTION:Das gemeinsam mit Sony entwickelte Kameramodul nutzt den 12-Meg
+ apixel-Sensor IMX500 mit integriertem KI-Beschleuniger. Neuronale Netze k
+ önnen Bilddaten direkt im Sensor verarbeiten und damit den Hauptprozessor
+  entlasten. Ein RP2040 übernimmt die Verwaltung der Netzmodelle und Firmw
+ are.\n\nOriginaldatum: 2024-09-30\n\nQuellen:\nhttps://www.raspberrypi.com
+ /news/raspberry-pi-ai-camera-on-sale-now/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -17617,6 +18208,60 @@ DESCRIPTION:Die gemeinsame Mission von NASA\, ESA und der italienischen Rau
  \n\nOriginaldatum: 1997-10-15\n\nQuellen:\nhttps://www.jpl.nasa.gov/missio
  ns/cassini-huygens/
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:disco-elysium-release-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:🎮 Disco Elysium erscheint (2019)
+DESCRIPTION:ZA/UM veröffentlicht ein erzählerisches Rollenspiel\, in dem 
+ ein Ermittler einen Mordfall in einer fiktiven Stadt untersucht. Ein ungew
+ öhnliches Fertigkeitensystem und weitreichende Dialogentscheidungen stehe
+ n im Zentrum. Das Datum bezeichnet die ursprüngliche Veröffentlichung\, 
+ nicht das spätere Final-Cut-Update.\n\nOriginaldatum: 2019-10-15\n\nQuell
+ en:\nhttps://store.steampowered.com/app/632470/DiscoElysium/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:disco-elysium-release-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:🎮 Disco Elysium erscheint (2019)
+DESCRIPTION:ZA/UM veröffentlicht ein erzählerisches Rollenspiel\, in dem 
+ ein Ermittler einen Mordfall in einer fiktiven Stadt untersucht. Ein ungew
+ öhnliches Fertigkeitensystem und weitreichende Dialogentscheidungen stehe
+ n im Zentrum. Das Datum bezeichnet die ursprüngliche Veröffentlichung\, 
+ nicht das spätere Final-Cut-Update.\n\nOriginaldatum: 2019-10-15\n\nQuell
+ en:\nhttps://store.steampowered.com/app/632470/DiscoElysium/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:disco-elysium-release-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:🎮 Disco Elysium erscheint (2019)
+DESCRIPTION:ZA/UM veröffentlicht ein erzählerisches Rollenspiel\, in dem 
+ ein Ermittler einen Mordfall in einer fiktiven Stadt untersucht. Ein ungew
+ öhnliches Fertigkeitensystem und weitreichende Dialogentscheidungen stehe
+ n im Zentrum. Das Datum bezeichnet die ursprüngliche Veröffentlichung\, 
+ nicht das spätere Final-Cut-Update.\n\nOriginaldatum: 2019-10-15\n\nQuell
+ en:\nhttps://store.steampowered.com/app/632470/DiscoElysium/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -19337,6 +19982,60 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-three-body-problem-english-publication-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:🖖 The Three-Body Problem erscheint auf Englisch (2014)
+DESCRIPTION:Tor veröffentlicht Cixin Lius Science-Fiction-Roman in der eng
+ lischen Übersetzung von Ken Liu. Die Geschichte verbindet die chinesische
+  Kulturrevolution mit dem Kontakt zu einer außerirdischen Zivilisation. D
+ ie Übersetzung gewinnt 2015 den Hugo Award für den besten Roman.\n\nOrig
+ inaldatum: 2014-11-11\n\nQuellen:\nhttps://us.macmillan.com/books/97807653
+ 77067/thethreebodyproblem/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-three-body-problem-english-publication-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:🖖 The Three-Body Problem erscheint auf Englisch (2014)
+DESCRIPTION:Tor veröffentlicht Cixin Lius Science-Fiction-Roman in der eng
+ lischen Übersetzung von Ken Liu. Die Geschichte verbindet die chinesische
+  Kulturrevolution mit dem Kontakt zu einer außerirdischen Zivilisation. D
+ ie Übersetzung gewinnt 2015 den Hugo Award für den besten Roman.\n\nOrig
+ inaldatum: 2014-11-11\n\nQuellen:\nhttps://us.macmillan.com/books/97807653
+ 77067/thethreebodyproblem/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-three-body-problem-english-publication-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281111
+DTEND;VALUE=DATE:20281112
+SUMMARY:🖖 The Three-Body Problem erscheint auf Englisch (2014)
+DESCRIPTION:Tor veröffentlicht Cixin Lius Science-Fiction-Roman in der eng
+ lischen Übersetzung von Ken Liu. Die Geschichte verbindet die chinesische
+  Kulturrevolution mit dem Kontakt zu einer außerirdischen Zivilisation. D
+ ie Übersetzung gewinnt 2015 den Hugo Award für den besten Roman.\n\nOrig
+ inaldatum: 2014-11-11\n\nQuellen:\nhttps://us.macmillan.com/books/97807653
+ 77067/thethreebodyproblem/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2020-11-12-2026@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -20866,6 +21565,60 @@ DESCRIPTION:Der Filmproduzent prägt Zeichentrickfilm und fantastische Unte
  rhaltung.\n\nOriginaldatum: 1901-12-05\n\nQuellen:\nhttps://en.wikipedia.o
  rg/wiki/Walt_Disney
 CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:babylons-ashes-us-publication-2026@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🖖 Babylon’s Ashes erscheint (2016)
+DESCRIPTION:Der sechste Roman der Expanse-Reihe von James S. A. Corey schil
+ dert den Konflikt um die außerirdischen Ringportale und die politischen U
+ mbrüche im Sonnensystem. Die Besatzung der Rocinante übernimmt darin ein
+ e entscheidende Mission. Das Datum bezeichnet die gebundene US-Ausgabe bei
+  Orbit.\n\nOriginaldatum: 2016-12-06\n\nQuellen:\nhttps://www.hbglibrary.c
+ om/titles/james-s-a-corey/babylons-ashes/9780316334747/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:babylons-ashes-us-publication-2027@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:🖖 Babylon’s Ashes erscheint (2016)
+DESCRIPTION:Der sechste Roman der Expanse-Reihe von James S. A. Corey schil
+ dert den Konflikt um die außerirdischen Ringportale und die politischen U
+ mbrüche im Sonnensystem. Die Besatzung der Rocinante übernimmt darin ein
+ e entscheidende Mission. Das Datum bezeichnet die gebundene US-Ausgabe bei
+  Orbit.\n\nOriginaldatum: 2016-12-06\n\nQuellen:\nhttps://www.hbglibrary.c
+ om/titles/james-s-a-corey/babylons-ashes/9780316334747/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:babylons-ashes-us-publication-2028@nauen.github.io
+DTSTAMP:20261229T073606Z
+LAST-MODIFIED:20261229T073606Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281206
+DTEND;VALUE=DATE:20281207
+SUMMARY:🖖 Babylon’s Ashes erscheint (2016)
+DESCRIPTION:Der sechste Roman der Expanse-Reihe von James S. A. Corey schil
+ dert den Konflikt um die außerirdischen Ringportale und die politischen U
+ mbrüche im Sonnensystem. Die Besatzung der Rocinante übernimmt darin ein
+ e entscheidende Mission. Das Datum bezeichnet die gebundene US-Ausgabe bei
+  Orbit.\n\nOriginaldatum: 2016-12-06\n\nQuellen:\nhttps://www.hbglibrary.c
+ om/titles/james-s-a-corey/babylons-ashes/9780316334747/
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
