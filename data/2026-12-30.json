@@ -1,0 +1,184 @@
+[
+  {
+    "id": "the-eye-of-the-world-publication",
+    "date": "1990-01-15",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Eye of the World erscheint",
+    "description": "Robert Jordan veröffentlicht den Auftakt seiner Fantasy-Saga Das Rad der Zeit. Die Aes Sedai Moiraine sucht nach dem Menschen, der laut Prophezeiung dem Dunklen König entgegentreten soll. Für Rand al’Thor und seine Freunde beginnt damit eine Reise aus den Zwei Flüssen in eine wesentlich größere Welt.",
+    "sources": [
+      "https://us.macmillan.com/books/9780312850098/theeyeoftheworld/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-debug-probe-release",
+    "date": "2023-02-20",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi Debug Probe erscheint",
+    "description": "Raspberry Pi veröffentlicht ein auf dem RP2040 basierendes Debugging-Werkzeug für Arm-Mikrocontroller. Es verbindet USB mit Serial Wire Debug (SWD) und bietet einen USB-UART-Adapter. Damit lassen sich unter anderem Raspberry Pi Pico und andere geeignete Mikrocontroller mit 3,3-Volt-SWD-Schnittstelle untersuchen.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-debug-probe-a-plug-and-play-debug-kit-for-12/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "dawn-ceres-orbit",
+    "date": "2015-03-06",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Dawn erreicht den Orbit um Ceres",
+    "description": "Die NASA-Sonde Dawn wird als erstes Raumfahrzeug in eine Umlaufbahn um einen Zwergplaneten eingefangen. Zuvor hatte sie bereits den Asteroiden Vesta aus einer Umlaufbahn untersucht. Ihr Ionenantrieb ermöglicht die Erforschung zweier verschiedener Körper des Asteroidengürtels in einer Mission.",
+    "sources": [
+      "https://www.nasa.gov/news-release/nasa-spacecraft-becomes-first-to-orbit-a-dwarf-planet/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "tess-launch",
+    "date": "2018-04-18",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Weltraumteleskop TESS startet",
+    "description": "Der Transiting Exoplanet Survey Satellite der NASA beginnt seine Mission zur Suche nach Planeten außerhalb des Sonnensystems. TESS misst periodische Helligkeitsabnahmen von Sternen, die durch vorbeiziehende Planeten verursacht werden können, und liefert auch Daten zu veränderlichen Sternen und anderen Himmelsobjekten.",
+    "sources": [
+      "https://science.nasa.gov/mission/tess/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "transistor-release",
+    "date": "2014-05-20",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Transistor erscheint",
+    "description": "Supergiant Games veröffentlicht ein Science-Fiction-Actionrollenspiel, das taktische Planung und Echtzeitkämpfe in einer futuristischen Stadt verbindet. Die Handlung dreht sich um eine geheimnisvolle Waffe und ihre früheren Besitzer.",
+    "sources": [
+      "https://store.steampowered.com/app/237930/Transistor/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-ai-kit-release",
+    "date": "2024-06-04",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi AI Kit erscheint",
+    "description": "Das gemeinsam mit Hailo entwickelte Erweiterungskit kombiniert den M.2 HAT+ mit einem Hailo-8L-Beschleuniger für den Raspberry Pi 5. Mit 13 TOPS Rechenleistung für KI-Inferenz unterstützt es lokale Bildverarbeitung, etwa Objekterkennung und Segmentierung, ohne die Haupt-CPU vollständig zu beanspruchen.",
+    "sources": [
+      "https://www.raspberrypi.com/news/raspberry-pi-ai-kit-available-now-at-70/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-forgotten-city-release",
+    "date": "2021-07-28",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Forgotten City erscheint",
+    "description": "Modern Storyteller veröffentlicht ein erzählerisches Abenteuer in einer antiken römischen Stadt. Durch eine Zeitschleife können Spielende Ereignisse wiederholen, Hinweise sammeln und das Schicksal der Stadt beeinflussen. Das Spiel entwickelt eine zunächst als Mod entstandene Idee zu einem eigenständigen Mystery-Abenteuer weiter.",
+    "sources": [
+      "https://store.steampowered.com/app/874260/The_Forgotten_City/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "juno-jupiter-launch",
+    "date": "2011-08-05",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Juno startet zum Jupiter",
+    "description": "Die solarbetriebene NASA-Sonde Juno beginnt an Bord einer Atlas V ihre Reise zum größten Planeten des Sonnensystems. Sie soll unter anderem Jupiters inneren Aufbau, Magnetfeld und Atmosphäre untersuchen und damit Erkenntnisse zur Entstehung der Gasriesen liefern.",
+    "sources": [
+      "https://science.nasa.gov/mission/juno/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "lies-of-p-steam-release",
+    "date": "2023-09-18",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Lies of P erscheint auf Steam",
+    "description": "NEOWIZ veröffentlicht ein anspruchsvolles Action-Rollenspiel, das die Geschichte von Pinocchio in eine düstere, von der Belle Époque inspirierte Welt versetzt. Der Eintrag verwendet ausdrücklich das auf Steam angegebene Veröffentlichungsdatum.",
+    "sources": [
+      "https://store.steampowered.com/app/1627720/Lies_of_P/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "lucy-trojan-asteroids-launch",
+    "date": "2021-10-16",
+    "category": "raumfahrt",
+    "type": "meilenstein",
+    "title": "Lucy startet zu den Jupiter-Trojanern",
+    "description": "Die NASA startet die erste Raumsonde zur Untersuchung der Trojaner des Jupiter. Diese Asteroiden bewegen sich auf stabilen Bahnen vor und hinter Jupiter um die Sonne. Ihre Zusammensetzung kann Hinweise auf die frühe Geschichte und Entstehung des Sonnensystems geben.",
+    "sources": [
+      "https://science.nasa.gov/mission/lucy/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "marie-curie-birth",
+    "date": "1867-11-07",
+    "category": "wissenschaft",
+    "type": "geburtstag",
+    "title": "Geburtstag von Marie Curie",
+    "description": "Maria Skłodowska-Curie wird in Warschau geboren. Ihre Arbeiten zur Radioaktivität und die Entdeckung von Polonium und Radium prägen die moderne Physik und Chemie. Sie erhält 1903 den Physiknobelpreis gemeinsam mit Pierre Curie und Henri Becquerel sowie 1911 den Chemienobelpreis.",
+    "sources": [
+      "https://www.mmsc.waw.pl/en/about-the-patroness/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "godot-4-2-release",
+    "date": "2023-11-30",
+    "category": "informatik",
+    "type": "veroeffentlichung",
+    "title": "Godot 4.2 erscheint",
+    "description": "Die freie Spiele-Engine Godot erhält unter anderem überarbeitete Animationsfunktionen, das Erzeugen von Navigationsnetzen für 2D-Szenen sowie Verbesserungen an Tilemaps. Navigation und Editor profitieren von weiteren Leistungs- und Bedienungsoptimierungen.",
+    "sources": [
+      "https://godotengine.org/article/godot-4-2-arrives-in-style/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  },
+  {
+    "id": "parker-solar-probe-corona-announcement",
+    "date": "2021-12-14",
+    "category": "wissenschaft",
+    "type": "meilenstein",
+    "title": "NASA meldet ersten Flug durch die Sonnenkorona",
+    "description": "Die NASA stellt auf der Tagung der American Geophysical Union die Ergebnisse des ersten Durchflugs der äußeren Sonnenatmosphäre durch Parker Solar Probe vor. Messungen von Teilchen und Magnetfeldern erlauben Einblicke in die Entstehung des Sonnenwinds. Der Termin bezeichnet die Bekanntgabe der Ergebnisse, nicht den früheren Durchflug selbst.",
+    "sources": [
+      "https://www.nasa.gov/solar-system/nasa-enters-the-solar-atmosphere-for-the-first-time-bringing-new-discoveries/"
+    ],
+    "recurring": true,
+    "updated": "2026-12-30T07:18:15Z",
+    "sequence": 0
+  }
+]
