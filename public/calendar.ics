@@ -318,6 +318,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-eye-of-the-world-publication@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20000115
+DTEND;VALUE=DATE:20000116
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Eye of the World erscheint (1990)
+DESCRIPTION:Robert Jordan veröffentlicht den Auftakt seiner Fantasy-Saga D
+ as Rad der Zeit. Die Aes Sedai Moiraine sucht nach dem Menschen\, der laut
+  Prophezeiung dem Dunklen König entgegentreten soll. Für Rand al’Thor 
+ und seine Freunde beginnt damit eine Reise aus den Zwei Flüssen in eine w
+ esentlich größere Welt.\n\nOriginaldatum: 1990-01-15\n\nQuellen:\nhttps:
+ //us.macmillan.com/books/9780312850098/theeyeoftheworld/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1969-01-16@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1090,6 +1109,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-debug-probe-release@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230220
+DTEND;VALUE=DATE:20230221
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi Debug Probe erscheint (2023)
+DESCRIPTION:Raspberry Pi veröffentlicht ein auf dem RP2040 basierendes Deb
+ ugging-Werkzeug für Arm-Mikrocontroller. Es verbindet USB mit Serial Wire
+  Debug (SWD) und bietet einen USB-UART-Adapter. Damit lassen sich unter an
+ derem Raspberry Pi Pico und andere geeignete Mikrocontroller mit 3\,3-Volt
+ -SWD-Schnittstelle untersuchen.\n\nOriginaldatum: 2023-02-20\n\nQuellen:\n
+ https://www.raspberrypi.com/news/raspberry-pi-debug-probe-a-plug-and-play-
+ debug-kit-for-12/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1878-02-21@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1512,6 +1551,25 @@ DESCRIPTION:Der preiswerte britische Heimcomputer macht Programmieren für
  viele Haushalte zugänglich.\n\nOriginaldatum: 1981-03-05\n\nQuellen:\nhtt
  ps://en.wikipedia.org/wiki/March_5
 CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dawn-ceres-orbit@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20150306
+DTEND;VALUE=DATE:20150307
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Dawn erreicht den Orbit um Ceres (2015)
+DESCRIPTION:Die NASA-Sonde Dawn wird als erstes Raumfahrzeug in eine Umlauf
+ bahn um einen Zwergplaneten eingefangen. Zuvor hatte sie bereits den Aster
+ oiden Vesta aus einer Umlaufbahn untersucht. Ihr Ionenantrieb ermöglicht 
+ die Erforschung zweier verschiedener Körper des Asteroidengürtels in ein
+ er Mission.\n\nOriginaldatum: 2015-03-06\n\nQuellen:\nhttps://www.nasa.gov
+ /news-release/nasa-spacecraft-becomes-first-to-orbit-a-dwarf-planet/
+CATEGORIES:raumfahrt,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2509,6 +2567,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:tess-launch@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Weltraumteleskop TESS startet (2018)
+DESCRIPTION:Der Transiting Exoplanet Survey Satellite der NASA beginnt sein
+ e Mission zur Suche nach Planeten außerhalb des Sonnensystems. TESS misst
+  periodische Helligkeitsabnahmen von Sternen\, die durch vorbeiziehende Pl
+ aneten verursacht werden können\, und liefert auch Daten zu veränderlich
+ en Sternen und anderen Himmelsobjekten.\n\nOriginaldatum: 2018-04-18\n\nQu
+ ellen:\nhttps://science.nasa.gov/mission/tess/
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2021-04-19@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3220,6 +3297,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:transistor-release@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20140520
+DTEND;VALUE=DATE:20140521
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Transistor erscheint (2014)
+DESCRIPTION:Supergiant Games veröffentlicht ein Science-Fiction-Actionroll
+ enspiel\, das taktische Planung und Echtzeitkämpfe in einer futuristische
+ n Stadt verbindet. Die Handlung dreht sich um eine geheimnisvolle Waffe un
+ d ihre früheren Besitzer.\n\nOriginaldatum: 2014-05-20\n\nQuellen:\nhttps
+ ://store.steampowered.com/app/237930/Transistor/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1927-05-21@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3567,6 +3662,25 @@ DESCRIPTION:SpaceX bringt seine neue zweistufige Trägerrakete erstmals in
  den Orbit.\n\nOriginaldatum: 2010-06-04\n\nQuellen:\nhttps://en.wikipedia.
  org/wiki/June_4
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-ai-kit-release@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240604
+DTEND;VALUE=DATE:20240605
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi AI Kit erscheint (2024)
+DESCRIPTION:Das gemeinsam mit Hailo entwickelte Erweiterungskit kombiniert 
+ den M.2 HAT+ mit einem Hailo-8L-Beschleuniger für den Raspberry Pi 5. Mit
+  13 TOPS Rechenleistung für KI-Inferenz unterstützt es lokale Bildverarb
+ eitung\, etwa Objekterkennung und Segmentierung\, ohne die Haupt-CPU volls
+ tändig zu beanspruchen.\n\nOriginaldatum: 2024-06-04\n\nQuellen:\nhttps:/
+ /www.raspberrypi.com/news/raspberry-pi-ai-kit-available-now-at-70/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4676,6 +4790,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-forgotten-city-release@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210728
+DTEND;VALUE=DATE:20210729
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 The Forgotten City erscheint (2021)
+DESCRIPTION:Modern Storyteller veröffentlicht ein erzählerisches Abenteue
+ r in einer antiken römischen Stadt. Durch eine Zeitschleife können Spiel
+ ende Ereignisse wiederholen\, Hinweise sammeln und das Schicksal der Stadt
+  beeinflussen. Das Spiel entwickelt eine zunächst als Mod entstandene Ide
+ e zu einem eigenständigen Mystery-Abenteuer weiter.\n\nOriginaldatum: 202
+ 1-07-28\n\nQuellen:\nhttps://store.steampowered.com/app/874260/The_Forgott
+ en_City/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1851-07-29@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4836,6 +4970,24 @@ DESCRIPTION:Der Testpilot und Astronaut wird später der erste Mensch auf d
  er Mondoberfläche.\n\nOriginaldatum: 1930-08-05\n\nQuellen:\nhttps://en.w
  ikipedia.org/wiki/Neil_Armstrong
 CATEGORIES:raumfahrt,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:juno-jupiter-launch@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Juno startet zum Jupiter (2011)
+DESCRIPTION:Die solarbetriebene NASA-Sonde Juno beginnt an Bord einer Atlas
+  V ihre Reise zum größten Planeten des Sonnensystems. Sie soll unter and
+ erem Jupiters inneren Aufbau\, Magnetfeld und Atmosphäre untersuchen und 
+ damit Erkenntnisse zur Entstehung der Gasriesen liefern.\n\nOriginaldatum:
+  2011-08-05\n\nQuellen:\nhttps://science.nasa.gov/mission/juno/
+CATEGORIES:raumfahrt,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5830,6 +5982,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:lies-of-p-steam-release@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230918
+DTEND;VALUE=DATE:20230919
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Lies of P erscheint auf Steam (2023)
+DESCRIPTION:NEOWIZ veröffentlicht ein anspruchsvolles Action-Rollenspiel\,
+  das die Geschichte von Pinocchio in eine düstere\, von der Belle Époque
+  inspirierte Welt versetzt. Der Eintrag verwendet ausdrücklich das auf St
+ eam angegebene Veröffentlichungsdatum.\n\nOriginaldatum: 2023-09-18\n\nQu
+ ellen:\nhttps://store.steampowered.com/app/1627720/Lies_of_P/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1852-09-19@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -6550,6 +6720,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:lucy-trojan-asteroids-launch@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20211016
+DTEND;VALUE=DATE:20211017
+RRULE:FREQ=YEARLY
+SUMMARY:🚀 Lucy startet zu den Jupiter-Trojanern (2021)
+DESCRIPTION:Die NASA startet die erste Raumsonde zur Untersuchung der Troja
+ ner des Jupiter. Diese Asteroiden bewegen sich auf stabilen Bahnen vor und
+  hinter Jupiter um die Sonne. Ihre Zusammensetzung kann Hinweise auf die f
+ rühe Geschichte und Entstehung des Sonnensystems geben.\n\nOriginaldatum:
+  2021-10-16\n\nQuellen:\nhttps://science.nasa.gov/mission/lucy/
+CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:python-2-release@nauen.github.io
 DTSTAMP:20261205T074328Z
 LAST-MODIFIED:20261205T074328Z
@@ -7042,6 +7230,25 @@ DESCRIPTION:Die US-Universitätsstation beginnt\, ihr Rundfunkprogramm im I
  nternet zu übertragen.\n\nOriginaldatum: 1994-11-07\n\nQuellen:\nhttps://
  en.wikipedia.org/wiki/November_7
 CATEGORIES:informatik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:marie-curie-birth@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001107
+DTEND;VALUE=DATE:20001108
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 Geburtstag von Marie Curie (1867)
+DESCRIPTION:Maria Skłodowska-Curie wird in Warschau geboren. Ihre Arbeiten
+  zur Radioaktivität und die Entdeckung von Polonium und Radium prägen di
+ e moderne Physik und Chemie. Sie erhält 1903 den Physiknobelpreis gemeins
+ am mit Pierre Curie und Henri Becquerel sowie 1911 den Chemienobelpreis.\n
+ \nOriginaldatum: 1867-11-07\n\nQuellen:\nhttps://www.mmsc.waw.pl/en/about-
+ the-patroness/
+CATEGORIES:wissenschaft,geburtstag
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7577,6 +7784,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:godot-4-2-release@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20231130
+DTEND;VALUE=DATE:20231201
+RRULE:FREQ=YEARLY
+SUMMARY:💻 Godot 4.2 erscheint (2023)
+DESCRIPTION:Die freie Spiele-Engine Godot erhält unter anderem überarbeit
+ ete Animationsfunktionen\, das Erzeugen von Navigationsnetzen für 2D-Szen
+ en sowie Verbesserungen an Tilemaps. Navigation und Editor profitieren von
+  weiteren Leistungs- und Bedienungsoptimierungen.\n\nOriginaldatum: 2023-1
+ 1-30\n\nQuellen:\nhttps://godotengine.org/article/godot-4-2-arrives-in-sty
+ le/
+CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1835-11-30@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -7940,6 +8166,26 @@ DESCRIPTION:Goldsmith und Mann schützen eine frühe interaktive elektronis
  che Spielidee.\n\nOriginaldatum: 1948-12-14\n\nQuellen:\nhttps://en.wikipe
  dia.org/wiki/December_14
 CATEGORIES:gaming,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:parker-solar-probe-corona-announcement@nauen.github.io
+DTSTAMP:20261230T071815Z
+LAST-MODIFIED:20261230T071815Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20211214
+DTEND;VALUE=DATE:20211215
+RRULE:FREQ=YEARLY
+SUMMARY:🔬 NASA meldet ersten Flug durch die Sonnenkorona (2021)
+DESCRIPTION:Die NASA stellt auf der Tagung der American Geophysical Union d
+ ie Ergebnisse des ersten Durchflugs der äußeren Sonnenatmosphäre durch 
+ Parker Solar Probe vor. Messungen von Teilchen und Magnetfeldern erlauben 
+ Einblicke in die Entstehung des Sonnenwinds. Der Termin bezeichnet die Bek
+ anntgabe der Ergebnisse\, nicht den früheren Durchflug selbst.\n\nOrigina
+ ldatum: 2021-12-14\n\nQuellen:\nhttps://www.nasa.gov/solar-system/nasa-ent
+ ers-the-solar-atmosphere-for-the-first-time-bringing-new-discoveries/
+CATEGORIES:wissenschaft,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
