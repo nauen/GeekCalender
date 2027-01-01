@@ -1,0 +1,240 @@
+[
+  {
+    "id": "the-cruel-prince-us-publication",
+    "date": "2018-01-02",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Cruel Prince erscheint",
+    "description": "Holly Blacks Fantasyroman erscheint bei Little, Brown Books for Young Readers in den USA. Die sterbliche Jude gerät am Hof der Elfen in politische Intrigen; das Buch eröffnet die Reihe The Folk of the Air.",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/holly-black/the-cruel-prince/9780316310277/?lens=little-brown-books-for-young-readers"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "a-conjuring-of-light-us-publication",
+    "date": "2017-02-21",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "A Conjuring of Light erscheint",
+    "description": "V. E. Schwab schließt mit diesem Roman ihre ursprüngliche Shades-of-Magic-Trilogie ab. Die Handlung führt durch eine Welt mehrerer paralleler London-Versionen, deren magisches Gleichgewicht bedroht ist. Datum der US-Verlagsausgabe.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765387486/aconjuringoflight/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "a-desolation-called-peace-us-publication",
+    "date": "2021-03-02",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "A Desolation Called Peace erscheint",
+    "description": "Arkady Martines zweiter Teixcalaan-Roman behandelt Verständigung und Diplomatie angesichts einer fremden außerirdischen Macht. Die Space Opera erhielt 2022 den Hugo Award für den besten Roman. Datum der US-Verlagsausgabe.",
+    "sources": [
+      "https://us.macmillan.com/books/9781250186485/adesolationcalledpeace/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "arduino-nano-matter-zephyr-announcement",
+    "date": "2026-03-10",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Arduino Nano Matter erhält native Zephyr-Unterstützung",
+    "description": "Arduino berichtet über die offizielle Board-Definition des Nano Matter im Zephyr-Echtzeitbetriebssystem. Damit lässt sich das Mikrocontroller-Board neben der Arduino-IDE auch mit der nativen Zephyr-Werkzeugkette für Embedded-Anwendungen programmieren.",
+    "sources": [
+      "https://blog.arduino.cc/2026/03/10/your-arduino-nano-matter-board-is-now-a-professional-zephyr-development-platform/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "esp32-c6-announcement",
+    "date": "2021-04-09",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Espressif kündigt den ESP32-C6 an",
+    "description": "Espressif stellt seinen ersten SoC mit Wi-Fi 6 und Bluetooth Low Energy 5 vor. Der 32-Bit-RISC-V-Mikrocontroller ist für energiesparende vernetzte Geräte im Internet der Dinge konzipiert. Das Datum bezeichnet die Ankündigung, nicht den späteren Verkaufsstart.",
+    "sources": [
+      "https://www.espressif.com/en/news/ESP32_C6"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "network-effect-us-publication",
+    "date": "2020-05-05",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Network Effect erscheint",
+    "description": "Martha Wells veröffentlicht den ersten abendfüllenden Roman der Murderbot-Reihe, nach den vorausgegangenen Novellen über eine selbstbestimmte Sicherheitseinheit. Das Werk gewann den Hugo, Nebula und Locus Award. Datum der US-Verlagsausgabe.",
+    "sources": [
+      "https://us.macmillan.com/books/9781250229847/networkeffect/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "cibola-burn-us-publication",
+    "date": "2014-06-17",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Cibola Burn erscheint",
+    "description": "Der vierte Roman der Expanse-Reihe von James S. A. Corey erscheint bei Orbit in den USA. Die Besiedlung neu erreichbarer Welten führt zu Konflikten, in die auch die Besatzung der Rocinante verwickelt wird.",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/james-s-a-corey/cibola-burn/9780316217620/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "esp32-c5-announcement",
+    "date": "2022-06-20",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Espressif kündigt den ESP32-C5 an",
+    "description": "Espressif stellt einen RISC-V-basierten Mikrocontroller mit Dualband-Wi-Fi 6 für 2,4 und 5 GHz sowie Bluetooth Low Energy vor. Die zusätzliche Frequenz eröffnet IoT-Geräten weitere Möglichkeiten zur Funkanbindung. Das Datum bezeichnet die ursprüngliche Ankündigung.",
+    "sources": [
+      "https://www.espressif.com/en/news/ESP32-C5"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-calculating-stars-us-publication",
+    "date": "2018-07-03",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "The Calculating Stars erscheint",
+    "description": "Mary Robinette Kowal eröffnet ihre Lady-Astronaut-Reihe mit einer alternativen Geschichte der Raumfahrt. Eine Klimakatastrophe beschleunigt die Erschließung des Weltraums; die Pilotin und Mathematikerin Elma York kämpft um ihren Platz im Raumfahrtprogramm. Der Roman gewann 2019 Hugo und Nebula Award. Datum der US-Verlagsausgabe.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765378385/thecalculatingstars/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "a-psalm-for-the-wild-built-us-publication",
+    "date": "2021-07-13",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "A Psalm for the Wild-Built erscheint",
+    "description": "Becky Chambers eröffnet mit dieser Science-Fiction-Novelle ihre Monk-&-Robot-Reihe. Die Begegnung eines Teemönchs mit einem selbstbestimmten Roboter stellt die Frage, was Menschen zum Leben wirklich brauchen. Die Novelle wurde mit dem Hugo Award ausgezeichnet. Datum der US-Verlagsausgabe.",
+    "sources": [
+      "https://us.macmillan.com/books/9781250236210/apsalmforthewildbuilt/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-obelisk-gate-us-publication",
+    "date": "2016-08-16",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Obelisk Gate erscheint",
+    "description": "N. K. Jemisins zweiter Roman der Broken-Earth-Trilogie setzt Essuns Geschichte in einer von geologischen Katastrophen bedrohten Welt fort. Magische Fähigkeiten, gesellschaftliche Ausgrenzung und das Überleben ganzer Gemeinschaften stehen im Mittelpunkt. Datum der US-Verlagsausgabe bei Orbit.",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/n-k-jemisin/the-obelisk-gate/9780316229289/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "vicious-us-publication",
+    "date": "2013-09-24",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Vicious erscheint",
+    "description": "V. E. Schwabs Roman über Victor Vale und Eli Ever eröffnet die Villains-Reihe. Die Geschichte hinterfragt das klassische Gut-und-Böse-Schema von Superheldenerzählungen anhand zweier Rivalen mit außergewöhnlichen Fähigkeiten. Datum der US-Verlagsausgabe.",
+    "sources": [
+      "https://us.macmillan.com/books/9781466822177/vicious/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-invisible-life-of-addie-larue-us-publication",
+    "date": "2020-10-06",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Invisible Life of Addie LaRue erscheint",
+    "description": "V. E. Schwabs Fantasyroman erzählt von einer jungen Frau, die Unsterblichkeit erlangt, dafür aber von allen Menschen vergessen wird, denen sie begegnet. Die Handlung erstreckt sich über mehrere Jahrhunderte und erkundet Erinnerung, Identität und Vergänglichkeit. Datum der US-Verlagsausgabe.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765387561/theinvisiblelifeofaddielarue/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-sd-cards-bumper-release",
+    "date": "2024-10-07",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi stellt eigene SD-Karten und Bumper vor",
+    "description": "Raspberry Pi kündigt eigene microSD-Karten der Leistungsklasse A2 sowie eine schützende Silikonumrandung für den Raspberry Pi 5 an. Die Karten sollen die durch Raspberry Pi OS unterstützte höhere A2-Speicherleistung nutzbar machen.",
+    "sources": [
+      "https://www.raspberrypi.com/news/sd-cards-and-bumper/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "oathbringer-us-publication",
+    "date": "2017-11-14",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Oathbringer erscheint",
+    "description": "Brandon Sanderson veröffentlicht den dritten Band der Sturmlicht-Chroniken. Die epische Fantasyhandlung auf Roschar führt den Konflikt um die Rückkehr der Leerenbringer und Dalinar Kholins Rolle darin fort. Datum der US-Verlagsausgabe.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765326379/oathbringer/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "rhythm-of-war-us-publication",
+    "date": "2020-11-17",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Rhythm of War erscheint",
+    "description": "Der vierte Band von Brandon Sandersons Sturmlicht-Chroniken erscheint in den USA. Neben dem Krieg auf Roschar rücken die Forschung an magischen Phänomenen und deren technische Anwendungen durch Navani Kholin in den Mittelpunkt.",
+    "sources": [
+      "https://us.macmillan.com/books/9781429952040/rhythmofwar/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  },
+  {
+    "id": "persepolis-rising-us-publication",
+    "date": "2017-12-05",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Persepolis Rising erscheint",
+    "description": "Der siebte Roman der Expanse-Reihe von James S. A. Corey erscheint bei Orbit in den USA. Eine alte Bedrohung kehrt mit technologischer Überlegenheit zurück und verändert das Machtgefüge der menschlichen Siedlungen im All.",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/james-s-a-corey/persepolis-rising/9780316332835/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-01T07:53:38Z",
+    "sequence": 0
+  }
+]
