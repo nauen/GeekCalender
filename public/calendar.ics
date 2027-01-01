@@ -36,6 +36,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-cruel-prince-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20180102
+DTEND;VALUE=DATE:20180103
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Cruel Prince erscheint (2018)
+DESCRIPTION:Holly Blacks Fantasyroman erscheint bei Little\, Brown Books fo
+ r Young Readers in den USA. Die sterbliche Jude gerät am Hof der Elfen in
+  politische Intrigen\; das Buch eröffnet die Reihe The Folk of the Air.\n
+ \nOriginaldatum: 2018-01-02\n\nQuellen:\nhttps://www.hachettebookgroup.com
+ /titles/holly-black/the-cruel-prince/9780316310277/?lens=little-brown-book
+ s-for-young-readers
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-2019-01-03@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1129,6 +1148,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a-conjuring-of-light-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170221
+DTEND;VALUE=DATE:20170222
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 A Conjuring of Light erscheint (2017)
+DESCRIPTION:V. E. Schwab schließt mit diesem Roman ihre ursprüngliche Sha
+ des-of-Magic-Trilogie ab. Die Handlung führt durch eine Welt mehrerer par
+ alleler London-Versionen\, deren magisches Gleichgewicht bedroht ist. Datu
+ m der US-Verlagsausgabe.\n\nOriginaldatum: 2017-02-21\n\nQuellen:\nhttps:/
+ /us.macmillan.com/books/9780765387486/aconjuringoflight/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1878-02-21@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1438,6 +1475,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a-desolation-called-peace-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210302
+DTEND;VALUE=DATE:20210303
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 A Desolation Called Peace erscheint (2021)
+DESCRIPTION:Arkady Martines zweiter Teixcalaan-Roman behandelt Verständigu
+ ng und Diplomatie angesichts einer fremden außerirdischen Macht. Die Spac
+ e Opera erhielt 2022 den Hugo Award für den besten Roman. Datum der US-Ve
+ rlagsausgabe.\n\nOriginaldatum: 2021-03-02\n\nQuellen:\nhttps://us.macmill
+ an.com/books/9781250186485/adesolationcalledpeace/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1995-03-02@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1634,6 +1689,26 @@ DESCRIPTION:Nach 39 Missionen landet das Space Shuttle zum letzten Mal.\n\n
  Originaldatum: 2011-03-09\n\nQuellen:\nhttps://en.wikipedia.org/wiki/March
  _9
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:arduino-nano-matter-zephyr-announcement@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Arduino Nano Matter erhält native Zephyr-Unterstützung (2026
+ )
+DESCRIPTION:Arduino berichtet über die offizielle Board-Definition des Nan
+ o Matter im Zephyr-Echtzeitbetriebssystem. Damit lässt sich das Mikrocont
+ roller-Board neben der Arduino-IDE auch mit der nativen Zephyr-Werkzeugket
+ te für Embedded-Anwendungen programmieren.\n\nOriginaldatum: 2026-03-10\n
+ \nQuellen:\nhttps://blog.arduino.cc/2026/03/10/your-arduino-nano-matter-bo
+ ard-is-now-a-professional-zephyr-development-platform/
+CATEGORIES:elektronik,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2355,6 +2430,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:esp32-c6-announcement@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210409
+DTEND;VALUE=DATE:20210410
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Espressif kündigt den ESP32-C6 an (2021)
+DESCRIPTION:Espressif stellt seinen ersten SoC mit Wi-Fi 6 und Bluetooth Lo
+ w Energy 5 vor. Der 32-Bit-RISC-V-Mikrocontroller ist für energiesparende
+  vernetzte Geräte im Internet der Dinge konzipiert. Das Datum bezeichnet 
+ die Ankündigung\, nicht den späteren Verkaufsstart.\n\nOriginaldatum: 20
+ 21-04-09\n\nQuellen:\nhttps://www.espressif.com/en/news/ESP32_C6
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1806-04-09@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -2982,6 +3075,24 @@ DESCRIPTION:Mit Freedom 7 absolviert der erste US-Amerikaner einen suborbit
  alen Raumflug.\n\nOriginaldatum: 1961-05-05\n\nQuellen:\nhttps://en.wikipe
  dia.org/wiki/Mercury-Redstone_3
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:network-effect-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200505
+DTEND;VALUE=DATE:20200506
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Network Effect erscheint (2020)
+DESCRIPTION:Martha Wells veröffentlicht den ersten abendfüllenden Roman d
+ er Murderbot-Reihe\, nach den vorausgegangenen Novellen über eine selbstb
+ estimmte Sicherheitseinheit. Das Werk gewann den Hugo\, Nebula und Locus A
+ ward. Datum der US-Verlagsausgabe.\n\nOriginaldatum: 2020-05-05\n\nQuellen
+ :\nhttps://us.macmillan.com/books/9781250229847/networkeffect/
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3877,6 +3988,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cibola-burn-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20140617
+DTEND;VALUE=DATE:20140618
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Cibola Burn erscheint (2014)
+DESCRIPTION:Der vierte Roman der Expanse-Reihe von James S. A. Corey ersche
+ int bei Orbit in den USA. Die Besiedlung neu erreichbarer Welten führt zu
+  Konflikten\, in die auch die Besatzung der Rocinante verwickelt wird.\n\n
+ Originaldatum: 2014-06-17\n\nQuellen:\nhttps://www.hachettebookgroup.com/t
+ itles/james-s-a-corey/cibola-burn/9780316217620/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1985-06-17@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3957,6 +4086,24 @@ DESCRIPTION:Terry Pratchett und Stephen Baxter veröffentlichen ihren gemei
  ihe The Long Earth.\n\nOriginaldatum: 2014-06-19\n\nQuellen:\nhttps://terr
  ypratchett.com/terry-pratchett/
 CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:esp32-c5-announcement@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220620
+DTEND;VALUE=DATE:20220621
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Espressif kündigt den ESP32-C5 an (2022)
+DESCRIPTION:Espressif stellt einen RISC-V-basierten Mikrocontroller mit Dua
+ lband-Wi-Fi 6 für 2\,4 und 5 GHz sowie Bluetooth Low Energy vor. Die zus
+ ätzliche Frequenz eröffnet IoT-Geräten weitere Möglichkeiten zur Funka
+ nbindung. Das Datum bezeichnet die ursprüngliche Ankündigung.\n\nOrigina
+ ldatum: 2022-06-20\n\nQuellen:\nhttps://www.espressif.com/en/news/ESP32-C5
+CATEGORIES:elektronik,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4280,6 +4427,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-calculating-stars-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20180703
+DTEND;VALUE=DATE:20180704
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 The Calculating Stars erscheint (2018)
+DESCRIPTION:Mary Robinette Kowal eröffnet ihre Lady-Astronaut-Reihe mit ei
+ ner alternativen Geschichte der Raumfahrt. Eine Klimakatastrophe beschleun
+ igt die Erschließung des Weltraums\; die Pilotin und Mathematikerin Elma 
+ York kämpft um ihren Platz im Raumfahrtprogramm. Der Roman gewann 2019 Hu
+ go und Nebula Award. Datum der US-Verlagsausgabe.\n\nOriginaldatum: 2018-0
+ 7-03\n\nQuellen:\nhttps://us.macmillan.com/books/9780765378385/thecalculat
+ ingstars/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1951-07-04@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -4457,6 +4624,25 @@ DESCRIPTION:Atlantis transportiert das Modul für Weltraumausstiege zur Rau
  mstation.\n\nOriginaldatum: 2001-07-12\n\nQuellen:\nhttps://en.wikipedia.o
  rg/wiki/July_12
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a-psalm-for-the-wild-built-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210713
+DTEND;VALUE=DATE:20210714
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 A Psalm for the Wild-Built erscheint (2021)
+DESCRIPTION:Becky Chambers eröffnet mit dieser Science-Fiction-Novelle ihr
+ e Monk-&-Robot-Reihe. Die Begegnung eines Teemönchs mit einem selbstbesti
+ mmten Roboter stellt die Frage\, was Menschen zum Leben wirklich brauchen.
+  Die Novelle wurde mit dem Hugo Award ausgezeichnet. Datum der US-Verlagsa
+ usgabe.\n\nOriginaldatum: 2021-07-13\n\nQuellen:\nhttps://us.macmillan.com
+ /books/9781250236210/apsalmforthewildbuilt/
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5309,6 +5495,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-obelisk-gate-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20160816
+DTEND;VALUE=DATE:20160817
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Obelisk Gate erscheint (2016)
+DESCRIPTION:N. K. Jemisins zweiter Roman der Broken-Earth-Trilogie setzt Es
+ suns Geschichte in einer von geologischen Katastrophen bedrohten Welt fort
+ . Magische Fähigkeiten\, gesellschaftliche Ausgrenzung und das Überleben
+  ganzer Gemeinschaften stehen im Mittelpunkt. Datum der US-Verlagsausgabe 
+ bei Orbit.\n\nOriginaldatum: 2016-08-16\n\nQuellen:\nhttps://www.hachetteb
+ ookgroup.com/titles/n-k-jemisin/the-obelisk-gate/9780316229289/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1970-08-17@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -6115,6 +6320,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:vicious-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Vicious erscheint (2013)
+DESCRIPTION:V. E. Schwabs Roman über Victor Vale und Eli Ever eröffnet di
+ e Villains-Reihe. Die Geschichte hinterfragt das klassische Gut-und-Böse-
+ Schema von Superheldenerzählungen anhand zweier Rivalen mit außergewöhn
+ lichen Fähigkeiten. Datum der US-Verlagsausgabe.\n\nOriginaldatum: 2013-0
+ 9-24\n\nQuellen:\nhttps://us.macmillan.com/books/9781466822177/vicious/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1956-09-25@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -6488,6 +6711,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-invisible-life-of-addie-larue-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201006
+DTEND;VALUE=DATE:20201007
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Invisible Life of Addie LaRue erscheint (2020)
+DESCRIPTION:V. E. Schwabs Fantasyroman erzählt von einer jungen Frau\, die
+  Unsterblichkeit erlangt\, dafür aber von allen Menschen vergessen wird\,
+  denen sie begegnet. Die Handlung erstreckt sich über mehrere Jahrhundert
+ e und erkundet Erinnerung\, Identität und Vergänglichkeit. Datum der US-
+ Verlagsausgabe.\n\nOriginaldatum: 2020-10-06\n\nQuellen:\nhttps://us.macmi
+ llan.com/books/9780765387561/theinvisiblelifeofaddielarue/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1959-10-07@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -6517,6 +6759,24 @@ DESCRIPTION:Die stabile Version unterstützt offiziell den Free-Threading-B
  s Standardbibliotheksmodul compression.zstd ein.\n\nOriginaldatum: 2025-10
  -07\n\nQuellen:\nhttps://www.python.org/downloads/release/python-3140/
 CATEGORIES:informatik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-sd-cards-bumper-release@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241007
+DTEND;VALUE=DATE:20241008
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi stellt eigene SD-Karten und Bumper vor (2024)
+DESCRIPTION:Raspberry Pi kündigt eigene microSD-Karten der Leistungsklasse
+  A2 sowie eine schützende Silikonumrandung für den Raspberry Pi 5 an. Di
+ e Karten sollen die durch Raspberry Pi OS unterstützte höhere A2-Speiche
+ rleistung nutzbar machen.\n\nOriginaldatum: 2024-10-07\n\nQuellen:\nhttps:
+ //www.raspberrypi.com/news/sd-cards-and-bumper/
+CATEGORIES:elektronik,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7401,6 +7661,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:oathbringer-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20171114
+DTEND;VALUE=DATE:20171115
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Oathbringer erscheint (2017)
+DESCRIPTION:Brandon Sanderson veröffentlicht den dritten Band der Sturmlic
+ ht-Chroniken. Die epische Fantasyhandlung auf Roschar führt den Konflikt 
+ um die Rückkehr der Leerenbringer und Dalinar Kholins Rolle darin fort. D
+ atum der US-Verlagsausgabe.\n\nOriginaldatum: 2017-11-14\n\nQuellen:\nhttp
+ s://us.macmillan.com/books/9780765326379/oathbringer/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:intel-4004-announcement@nauen.github.io
 DTSTAMP:20261203T000000Z
 LAST-MODIFIED:20261203T000000Z
@@ -7463,6 +7741,24 @@ DESCRIPTION:Das ferngesteuerte Mondfahrzeug beginnt seine Erkundung des Mar
  e Imbrium.\n\nOriginaldatum: 1970-11-17\n\nQuellen:\nhttps://en.wikipedia.
  org/wiki/November_17
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:rhythm-of-war-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201117
+DTEND;VALUE=DATE:20201118
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Rhythm of War erscheint (2020)
+DESCRIPTION:Der vierte Band von Brandon Sandersons Sturmlicht-Chroniken ers
+ cheint in den USA. Neben dem Krieg auf Roschar rücken die Forschung an ma
+ gischen Phänomenen und deren technische Anwendungen durch Navani Kholin i
+ n den Mittelpunkt.\n\nOriginaldatum: 2020-11-17\n\nQuellen:\nhttps://us.ma
+ cmillan.com/books/9781429952040/rhythmofwar/
+CATEGORIES:fantasy,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7912,6 +8208,24 @@ DESCRIPTION:Der Filmproduzent prägt Zeichentrickfilm und fantastische Unte
  rhaltung.\n\nOriginaldatum: 1901-12-05\n\nQuellen:\nhttps://en.wikipedia.o
  rg/wiki/Walt_Disney
 CATEGORIES:fantasy,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:persepolis-rising-us-publication@nauen.github.io
+DTSTAMP:20270101T075338Z
+LAST-MODIFIED:20270101T075338Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20171205
+DTEND;VALUE=DATE:20171206
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Persepolis Rising erscheint (2017)
+DESCRIPTION:Der siebte Roman der Expanse-Reihe von James S. A. Corey ersche
+ int bei Orbit in den USA. Eine alte Bedrohung kehrt mit technologischer Ü
+ berlegenheit zurück und verändert das Machtgefüge der menschlichen Sied
+ lungen im All.\n\nOriginaldatum: 2017-12-05\n\nQuellen:\nhttps://www.hache
+ ttebookgroup.com/titles/james-s-a-corey/persepolis-rising/9780316332835/
+CATEGORIES:scifi,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
