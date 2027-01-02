@@ -257,6 +257,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-bear-and-the-nightingale-us-publication@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170110
+DTEND;VALUE=DATE:20170111
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 The Bear and the Nightingale erscheint (2017)
+DESCRIPTION:Del Rey veröffentlicht Katherine Ardens Debütroman in den USA
+  als Hardcover und E-Book. Die Geschichte um Vasilisa verbindet russische 
+ Volksmärchen\, Hausgeister und die Gefahren eines langen Winters. Sie er
+ öffnet die Winternight-Trilogie.\n\nOriginaldatum: 2017-01-10\n\nQuellen:
+ \nhttps://www.penguinrandomhouse.com/books/251789/the-bear-and-the-nightin
+ gale-by-katherine-arden/9781101885949/
+CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1927-01-11@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -795,6 +814,24 @@ SUMMARY:🚀 Start von Lunar Orbiter 3 (1967)
 DESCRIPTION:Die Sonde fotografiert mögliche Mondlandeplätze.\n\nOriginald
  atum: 1967-02-04\n\nQuellen:\nhttps://en.wikipedia.org/wiki/February_4
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:xcom-2-steam-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20160204
+DTEND;VALUE=DATE:20160205
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 XCOM 2 erscheint auf Steam (2016)
+DESCRIPTION:Das rundenbasierte Strategiespiel von Firaxis Games lässt die 
+ Spielenden einen Widerstand gegen eine außerirdische Besatzungsmacht aufb
+ auen. Das Datum entspricht ausdrücklich dem Veröffentlichungsdatum auf d
+ er offiziellen Steam-Produktseite.\n\nOriginaldatum: 2016-02-04\n\nQuellen
+ :\nhttps://store.steampowered.com/app/268500/XCOM_2/?l=german
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1899,6 +1936,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-kaiju-preservation-society-us-publication@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220315
+DTEND;VALUE=DATE:20220316
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 The Kaiju Preservation Society erscheint (2022)
+DESCRIPTION:Tor Books veröffentlicht John Scalzis Science-Fiction-Roman in
+  den USA. Jamie Gray schließt sich einer Organisation an\, die in einer p
+ arallelen Welt riesige Lebewesen erforscht und schützt. Das Abenteuer ver
+ bindet alternative Dimensionen mit Fragen des Naturschutzes.\n\nOriginalda
+ tum: 2022-03-15\n\nQuellen:\nhttps://us.macmillan.com/books/9780765389121/
+ thekaijupreservationsociety/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1966-03-16@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -1911,6 +1967,24 @@ DESCRIPTION:Neil Armstrong und David Scott führen die erste Kopplung zweie
  r Raumfahrzeuge aus.\n\nOriginaldatum: 1966-03-16\n\nQuellen:\nhttps://en.
  wikipedia.org/wiki/March_16
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tunic-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220316
+DTEND;VALUE=DATE:20220317
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 TUNIC erscheint (2022)
+DESCRIPTION:Das isometrische Action-Adventure des TUNIC-Teams erscheint auf
+  Steam. Ein kleiner Fuchs erkundet eine geheimnisvolle Welt voller Ruinen\
+ , Rätsel und Monster\; die Spielwelt muss nach und nach erschlossen werde
+ n.\n\nOriginaldatum: 2022-03-16\n\nQuellen:\nhttps://store.steampowered.co
+ m/app/553420/TUNIC/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2361,6 +2435,25 @@ DESCRIPTION:Der unbemannte Flug testet die Saturn V vor den bemannten Mondm
  issionen.\n\nOriginaldatum: 1968-04-04\n\nQuellen:\nhttps://en.wikipedia.o
  rg/wiki/April_4
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:red-sister-us-ebook-publication@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170404
+DTEND;VALUE=DATE:20170405
+RRULE:FREQ=YEARLY
+SUMMARY:🧙 Red Sister erscheint (2017)
+DESCRIPTION:Ace veröffentlicht die US-E-Book-Ausgabe von Mark Lawrences Fa
+ ntasyroman. Nona Grey wird in einem Kloster ausgebildet\, dessen Schüleri
+ nnen über besondere Fähigkeiten verfügen. Der Roman eröffnet die Reihe
+  Book of the Ancestor.\n\nOriginaldatum: 2017-04-04\n\nQuellen:\nhttps://w
+ ww.penguinrandomhouse.com/books/534042/red-sister-by-mark-lawrence/9781101
+ 988862/
+CATEGORIES:fantasy,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3259,6 +3352,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:raspberry-pi-m2-hat-plus-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240514
+DTEND;VALUE=DATE:20240515
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi M.2 HAT+ erscheint (2024)
+DESCRIPTION:Raspberry Pi bringt eine Adapterplatine für den PCIe-Anschluss
+  des Raspberry Pi 5 auf den Markt. Sie ermöglicht den Anschluss von M-Key
+ -Geräten wie NVMe-SSDs und KI-Beschleunigern mit einer maximalen Datenrat
+ e von 500 MB/s.\n\nOriginaldatum: 2024-05-14\n\nQuellen:\nhttps://www.rasp
+ berrypi.com/news/m-2-hat-on-sale-now-for-12/
+CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1859-05-15@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3503,6 +3614,25 @@ SUMMARY:🔌 Morses Telegrafenleitung eröffnet (1844)
 DESCRIPTION:Eine Nachricht zwischen Washington und Baltimore demonstriert s
  chnelle Fernkommunikation.\n\nOriginaldatum: 1844-05-24\n\nQuellen:\nhttps
  ://en.wikipedia.org/wiki/May_24
+CATEGORIES:elektronik,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:raspberry-pi-poe-plus-hat-announcement@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210524
+DTEND;VALUE=DATE:20210525
+RRULE:FREQ=YEARLY
+SUMMARY:🔌 Raspberry Pi PoE+ HAT wird angekündigt (2021)
+DESCRIPTION:Raspberry Pi stellt seine zweite Generation der Stromversorgung
+  über Ethernet vor. Die Erweiterungsplatine unterstützt IEEE 802.3at und
+  liefert mit geeigneter Infrastruktur bis zu 25 W. Die Auslieferung war f
+ ür Anfang Juni vorgesehen\; der Jahrestag bezieht sich auf die Ankündigu
+ ng.\n\nOriginaldatum: 2021-05-24\n\nQuellen:\nhttps://www.raspberrypi.com/
+ news/announcing-the-raspberry-pi-poe-hat/
 CATEGORIES:elektronik,meilenstein
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -3940,6 +4070,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:slaves-of-the-switchboard-of-doom-us-publication@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170613
+DTEND;VALUE=DATE:20170614
+RRULE:FREQ=YEARLY
+SUMMARY:🖖 Slaves of the Switchboard of Doom erscheint (2017)
+DESCRIPTION:Tor Books veröffentlicht Bradley W. Schencks illustrierten ret
+ rofuturistischen Roman als US-E-Book. In Retropolis werden die Beschäftig
+ ten einer Vermittlungszentrale durch ein geheimnisvolles System ersetzt. D
+ ie Gestaltung nimmt Zukunftsvisionen der Weltausstellung von 1939 auf.\n\n
+ Originaldatum: 2017-06-13\n\nQuellen:\nhttps://us.macmillan.com/books/9781
+ 466891227/slavesoftheswitchboardofdoom/
+CATEGORIES:scifi,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1962-06-14@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -3968,6 +4117,25 @@ DESCRIPTION:Die europäische Rakete entwickelt sich zu einem wichtigen Sate
  llitenträger.\n\nOriginaldatum: 1988-06-15\n\nQuellen:\nhttps://en.wikipe
  dia.org/wiki/June_15
 CATEGORIES:raumfahrt,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:desperados-3-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200616
+DTEND;VALUE=DATE:20200617
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Desperados III erscheint (2020)
+DESCRIPTION:Das Münchner Entwicklerstudio Mimimi Games veröffentlicht mit
+  THQ Nordic ein taktisches Schleichspiel im Wilden Westen. In Echtzeit wer
+ den die unterschiedlichen Fähigkeiten einer Gruppe kombiniert\, um komple
+ xe Aufgaben zu lösen. Das Datum stammt von Steam.\n\nOriginaldatum: 2020-
+ 06-16\n\nQuellen:\nhttps://store.steampowered.com/app/610370/Desperados_II
+ I/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -4628,6 +4796,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:oxenfree-2-lost-signals-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230712
+DTEND;VALUE=DATE:20230713
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 OXENFREE II: Lost Signals erscheint (2023)
+DESCRIPTION:Night School Studio und Netflix veröffentlichen das narrative 
+ Mystery-Abenteuer auf Steam. Riley kehrt nach Camena zurück\, um rätselh
+ afte Funksignale zu untersuchen. Entscheidungen und übernatürliche Phän
+ omene bestimmen die Handlung.\n\nOriginaldatum: 2023-07-12\n\nQuellen:\nht
+ tps://store.steampowered.com/app/1574310/OXENFREE_II_Lost_Signals/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a-psalm-for-the-wild-built-us-publication@nauen.github.io
 DTSTAMP:20270101T075338Z
 LAST-MODIFIED:20270101T075338Z
@@ -5056,6 +5242,25 @@ DESCRIPTION:Experimente mit Quecksilberoxid liefern ein Gas\, dessen Rolle
  bei Verbrennung später neu erklärt wird.\n\nOriginaldatum: 1774-08-01\n\
  nQuellen:\nhttps://en.wikipedia.org/wiki/Joseph_Priestley
 CATEGORIES:wissenschaft,meilenstein
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:the-long-dark-1-0-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20170801
+DTEND;VALUE=DATE:20170802
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 The Long Dark 1.0 erscheint (2017)
+DESCRIPTION:Hinterland veröffentlicht die Vollversion seines Survival-Spie
+ ls und die ersten beiden Episoden der Geschichte WINTERMUTE. Nach einer ge
+ omagnetischen Katastrophe müssen Spielende in einer eisigen Wildnis mit b
+ egrenzten Ressourcen überleben.\n\nOriginaldatum: 2017-08-01\n\nQuellen:\
+ nhttps://store.steampowered.com/app/305620/The_Long_Dark/\nhttps://store.s
+ teampowered.com/news/posts/?appids=305620&enddate=1501831547
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -5787,6 +5992,24 @@ DESCRIPTION:Brandon Sanderson beginnt mit diesem englischsprachigen Roman d
  ellschaft.\n\nOriginaldatum: 2010-08-31\n\nQuellen:\nhttps://us.macmillan.
  com/books/9780765326355/thewayofkings/
 CATEGORIES:fantasy,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:crusader-kings-3-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200901
+DTEND;VALUE=DATE:20200902
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Crusader Kings III erscheint (2020)
+DESCRIPTION:Paradox Development Studio veröffentlicht sein mittelalterlich
+ es Strategiespiel auf Steam. Statt ausschließlich einen Staat zu steuern\
+ , entwickeln Spielende eine Dynastie über mehrere Generationen und gestal
+ ten Politik\, Erbfolge und Beziehungen.\n\nOriginaldatum: 2020-09-01\n\nQu
+ ellen:\nhttps://store.steampowered.com/app/1158310/Crusader_Kings_III/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6877,6 +7100,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:the-case-of-the-golden-idol-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 The Case of the Golden Idol erscheint (2022)
+DESCRIPTION:Color Gray Games und Playstack veröffentlichen das Detektivspi
+ el auf Steam. Zwölf miteinander verknüpfte Todesfälle werden anhand von
+  Indizien rekonstruiert\, wobei die Spielenden selbst Schlussfolgerungen 
+ über Personen und Motive ziehen.\n\nOriginaldatum: 2022-10-13\n\nQuellen:
+ \nhttps://store.steampowered.com/app/1677770/The_Case_of_the_Golden_Idol/
+CATEGORIES:gaming,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:jahresbasis-1968-10-14@nauen.github.io
 DTSTAMP:20261203T105200Z
 LAST-MODIFIED:20261203T105200Z
@@ -7509,6 +7750,26 @@ DESCRIPTION:Maria Skłodowska-Curie wird in Warschau geboren. Ihre Arbeiten
  \nOriginaldatum: 1867-11-07\n\nQuellen:\nhttps://www.mmsc.waw.pl/en/about-
  the-patroness/
 CATEGORIES:wissenschaft,geburtstag
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:death-stranding-ps4-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20191108
+DTEND;VALUE=DATE:20191109
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 Death Stranding erscheint für PlayStation 4 (2019)
+DESCRIPTION:Kojima Productions veröffentlicht das Action-Adventure zunäch
+ st für die PS4. Sam Bridges soll in einer verwüsteten Welt voneinander i
+ solierte Gemeinschaften wieder miteinander verbinden. Hideo Kojima stellt 
+ dabei die Bedeutung menschlicher Verbindungen ins Zentrum.\n\nOriginaldatu
+ m: 2019-11-08\n\nQuellen:\nhttps://blog.playstation.com/2019/05/29/death-s
+ tranding-available-november-8-on-ps4/\nhttps://blog.playstation.com/2019/1
+ 1/01/the-drop-new-playstation-games-for-november-5-2019/
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -8363,6 +8624,24 @@ DESCRIPTION:Der Tastaturcomputer verbindet die Plattform des Raspberry Pi 5
  berry Pi Monitor.\n\nOriginaldatum: 2024-12-09\n\nQuellen:\nhttps://www.ra
  spberrypi.com/news/raspberry-pi-500-and-raspberry-pi-monitor-on-sale-now/
 CATEGORIES:elektronik,veroeffentlichung
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:doom-1993-release@nauen.github.io
+DTSTAMP:20270102T075051Z
+LAST-MODIFIED:20270102T075051Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20001210
+DTEND;VALUE=DATE:20001211
+RRULE:FREQ=YEARLY
+SUMMARY:🎮 DOOM erscheint (1993)
+DESCRIPTION:id Software veröffentlicht das ursprüngliche DOOM. Das Spiel 
+ verhilft dem Ego-Shooter-Genre zum Durchbruch und prägt die Entwicklung v
+ on Computerspielen nachhaltig. Der Publisher Bethesda bestätigt den 10. D
+ ezember 1993 in seinem Jubiläumsartikel.\n\nOriginaldatum: 1993-12-10\n\n
+ Quellen:\nhttps://bethesda.net/de-DE/news/doom-turns-22
+CATEGORIES:gaming,veroeffentlichung
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
