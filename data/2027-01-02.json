@@ -1,0 +1,214 @@
+[
+  {
+    "id": "the-bear-and-the-nightingale-us-publication",
+    "date": "2017-01-10",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "The Bear and the Nightingale erscheint",
+    "description": "Del Rey veröffentlicht Katherine Ardens Debütroman in den USA als Hardcover und E-Book. Die Geschichte um Vasilisa verbindet russische Volksmärchen, Hausgeister und die Gefahren eines langen Winters. Sie eröffnet die Winternight-Trilogie.",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/251789/the-bear-and-the-nightingale-by-katherine-arden/9781101885949/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "xcom-2-steam-release",
+    "date": "2016-02-04",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "XCOM 2 erscheint auf Steam",
+    "description": "Das rundenbasierte Strategiespiel von Firaxis Games lässt die Spielenden einen Widerstand gegen eine außerirdische Besatzungsmacht aufbauen. Das Datum entspricht ausdrücklich dem Veröffentlichungsdatum auf der offiziellen Steam-Produktseite.",
+    "sources": [
+      "https://store.steampowered.com/app/268500/XCOM_2/?l=german"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-kaiju-preservation-society-us-publication",
+    "date": "2022-03-15",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "The Kaiju Preservation Society erscheint",
+    "description": "Tor Books veröffentlicht John Scalzis Science-Fiction-Roman in den USA. Jamie Gray schließt sich einer Organisation an, die in einer parallelen Welt riesige Lebewesen erforscht und schützt. Das Abenteuer verbindet alternative Dimensionen mit Fragen des Naturschutzes.",
+    "sources": [
+      "https://us.macmillan.com/books/9780765389121/thekaijupreservationsociety/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "tunic-release",
+    "date": "2022-03-16",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "TUNIC erscheint",
+    "description": "Das isometrische Action-Adventure des TUNIC-Teams erscheint auf Steam. Ein kleiner Fuchs erkundet eine geheimnisvolle Welt voller Ruinen, Rätsel und Monster; die Spielwelt muss nach und nach erschlossen werden.",
+    "sources": [
+      "https://store.steampowered.com/app/553420/TUNIC/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "red-sister-us-ebook-publication",
+    "date": "2017-04-04",
+    "category": "fantasy",
+    "type": "veroeffentlichung",
+    "title": "Red Sister erscheint",
+    "description": "Ace veröffentlicht die US-E-Book-Ausgabe von Mark Lawrences Fantasyroman. Nona Grey wird in einem Kloster ausgebildet, dessen Schülerinnen über besondere Fähigkeiten verfügen. Der Roman eröffnet die Reihe Book of the Ancestor.",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/534042/red-sister-by-mark-lawrence/9781101988862/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-m2-hat-plus-release",
+    "date": "2024-05-14",
+    "category": "elektronik",
+    "type": "veroeffentlichung",
+    "title": "Raspberry Pi M.2 HAT+ erscheint",
+    "description": "Raspberry Pi bringt eine Adapterplatine für den PCIe-Anschluss des Raspberry Pi 5 auf den Markt. Sie ermöglicht den Anschluss von M-Key-Geräten wie NVMe-SSDs und KI-Beschleunigern mit einer maximalen Datenrate von 500 MB/s.",
+    "sources": [
+      "https://www.raspberrypi.com/news/m-2-hat-on-sale-now-for-12/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "raspberry-pi-poe-plus-hat-announcement",
+    "date": "2021-05-24",
+    "category": "elektronik",
+    "type": "meilenstein",
+    "title": "Raspberry Pi PoE+ HAT wird angekündigt",
+    "description": "Raspberry Pi stellt seine zweite Generation der Stromversorgung über Ethernet vor. Die Erweiterungsplatine unterstützt IEEE 802.3at und liefert mit geeigneter Infrastruktur bis zu 25 W. Die Auslieferung war für Anfang Juni vorgesehen; der Jahrestag bezieht sich auf die Ankündigung.",
+    "sources": [
+      "https://www.raspberrypi.com/news/announcing-the-raspberry-pi-poe-hat/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "slaves-of-the-switchboard-of-doom-us-publication",
+    "date": "2017-06-13",
+    "category": "scifi",
+    "type": "veroeffentlichung",
+    "title": "Slaves of the Switchboard of Doom erscheint",
+    "description": "Tor Books veröffentlicht Bradley W. Schencks illustrierten retrofuturistischen Roman als US-E-Book. In Retropolis werden die Beschäftigten einer Vermittlungszentrale durch ein geheimnisvolles System ersetzt. Die Gestaltung nimmt Zukunftsvisionen der Weltausstellung von 1939 auf.",
+    "sources": [
+      "https://us.macmillan.com/books/9781466891227/slavesoftheswitchboardofdoom/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "desperados-3-release",
+    "date": "2020-06-16",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Desperados III erscheint",
+    "description": "Das Münchner Entwicklerstudio Mimimi Games veröffentlicht mit THQ Nordic ein taktisches Schleichspiel im Wilden Westen. In Echtzeit werden die unterschiedlichen Fähigkeiten einer Gruppe kombiniert, um komplexe Aufgaben zu lösen. Das Datum stammt von Steam.",
+    "sources": [
+      "https://store.steampowered.com/app/610370/Desperados_III/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "oxenfree-2-lost-signals-release",
+    "date": "2023-07-12",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "OXENFREE II: Lost Signals erscheint",
+    "description": "Night School Studio und Netflix veröffentlichen das narrative Mystery-Abenteuer auf Steam. Riley kehrt nach Camena zurück, um rätselhafte Funksignale zu untersuchen. Entscheidungen und übernatürliche Phänomene bestimmen die Handlung.",
+    "sources": [
+      "https://store.steampowered.com/app/1574310/OXENFREE_II_Lost_Signals/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-long-dark-1-0-release",
+    "date": "2017-08-01",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Long Dark 1.0 erscheint",
+    "description": "Hinterland veröffentlicht die Vollversion seines Survival-Spiels und die ersten beiden Episoden der Geschichte WINTERMUTE. Nach einer geomagnetischen Katastrophe müssen Spielende in einer eisigen Wildnis mit begrenzten Ressourcen überleben.",
+    "sources": [
+      "https://store.steampowered.com/app/305620/The_Long_Dark/",
+      "https://store.steampowered.com/news/posts/?appids=305620&enddate=1501831547"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "crusader-kings-3-release",
+    "date": "2020-09-01",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Crusader Kings III erscheint",
+    "description": "Paradox Development Studio veröffentlicht sein mittelalterliches Strategiespiel auf Steam. Statt ausschließlich einen Staat zu steuern, entwickeln Spielende eine Dynastie über mehrere Generationen und gestalten Politik, Erbfolge und Beziehungen.",
+    "sources": [
+      "https://store.steampowered.com/app/1158310/Crusader_Kings_III/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "the-case-of-the-golden-idol-release",
+    "date": "2022-10-13",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "The Case of the Golden Idol erscheint",
+    "description": "Color Gray Games und Playstack veröffentlichen das Detektivspiel auf Steam. Zwölf miteinander verknüpfte Todesfälle werden anhand von Indizien rekonstruiert, wobei die Spielenden selbst Schlussfolgerungen über Personen und Motive ziehen.",
+    "sources": [
+      "https://store.steampowered.com/app/1677770/The_Case_of_the_Golden_Idol/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "death-stranding-ps4-release",
+    "date": "2019-11-08",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "Death Stranding erscheint für PlayStation 4",
+    "description": "Kojima Productions veröffentlicht das Action-Adventure zunächst für die PS4. Sam Bridges soll in einer verwüsteten Welt voneinander isolierte Gemeinschaften wieder miteinander verbinden. Hideo Kojima stellt dabei die Bedeutung menschlicher Verbindungen ins Zentrum.",
+    "sources": [
+      "https://blog.playstation.com/2019/05/29/death-stranding-available-november-8-on-ps4/",
+      "https://blog.playstation.com/2019/11/01/the-drop-new-playstation-games-for-november-5-2019/"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  },
+  {
+    "id": "doom-1993-release",
+    "date": "1993-12-10",
+    "category": "gaming",
+    "type": "veroeffentlichung",
+    "title": "DOOM erscheint",
+    "description": "id Software veröffentlicht das ursprüngliche DOOM. Das Spiel verhilft dem Ego-Shooter-Genre zum Durchbruch und prägt die Entwicklung von Computerspielen nachhaltig. Der Publisher Bethesda bestätigt den 10. Dezember 1993 in seinem Jubiläumsartikel.",
+    "sources": [
+      "https://bethesda.net/de-DE/news/doom-turns-22"
+    ],
+    "recurring": true,
+    "updated": "2027-01-02T07:50:51Z",
+    "sequence": 0
+  }
+]
